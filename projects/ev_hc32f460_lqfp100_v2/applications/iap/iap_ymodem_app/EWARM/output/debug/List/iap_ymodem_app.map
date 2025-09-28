@@ -1,0 +1,625 @@
+###############################################################################
+#
+# IAR ELF Linker V9.30.1.335/W64 for ARM                  24/Jun/2024  18:07:51
+# Copyright 2007-2022 IAR Systems AB.
+#
+#    Output file  =
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Exe\iap_ymodem_app.out
+#    Map file     =
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\List\iap_ymodem_app.map
+#    Command line =
+#        -f
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Exe\iap_ymodem_app.out.rsp
+#        (E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\source\com.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\bsp\ev_hc32f460_lqfp100_v2\ev_hc32f460_lqfp100_v2.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\source\flash.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_clk.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_efm.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_fcg.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_fcm.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_gpio.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_interrupts.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_keyscan.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_pwc.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_sram.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_usart.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver\hc32_ll_utility.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\source\main.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\cmsis\startup_hc32f460.o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\cmsis\system_hc32f460.o
+#        --no_out_extension -o
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Exe\iap_ymodem_app.out
+#        --config_def "_LINK_FLASH_= 0" --config_def "_HC32F460_512K_= 1" --map
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\List\iap_ymodem_app.map
+#        --config
+#        E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM/config/linker/HC32F460.icf
+#        --semihosting --entry __iar_program_start --redirect
+#        __write=__write_buffered --vfe --text_out locale --cpu=Cortex-M4
+#        --fpu=None)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x8000 { ro section .intvec };
+"P1":  place in [from 0x8000 to 0x7'ffff] { ro };
+define block CSTACK with size = 3K, alignment = 8 { };
+define block HEAP with size = 1K, alignment = 8 { };
+"P3":  place in [from 0x1fff'8000 to 0x2002'6fff] |
+                [from 0x200f'0000 to 0x200f'0fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .otp_data  in "P2"
+
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x280
+  .intvec            ro code       0x8000   0x280  startup_hc32f460.o [2]
+                                 - 0x8280   0x280
+
+"P1":                                      0x4504
+  .text              ro code       0x8280   0xd14  hc32_ll_usart.o [3]
+  .text              ro code       0x8f94     0x2  hc32_ll_utility.o [3]
+  .text              ro code       0x8f96    0x2a  copy_init3.o [7]
+  .text              ro code       0x8fc0   0x230  I64DivMod.o [7]
+  .text              ro code       0x91f0    0x46  U64ToDbl.o [6]
+  .text              ro code       0x9238   0x246  DblDiv.o [6]
+  .text              ro code       0x9480    0x68  DblToFlt.o [6]
+  .text              ro code       0x94e8   0x162  FltAddSub.o [6]
+  .text              ro code       0x964c    0x1c  U32ToDbl.o [6]
+  .text              ro code       0x9668    0x86  ABImemcpy.o [7]
+  .text              ro code       0x96f0     0x2  I64DivZer.o [7]
+  .text              ro code       0x96f4   0xa48  hc32_ll_interrupts.o [3]
+  .text              ro code       0xa13c   0xa2c  hc32_ll_clk.o [3]
+  .text              ro code       0xab68    0xb8  hc32_ll_utility.o [3]
+  .text              ro code       0xac20    0xe0  system_hc32f460.o [2]
+  .text              ro code       0xad00   0x570  hc32_ll_gpio.o [3]
+  .text              ro code       0xb270   0x368  ev_hc32f460_lqfp100_v2.o [1]
+  .text              ro code       0xb5d8   0x208  hc32_ll_keyscan.o [3]
+  .text              ro code       0xb7e0    0xc8  hc32_ll_fcg.o [3]
+  .text              ro code       0xb8a8   0x358  hc32_ll_efm.o [3]
+  .text              ro code       0xbc00   0x154  main.o [4]
+  .text              ro code       0xbd54    0x18  hc32_ll_utility.o [3]
+  .text              ro code       0xbd6c   0x10c  hc32_ll.o [3]
+  .text              ro code       0xbe78    0xc4  ev_hc32f460_lqfp100_v2.o [1]
+  .text              ro code       0xbf3c    0x50  hc32_ll_utility.o [3]
+  .text              ro code       0xbf8c    0xc4  com.o [4]
+  .text              ro code       0xc050    0x3c  flash.o [4]
+  .text              ro code       0xc08c    0x44  hc32_ll_utility.o [3]
+  .text              ro code       0xc0d0    0xa8  hc32_ll_sram.o [3]
+  .text              ro code       0xc178    0x4c  hc32_ll_pwc.o [3]
+  .text              ro code       0xc1c4     0xc  hc32_ll_utility.o [3]
+  .rodata            const         0xc1d0    0x64  hc32_ll_interrupts.o [3]
+  .rodata            const         0xc234    0x64  hc32_ll_keyscan.o [3]
+  .rodata            const         0xc298    0x60  hc32_ll_clk.o [3]
+  .rodata            const         0xc2f8    0x60  hc32_ll_efm.o [3]
+  .rodata            const         0xc358    0x60  hc32_ll_fcg.o [3]
+  .rodata            const         0xc3b8    0x60  hc32_ll_gpio.o [3]
+  .rodata            const         0xc418    0x60  hc32_ll_pwc.o [3]
+  .rodata            const         0xc478    0x60  hc32_ll_sram.o [3]
+  .rodata            const         0xc4d8    0x60  hc32_ll_usart.o [3]
+  .text              ro code       0xc538    0x44  startup_hc32f460.o [2]
+  .rodata            const         0xc57c    0x40  ev_hc32f460_lqfp100_v2.o [1]
+  .text              ro code       0xc5bc    0x38  zero_init3.o [7]
+  .rodata            const         0xc5f4    0x30  main.o [4]
+  .text              ro code       0xc624    0x28  data_init.o [7]
+  .iar.init_table    const         0xc64c    0x24  - Linker created -
+  .rodata            const         0xc670    0x20  main.o [4]
+  .text              ro code       0xc690    0x1e  cmain.o [7]
+  .text              ro code       0xc6ae     0x4  low_level_init.o [5]
+  .text              ro code       0xc6b2     0x4  exit.o [5]
+  .text              ro code       0xc6b8     0xa  cexit.o [7]
+  .text              ro code       0xc6c4    0x14  exit.o [8]
+  .text              ro code       0xc6d8    0x1c  cstartup_M.o [7]
+  .rodata            const         0xc6f4    0x10  ev_hc32f460_lqfp100_v2.o [1]
+  .rodata            const         0xc704    0x10  hc32_ll_usart.o [3]
+  .rodata            const         0xc714     0xc  ev_hc32f460_lqfp100_v2.o [1]
+  .text              ro code       0xc720     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc724     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc728     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc72c     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc730     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc734     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc738     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc73c     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc740     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc744     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc748     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc74c     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc750     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc754     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc758     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc75c     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc760     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc764     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc768     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc76c     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc770     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc774     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc778     0x4  startup_hc32f460.o [2]
+  .text              ro code       0xc77c     0x4  startup_hc32f460.o [2]
+  .rodata            const         0xc780     0x0  zero_init3.o [7]
+  .rodata            const         0xc780     0x0  copy_init3.o [7]
+  Initializer bytes  const         0xc780     0x4  <for P3 s0>
+                                 - 0xc784  0x4504
+
+"P3", part 1 of 3:                            0x4
+  P3 s0                       0x1fff'8000     0x4  <Init block>
+    .data            inited   0x1fff'8000     0x1  main.o [4]
+                            - 0x1fff'8004     0x4
+
+"P3", part 2 of 3:                          0x210
+  .bss               zero     0x1fff'8004   0x200  hc32_ll_interrupts.o [3]
+  .bss               zero     0x1fff'8204     0x4  ev_hc32f460_lqfp100_v2.o [1]
+  .bss               zero     0x1fff'8208     0x4  hc32_ll_utility.o [3]
+  .bss               zero     0x1fff'820c     0x4  hc32_ll_utility.o [3]
+  .bss               zero     0x1fff'8210     0x2  main.o [4]
+  .bss               zero     0x1fff'8212     0x1  main.o [4]
+                            - 0x1fff'8213   0x20f
+
+"P3", part 3 of 3:                          0xc0c
+  .noinit            uninit   0x1fff'8214     0x4  system_hc32f460.o [2]
+  .noinit            uninit   0x1fff'8218     0x4  system_hc32f460.o [2]
+  CSTACK                      0x1fff'8220   0xc00  <Block>
+    CSTACK           uninit   0x1fff'8220   0xc00  <Block tail>
+                            - 0x1fff'8e20   0xc0c
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+       0xc784     0x7'ffff  0x7'387c
+  0x1fff'8e20  0x2002'6fff  0x2'e1e0
+  0x200f'0000  0x200f'0fff    0x1000
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x20f:
+          0x1fff'8004  0x20f
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x4 (400% of destination):
+               0xc780    0x4
+    1 destination range, total size 0x1:
+          0x1fff'8000    0x1
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                    ro code  ro data  rw data
+    ------                    -------  -------  -------
+command line/config:
+    ---------------------------------------------------
+    Total:
+
+E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\bsp\ev_hc32f460_lqfp100_v2: [1]
+    ev_hc32f460_lqfp100_v2.o    1'068       92        4
+    ---------------------------------------------------
+    Total:                      1'068       92        4
+
+E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\cmsis: [2]
+    startup_hc32f460.o            804
+    system_hc32f460.o             224                 8
+    ---------------------------------------------------
+    Total:                      1'028                 8
+
+E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver: [3]
+    hc32_ll.o                     268
+    hc32_ll_clk.o               2'604       96
+    hc32_ll_efm.o                 856       96
+    hc32_ll_fcg.o                 200       96
+    hc32_ll_gpio.o              1'392       96
+    hc32_ll_interrupts.o        2'632      100      512
+    hc32_ll_keyscan.o             520      100
+    hc32_ll_pwc.o                  76       96
+    hc32_ll_sram.o                168       96
+    hc32_ll_usart.o             3'348      112
+    hc32_ll_utility.o             370                 8
+    ---------------------------------------------------
+    Total:                     12'434      888      520
+
+E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\source: [4]
+    com.o                         196
+    flash.o                        60
+    main.o                        340       81        4
+    ---------------------------------------------------
+    Total:                        596       81        4
+
+dl7M_tln.a: [5]
+    exit.o                          4
+    low_level_init.o                4
+    ---------------------------------------------------
+    Total:                          8
+
+m7M_tl.a: [6]
+    DblDiv.o                      582
+    DblToFlt.o                    104
+    FltAddSub.o                   354
+    U32ToDbl.o                     28
+    U64ToDbl.o                     70
+    ---------------------------------------------------
+    Total:                      1'138
+
+rt7M_tl.a: [7]
+    ABImemcpy.o                   134
+    I64DivMod.o                   560
+    I64DivZer.o                     2
+    cexit.o                        10
+    cmain.o                        30
+    copy_init3.o                   42
+    cstartup_M.o                   28
+    data_init.o                    40
+    zero_init3.o                   56
+    ---------------------------------------------------
+    Total:                        902
+
+shb_l.a: [8]
+    exit.o                         20
+    ---------------------------------------------------
+    Total:                         20
+
+    Gaps                           14
+    Linker created                          39    3'072
+-------------------------------------------------------
+    Grand Total:               17'208    1'100    3'608
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0xc64c          --   Gb  - Linker created -
+.iar.init_table$$Limit       0xc670          --   Gb  - Linker created -
+?main                        0xc691         Code  Gb  cmain.o [7]
+BSP_CLK_Init                 0xbe79   0xc4  Code  Wk  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEYIN_PORT_PIN           0xc57c   0x40  Data  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEYOUT_PORT_PIN          0xc714    0xc  Data  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_COL_Init             0xb52d   0x86  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_Init                 0xb2e7   0x30  Code  Gb  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_KEY10_IrqHandler
+                             0xbc67   0x36  Code  Gb  main.o [4]
+BSP_KEY_ROW0_IrqCallback
+                             0xb3bf   0x36  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_ROW1_IrqCallback
+                             0xb3f5   0x36  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_ROW2_IrqCallback
+                             0xb42b   0x3a  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_KEY_ROW_Init             0xb465   0xc8  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_LED_Init                 0xb317   0x3c  Code  Gb  ev_hc32f460_lqfp100_v2.o [1]
+BSP_LED_Off                  0xb353   0x36  Code  Gb  ev_hc32f460_lqfp100_v2.o [1]
+BSP_LED_PORT_PIN             0xc6f4   0x10  Data  Lc  ev_hc32f460_lqfp100_v2.o [1]
+BSP_LED_Toggle               0xb389   0x36  Code  Gb  ev_hc32f460_lqfp100_v2.o [1]
+BusFault_Handler             0xc72d         Code  Wk  startup_hc32f460.o [2]
+CLK_GetStableStatus          0xaabd   0x3a  Code  Gb  hc32_ll_clk.o [3]
+CLK_LrcCmd                   0xa551   0x74  Code  Gb  hc32_ll_clk.o [3]
+CLK_PLLCmd                   0xaa15   0xa2  Code  Gb  hc32_ll_clk.o [3]
+CLK_PLLInit                  0xa7ff  0x212  Code  Gb  hc32_ll_clk.o [3]
+CLK_PLLStructInit            0xa7a1   0x5e  Code  Gb  hc32_ll_clk.o [3]
+CLK_SetClockDiv              0xab19   0x14  Code  Gb  hc32_ll_clk.o [3]
+CLK_SetSysClockSrc           0xab01   0x12  Code  Gb  hc32_ll_clk.o [3]
+CLK_WaitStable               0xa13d   0x32  Code  Lc  hc32_ll_clk.o [3]
+CLK_XtalCmd                  0xa6dd   0x9c  Code  Gb  hc32_ll_clk.o [3]
+CLK_XtalInit                 0xa5eb   0xf2  Code  Gb  hc32_ll_clk.o [3]
+CLK_XtalStructInit           0xa5c5   0x26  Code  Gb  hc32_ll_clk.o [3]
+COM_Init                     0xbf8d   0x54  Code  Gb  com.o [4]
+COM_RecvData                 0xbff9   0x52  Code  Gb  com.o [4]
+COM_SendData                 0xbfe1   0x18  Code  Gb  com.o [4]
+CSTACK$$Base            0x1fff'8220          --   Gb  - Linker created -
+CSTACK$$Limit           0x1fff'8e20          --   Gb  - Linker created -
+ClockSync_CalculateBrr       0x855b  0x1d2  Code  Lc  hc32_ll_usart.o [3]
+DDL_AssertHandler            0x8f95    0x2  Code  Wk  hc32_ll_utility.o [3]
+DDL_DelayUS                  0xabc5   0x36  Code  Gb  hc32_ll_utility.o [3]
+DebugMon_Handler             0xc739         Code  Wk  startup_hc32f460.o [2]
+EFM_ClearStatus              0xb979   0x3e  Code  Gb  hc32_ll_efm.o [3]
+EFM_FWMC_Cmd                 0xbba1   0x2c  Code  Gb  hc32_ll_efm.o [3]
+EFM_GetStatus                0xb947   0x32  Code  Gb  hc32_ll_efm.o [3]
+EFM_Program                  0xb9b7  0x1dc  Code  Gb  hc32_ll_efm.o [3]
+EFM_REG_Lock                 0xbd7d    0x8  Code  Lc  hc32_ll.o [3]
+EFM_REG_Unlock               0xbd6d   0x10  Code  Lc  hc32_ll.o [3]
+EFM_SetWaitCycle             0xb8d5   0x72  Code  Gb  hc32_ll_efm.o [3]
+EFM_WaitFlag                 0xb8a9   0x2c  Code  Lc  hc32_ll_efm.o [3]
+EXTINT_ClearExtIntStatus
+                             0x989d   0x2c  Code  Gb  hc32_ll_interrupts.o [3]
+EXTINT_GetExtIntStatus       0x98c9   0x34  Code  Gb  hc32_ll_interrupts.o [3]
+EXTINT_Init                  0x97ad   0xd2  Code  Gb  hc32_ll_interrupts.o [3]
+EXTINT_StructInit            0x987f   0x1e  Code  Gb  hc32_ll_interrupts.o [3]
+FCG_Fcg0PeriphClockCmd       0xb7e1   0x60  Code  Gb  hc32_ll_fcg.o [3]
+FCG_Fcg1PeriphClockCmd       0xb841   0x50  Code  Gb  hc32_ll_fcg.o [3]
+FLASH_WriteData              0xc051   0x36  Code  Gb  flash.o [4]
+GPIO_AnalogCmd               0xb1a5   0xaa  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_Init                    0xad01  0x1e4  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_REG_Lock                0xbd85    0xa  Code  Lc  hc32_ll.o [3]
+GPIO_REG_Unlock              0xbd8f    0xa  Code  Lc  hc32_ll.o [3]
+GPIO_ReadInputPins           0xb053   0x7a  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_ResetPins               0xb0cd   0x6c  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_SetFunc                 0xaf1b   0xd8  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_SetReadWaitCycle        0xaff3   0x60  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_StructInit              0xaee5   0x36  Code  Gb  hc32_ll_gpio.o [3]
+GPIO_TogglePins              0xb139   0x6c  Code  Gb  hc32_ll_gpio.o [3]
+HRC_VALUE               0x1fff'8218    0x4  Data  Gb  system_hc32f460.o [2]
+HardFault_Handler            0xc725         Code  Wk  startup_hc32f460.o [2]
+IAP_PeriphInit               0xbc9d   0x2e  Code  Gb  main.o [4]
+IAP_SendString               0xbccb   0x1c  Code  Gb  main.o [4]
+INTC_IrqSignIn               0x96f5   0xb8  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ000_Handler               0x98fd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ001_Handler               0x990d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ002_Handler               0x991d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ003_Handler               0x992d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ004_Handler               0x993d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ005_Handler               0x994d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ006_Handler               0x995d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ007_Handler               0x996d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ008_Handler               0x997d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ009_Handler               0x998d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ010_Handler               0x999d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ011_Handler               0x99ad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ012_Handler               0x99bd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ013_Handler               0x99cd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ014_Handler               0x99dd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ015_Handler               0x99ed   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ016_Handler               0x99fd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ017_Handler               0x9a0d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ018_Handler               0x9a1d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ019_Handler               0x9a2d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ020_Handler               0x9a3d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ021_Handler               0x9a4d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ022_Handler               0x9a5d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ023_Handler               0x9a6d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ024_Handler               0x9a7d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ025_Handler               0x9a8d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ026_Handler               0x9a9d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ027_Handler               0x9aad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ028_Handler               0x9abd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ029_Handler               0x9acd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ030_Handler               0x9add   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ031_Handler               0x9aed   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ032_Handler               0x9afd   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ033_Handler               0x9b0f   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ034_Handler               0x9b21   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ035_Handler               0x9b33   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ036_Handler               0x9b45   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ037_Handler               0x9b57   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ038_Handler               0x9b69   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ039_Handler               0x9b7b   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ040_Handler               0x9b8d   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ041_Handler               0x9b9f   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ042_Handler               0x9bb1   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ043_Handler               0x9bc3   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ044_Handler               0x9bd5   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ045_Handler               0x9be7   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ046_Handler               0x9bf9   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ047_Handler               0x9c0b   0x12  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ048_Handler               0x9c1d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ049_Handler               0x9c2d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ050_Handler               0x9c3d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ051_Handler               0x9c4d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ052_Handler               0x9c5d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ053_Handler               0x9c6d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ054_Handler               0x9c7d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ055_Handler               0x9c8d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ056_Handler               0x9c9d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ057_Handler               0x9cad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ058_Handler               0x9cbd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ059_Handler               0x9ccd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ060_Handler               0x9cdd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ061_Handler               0x9ced   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ062_Handler               0x9cfd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ063_Handler               0x9d0d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ064_Handler               0x9d1d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ065_Handler               0x9d2d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ066_Handler               0x9d3d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ067_Handler               0x9d4d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ068_Handler               0x9d5d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ069_Handler               0x9d6d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ070_Handler               0x9d7d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ071_Handler               0x9d8d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ072_Handler               0x9d9d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ073_Handler               0x9dad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ074_Handler               0x9dbd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ075_Handler               0x9dcd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ076_Handler               0x9ddd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ077_Handler               0x9ded   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ078_Handler               0x9dfd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ079_Handler               0x9e0d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ080_Handler               0x9e1d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ081_Handler               0x9e2d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ082_Handler               0x9e3d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ083_Handler               0x9e4f   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ084_Handler               0x9e5f   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ085_Handler               0x9e6f   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ086_Handler               0x9e85   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ087_Handler               0x9e95   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ088_Handler               0x9ea5   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ089_Handler               0x9eb5   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ090_Handler               0x9ec9   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ091_Handler               0x9ed9   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ092_Handler               0x9ee9   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ093_Handler               0x9ef9   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ094_Handler               0x9f09   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ095_Handler               0x9f19   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ096_Handler               0x9f29   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ097_Handler               0x9f3d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ098_Handler               0x9f4d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ099_Handler               0x9f5d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ100_Handler               0x9f6d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ101_Handler               0x9f7d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ102_Handler               0x9f8d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ103_Handler               0x9f9d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ104_Handler               0x9fad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ105_Handler               0x9fbd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ106_Handler               0x9fcd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ107_Handler               0x9fdd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ108_Handler               0x9fed   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ109_Handler               0x9ffd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ110_Handler               0xa00d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ111_Handler               0xa01d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ112_Handler               0xa02d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ113_Handler               0xa03d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ114_Handler               0xa04d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ115_Handler               0xa05d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ116_Handler               0xa06d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ117_Handler               0xa07d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ118_Handler               0xa08d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ119_Handler               0xa09d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ120_Handler               0xa0ad   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ121_Handler               0xa0bd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ122_Handler               0xa0cd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ123_Handler               0xa0dd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ124_Handler               0xa0ed   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ125_Handler               0xa0fd   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ126_Handler               0xa10d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ127_Handler               0xa11d   0x10  Code  Gb  hc32_ll_interrupts.o [3]
+IRQ128_Handler               0xc741         Code  Wk  startup_hc32f460.o [2]
+IRQ129_Handler               0xc745         Code  Wk  startup_hc32f460.o [2]
+IRQ130_Handler               0xc749         Code  Wk  startup_hc32f460.o [2]
+IRQ131_Handler               0xc74d         Code  Wk  startup_hc32f460.o [2]
+IRQ132_Handler               0xc751         Code  Wk  startup_hc32f460.o [2]
+IRQ133_Handler               0xc755         Code  Wk  startup_hc32f460.o [2]
+IRQ134_Handler               0xc759         Code  Wk  startup_hc32f460.o [2]
+IRQ135_Handler               0xc75d         Code  Wk  startup_hc32f460.o [2]
+IRQ136_Handler               0xc761         Code  Wk  startup_hc32f460.o [2]
+IRQ137_Handler               0xc765         Code  Wk  startup_hc32f460.o [2]
+IRQ138_Handler               0xc769         Code  Wk  startup_hc32f460.o [2]
+IRQ139_Handler               0xc76d         Code  Wk  startup_hc32f460.o [2]
+IRQ140_Handler               0xc771         Code  Wk  startup_hc32f460.o [2]
+IRQ141_Handler               0xc775         Code  Wk  startup_hc32f460.o [2]
+IRQ142_Handler               0xc779         Code  Wk  startup_hc32f460.o [2]
+IRQ143_Handler               0xc77d         Code  Wk  startup_hc32f460.o [2]
+KEYSCAN_Cmd                  0xb5d9   0x26  Code  Gb  hc32_ll_keyscan.o [3]
+KEYSCAN_GetKeyoutIdx         0xb2dd    0xa  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+KEYSCAN_Init                 0xb629  0x1aa  Code  Gb  hc32_ll_keyscan.o [3]
+KEYSCAN_StructInit           0xb5ff   0x2a  Code  Gb  hc32_ll_keyscan.o [3]
+LL_PERIPH_WE                 0xbdfd   0x3e  Code  Gb  hc32_ll.o [3]
+LL_PERIPH_WP                 0xbe3b   0x3e  Code  Gb  hc32_ll.o [3]
+MemManage_Handler            0xc729         Code  Wk  startup_hc32f460.o [2]
+NMI_Handler                  0xc721         Code  Wk  startup_hc32f460.o [2]
+PWC_FCG0_REG_Lock            0xbdb1    0x8  Code  Lc  hc32_ll.o [3]
+PWC_FCG0_REG_Unlock          0xbdb9    0x8  Code  Lc  hc32_ll.o [3]
+PWC_HighSpeedToHighPerformance
+                             0xc179   0x3a  Code  Gb  hc32_ll_pwc.o [3]
+PWC_REG_Lock                 0xbd99    0xe  Code  Lc  hc32_ll.o [3]
+PWC_REG_Unlock               0xbda7    0xa  Code  Lc  hc32_ll.o [3]
+PendSV_Handler               0xc73d         Code  Wk  startup_hc32f460.o [2]
+Region$$Table$$Base          0xc64c          --   Gb  - Linker created -
+Region$$Table$$Limit         0xc670          --   Gb  - Linker created -
+Reset_Handler                0xc539         Code  Wk  startup_hc32f460.o [2]
+SRAM_REG_Lock                0xbdc1    0xe  Code  Lc  hc32_ll.o [3]
+SRAM_REG_Unlock              0xbdcf    0xe  Code  Lc  hc32_ll.o [3]
+SRAM_SetWaitCycle            0xc0d1   0x9c  Code  Gb  hc32_ll_sram.o [3]
+SVC_Handler                  0xc735         Code  Wk  startup_hc32f460.o [2]
+SetSysClockDiv               0xa269  0x2e8  Code  Lc  hc32_ll_clk.o [3]
+SetSysClockSrc               0xa16f   0xfa  Code  Lc  hc32_ll_clk.o [3]
+SmartCard_CalculateBrr       0x872d  0x246  Code  Lc  hc32_ll_usart.o [3]
+SysTick_Config               0xab95   0x30  Code  Lc  hc32_ll_utility.o [3]
+SysTick_Delay                0xc08d   0x44  Code  Wk  hc32_ll_utility.o [3]
+SysTick_GetTick              0xc1c5    0xc  Code  Wk  hc32_ll_utility.o [3]
+SysTick_Handler              0xbc1b   0x4c  Code  Gb  main.o [4]
+SysTick_Handler::u16TickCnt
+                        0x1fff'8210    0x2  Data  Lc  main.o [4]
+SysTick_IncTick              0xbd55   0x18  Code  Wk  hc32_ll_utility.o [3]
+SysTick_Init                 0xbf3d   0x50  Code  Wk  hc32_ll_utility.o [3]
+SystemCoreClock         0x1fff'8214    0x4  Data  Gb  system_hc32f460.o [2]
+SystemCoreClockUpdate        0xac31   0xac  Code  Gb  system_hc32f460.o [2]
+SystemInit                   0xac21   0x10  Code  Gb  system_hc32f460.o [2]
+UART_CalculateBrr            0x830f  0x24c  Code  Lc  hc32_ll_usart.o [3]
+USART_ClearStatus            0x8c99   0x6e  Code  Gb  hc32_ll_usart.o [3]
+USART_FuncCmd                0x8bb5   0x86  Code  Gb  hc32_ll_usart.o [3]
+USART_GetBusClockFreq        0x8973   0x16  Code  Lc  hc32_ll_usart.o [3]
+USART_GetStatus              0x8c3b   0x5e  Code  Gb  hc32_ll_usart.o [3]
+USART_GetUsartClockFreq
+                             0x8989   0x4c  Code  Lc  hc32_ll_usart.o [3]
+USART_ReadData               0x8d19   0x2c  Code  Gb  hc32_ll_usart.o [3]
+USART_SetBaudrate            0x8d89   0xb0  Code  Gb  hc32_ll_usart.o [3]
+USART_UART_Init              0x8a17  0x186  Code  Gb  hc32_ll_usart.o [3]
+USART_UART_Receive           0x8ef3   0x86  Code  Gb  hc32_ll_usart.o [3]
+USART_UART_StructInit        0x89d5   0x42  Code  Gb  hc32_ll_usart.o [3]
+USART_UART_Trans             0x8e49   0xaa  Code  Gb  hc32_ll_usart.o [3]
+USART_WaitStatus             0x8281   0x8e  Code  Lc  hc32_ll_usart.o [3]
+USART_WriteData              0x8d45   0x44  Code  Gb  hc32_ll_usart.o [3]
+UsageFault_Handler           0xc731         Code  Wk  startup_hc32f460.o [2]
+__NVIC_ClearPendingIRQ       0xb291   0x20  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+__NVIC_EnableIRQ             0xb271   0x20  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+__NVIC_SetPriority           0xb2b1   0x2c  Code  Lc  ev_hc32f460_lqfp100_v2.o [1]
+__NVIC_SetPriority           0xab69   0x2c  Code  Lc  hc32_ll_utility.o [3]
+__NVIC_SystemReset           0xbc01   0x1a  Code  Lc  main.o [4]
+__aeabi_d2f                  0x9481         Code  Gb  DblToFlt.o [6]
+__aeabi_ddiv                 0x9239         Code  Gb  DblDiv.o [6]
+__aeabi_fadd                 0x94e9         Code  Gb  FltAddSub.o [6]
+__aeabi_ldiv0                0x96f1         Code  Gb  I64DivZer.o [7]
+__aeabi_memcpy4              0x9669         Code  Gb  ABImemcpy.o [7]
+__aeabi_memcpy8              0x9669         Code  Gb  ABImemcpy.o [7]
+__aeabi_ui2d                 0x964d         Code  Gb  U32ToDbl.o [6]
+__aeabi_ul2d                 0x91f1         Code  Gb  U64ToDbl.o [6]
+__aeabi_uldivmod             0x8fc1         Code  Gb  I64DivMod.o [7]
+__cmain                      0xc691         Code  Gb  cmain.o [7]
+__exit                       0xc6c5   0x14  Code  Gb  exit.o [8]
+__iar_copy_init3             0x8f97   0x2a  Code  Gb  copy_init3.o [7]
+__iar_data_init3             0xc625   0x28  Code  Gb  data_init.o [7]
+__iar_program_start          0xc6d9         Code  Gb  cstartup_M.o [7]
+__iar_zero_init3             0xc5bd   0x38  Code  Gb  zero_init3.o [7]
+__low_level_init             0xc6af    0x4  Code  Gb  low_level_init.o [5]
+__vector_table               0x8000         Data  Gb  startup_hc32f460.o [2]
+_call_main                   0xc69d         Code  Gb  cmain.o [7]
+_exit                        0xc6b9         Code  Gb  cexit.o [7]
+exit                         0xc6b3    0x4  Code  Gb  exit.o [5]
+m_apfnIrqHandler        0x1fff'8004  0x200  Data  Lc  hc32_ll_interrupts.o [3]
+m_u32GlobalKey          0x1fff'8204    0x4  Data  Lc  ev_hc32f460_lqfp100_v2.o [1]
+m_u32TickCount          0x1fff'820c    0x4  Data  Lc  hc32_ll_utility.o [3]
+m_u32TickStep           0x1fff'8208    0x4  Data  Lc  hc32_ll_utility.o [3]
+main                         0xbce7   0x4e  Code  Gb  main.o [4]
+u8ExtIntFlag            0x1fff'8000    0x1  Data  Lc  main.o [4]
+u8LedState              0x1fff'8212    0x1  Data  Lc  main.o [4]
+
+
+[1] = E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\bsp\ev_hc32f460_lqfp100_v2
+[2] = E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\cmsis
+[3] = E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\driver
+[4] = E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\output\debug\Obj\source
+[5] = dl7M_tln.a
+[6] = m7M_tl.a
+[7] = rt7M_tl.a
+[8] = shb_l.a
+
+  17'208 bytes of readonly  code memory
+   1'100 bytes of readonly  data memory
+   3'608 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

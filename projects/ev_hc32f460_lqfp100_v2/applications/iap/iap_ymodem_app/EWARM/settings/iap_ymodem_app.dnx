@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<settings>
+    <PlDriver>
+        <MemConfigValue>E:\ARGlass\NewARGlass\XiaoHua\HC32F460_DDL_Rev3.2.0\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM/../../../../../../drivers/cmsis/Device/HDSC/hc32f4xx/Source/IAR/svd/HC32F460.svd</MemConfigValue>
+    </PlDriver>
+    <PlCacheRanges>
+        <CustomRanges0>0 0 524288 1 2048</CustomRanges0>
+        <CustomRangesText0>Flash</CustomRangesText0>
+        <CustomRanges1>0 50334720 1020 1 2048</CustomRanges1>
+        <CustomRangesText1>OTP</CustomRangesText1>
+        <CustomRanges2>0 536838144 192512 0 2048</CustomRanges2>
+        <CustomRangesText2>SRAM</CustomRangesText2>
+        <CustomRanges3>0 537853952 4096 0 2048</CustomRanges3>
+        <CustomRangesText3>RET_SRAM</CustomRangesText3>
+        <CustomRanges4>0 1073741824 536870912 2 0</CustomRanges4>
+        <CustomRangesText4>Peripheral</CustomRangesText4>
+        <CustomRanges5>0 2550136832 67108864 1 2048</CustomRanges5>
+        <CustomRangesText5>QSPI</CustomRangesText5>
+        <CustomRanges6>0 2617245696 67108864 2 67108864</CustomRanges6>
+        <CustomRangesText6>QSPI_REG</CustomRangesText6>
+        <CustomRanges7>0 3758096384 536870912 2 0</CustomRanges7>
+        <CustomRangesText7>Private peripheral</CustomRangesText7>
+    </PlCacheRanges>
+    <Stack>
+        <FillEnabled>0</FillEnabled>
+        <OverflowWarningsEnabled>1</OverflowWarningsEnabled>
+        <WarningThreshold>90</WarningThreshold>
+        <SpWarningsEnabled>1</SpWarningsEnabled>
+        <WarnLogOnly>1</WarnLogOnly>
+        <UseTrigger>1</UseTrigger>
+        <TriggerName>main</TriggerName>
+        <LimitSize>0</LimitSize>
+        <ByteLimit>50</ByteLimit>
+    </Stack>
+    <Disassemble_mode>
+        <mode>0</mode>
+    </Disassemble_mode>
+    <Jet>
+        <DisableInterrupts>0</DisableInterrupts>
+        <LeaveRunning>0</LeaveRunning>
+        <MultiCoreRunAll>0</MultiCoreRunAll>
+    </Jet>
+    <ArmDriver>
+        <EnableCache>0</EnableCache>
+        <EnforceMemoryConfiguration>1</EnforceMemoryConfiguration>
+    </ArmDriver>
+    <LogFile>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ "$PROJ_DIR$\LogFile1.log"</LogFile>
+        <Category2>_ 2</Category2>
+    </LogFile>
+    <DisassembleMode>
+        <mode>0</mode>
+    </DisassembleMode>
+    <Breakpoints2>
+        <Count>0</Count>
+    </Breakpoints2>
+    <Aliases>
+        <Count>0</Count>
+        <SuppressDialog>0</SuppressDialog>
+    </Aliases>
+</settings>
