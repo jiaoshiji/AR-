@@ -528,7 +528,7 @@ void Test_GetFLash()//获取flash某个地址的值
 	ReadGamData(&u8CfgTestFlagData[0][0],TestFlashAddr,4);
 	ReadGamData2(&u8CfgTestFlagData[1][0],TestFlashAddr,4);
 }
-
+extern void JBD13_WriteReg_16(U32 RegAddr, U16 data);
 void InitCfg_CS_R(uint8_t panel)
 {
 	uint8_t u8CfgData[256];
@@ -546,6 +546,7 @@ void InitCfg_CS_R(uint8_t panel)
 	uint32_t errcnt1 = 0;
 	U32 u32SigleLen = 4;
 
+	JBD13_WriteReg_16(0x200200,0x0102);
 	for (k = 0; k < 2; k++)
 	{
 		if (k == 0)

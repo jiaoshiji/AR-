@@ -40,7 +40,7 @@ static void JBD13_SRAM_Init(void);
 static void JBD13_SetBrightness(U16 Brightness);
 static void JBD13_SetBrightnessPercent(U16 BrightnessPercent);
 void JBD13_WriteReg(uint32_t RegAddr, uint32_t data);
-static void JBD13_WriteReg_16(U32 RegAddr, U16 data);
+void JBD13_WriteReg_16(U32 RegAddr, U16 data);
 
 U16 JBD13_ReadReg(U32 RegAddr);
 static void SetCurJBD(U8 LR, U8 addr);
@@ -141,7 +141,7 @@ void JBD13_WriteRegBuf2(U32 RegAddr, U8* data, U32 len)
 }
 
 
-static void JBD13_WriteReg_16(U32 RegAddr, U16 data)
+void JBD13_WriteReg_16(U32 RegAddr, U16 data)
 {
 //    static uint8_t tx_buf[7];
     static uint8_t tx_buf[5];
@@ -533,7 +533,7 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200a14,0x02EE);                 // luminance 亮度1388（500）1F4（50）3E8（100）FF（255）
 
     // algorithm initialization算法初始化
-    JBD13_WriteReg_16(0x200200,0x007d);                 // gamma feature enabled with gamma lut 0 selected
+    //JBD13_WriteReg_16(0x200200,0x0102);                 // gamma feature enabled with gamma lut 0 selected
     JBD13_WriteReg_16(0x200202,0x0100);                 // demura feature enabled with 1x1 demura data format (1bit+7bit) selected
     JBD13_WriteReg_16(0x200204,0x03ff);                 // pixel remapping value
     JBD13_WriteReg_16(0x200a1c,0x0000);                 // X-axis start coordinate
@@ -656,7 +656,7 @@ static void JBD13_SetBrightnessPercent(U16 BrightnessPercent)
 }
 
 uint16_t Ramvalue[6] = {0};
-uint32_t TestRamAddr = 0x210000;
+uint32_t TestRamAddr = 0x250000;
 void Test_GetRam()
 {
 	static uint8_t flag = 0;
