@@ -570,8 +570,8 @@ void InitCfg_CS_R(uint8_t panel)
 			value5 |= u8CfgData[1] << 8;
 			value5 |= u8CfgData[2] << 16;
 			value5 |= u8CfgData[3] << 24;
-//			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
-			JBD13_WriteRegBuf2(detaddr,u8CfgData,u32SigleLen);
+			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
+//			JBD13_WriteRegBuf2(detaddr,u8CfgData,u32SigleLen);
 
 			value2 = JBD13_ReadReg(detaddr);
 			value3 = JBD13_ReadReg(detaddr+2);

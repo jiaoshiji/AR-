@@ -119,10 +119,15 @@ void JBD13_WriteRegBuf2(U32 RegAddr, U8* data, U32 len)
 	   tx_buf[1] = (RegAddr >> 8) & 0xFF;  // 地址中8位
 	   tx_buf[2] = RegAddr & 0xFF;         // 地址低8位
 
-	   tx_buf[3] = data[1];          // 数据最低8位（LSB）
-	   tx_buf[4] = data[0];    // 数据次低8位
-	   tx_buf[5] = data[3];   // 数据次高8位
-	   tx_buf[6] = data[2];   // 数据最高8位（MSB）
+//	   tx_buf[3] = data[1];          // 数据最低8位（LSB）
+//	   tx_buf[4] = data[0];    // 数据次低8位
+//	   tx_buf[5] = data[3];   // 数据次高8位
+//	   tx_buf[6] = data[2];   // 数据最高8位（MSB）
+
+	   tx_buf[3] = data[3];          // 数据最低8位（LSB）
+	   tx_buf[4] = data[2];    // 数据次低8位
+	   tx_buf[5] = data[1];   // 数据次高8位
+	   tx_buf[6] = data[0];   // 数据最高8位（MSB）
 
 //	   memcpy(&tx_buf[4], data, len);
 //	   memcpy(&tx_buf[3], data, len);
@@ -435,12 +440,12 @@ void JBD13_Init(void)
 
 #endif
 
-//    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
-//    InitCfg(0);
-//    SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
-//    InitCfg(1);
-//    SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
-//    InitCfg(2);
+    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
+    InitCfg(0);
+    SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
+    InitCfg(1);
+    SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
+    InitCfg(2);
 
     SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
     InitCfg_CS_R(0);
@@ -449,7 +454,7 @@ void JBD13_Init(void)
     SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
     InitCfg_CS_R(2);
 
-//    flash_iic();
+    flash_iic();
     while(SysTimer_GetCurMs() - u32Tick < 200)
     {
 
@@ -1223,11 +1228,11 @@ void flash_iic()
 #endif
 
     SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
-    JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+    JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-    JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+    JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
 
 	//CS_R
 	Read12BytesFromSPI_CS_R(spiStartAddr,buf);
@@ -1248,11 +1253,12 @@ void flash_iic()
 #endif
 
 	SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
-	JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+	 JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
+
 
 //两侧G
 	//CS_L
@@ -1274,11 +1280,12 @@ void flash_iic()
 #endif
 
 	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
-	JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+	 JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-    JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
+
 	//CS_R
 	Read12BytesFromSPI_CS_R(spiStartAddr1,buf);
 	#if 0
@@ -1297,11 +1304,12 @@ void flash_iic()
 	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
 #endif
 	SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
-	JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+	 JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
+
 
 //两侧B
 	//CS_L
@@ -1323,11 +1331,12 @@ void flash_iic()
 #endif
 
 	SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
-	JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+	 JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-    JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
+
 	//CS_R
 	Read12BytesFromSPI_CS_R(spiStartAddr2,buf);
 #if 0
@@ -1346,11 +1355,12 @@ void flash_iic()
 	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
 #endif
 	SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
-	JBD13_WriteReg_16(0x200c20,data1);
-	JBD13_WriteReg_16(0x200c22,data2);
+	 JBD13_WriteReg_16(0x200a24,data1);//offset
+	JBD13_WriteReg_16(0x200c22,data2);//rotation
 	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);
-	JBD13_WriteReg_16(0x200100,data6);
+	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+	JBD13_WriteReg_16(0x200100,data6);//c_reg
+
 
     //调镜像
     SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
