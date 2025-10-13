@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="com.iar.cdt.errorParser.com.iar.cdt.errorParser.ErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="out" artifactName="iap_ymodem_app" buildArtefactType="com.iar.cdt.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=com.iar.cdt.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" description="" id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513" name="Debug" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.dockerdpath=,org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=" parent="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0">
+					<folderInfo id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513." name="/" resourcePath="">
+						<toolChain id="iar.arm.toolchain.project.exe.configuration.debug.toolchain.v8.0.0.1841497972" name="IAR Toolchain for Arm - (9.x)" superClass="iar.arm.toolchain.project.exe.configuration.debug.toolchain.v8.0.0">
+							<option id="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0.903037277" name="Processor core:" superClass="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGProcessor::descriptor.OGProcessor::Cores::kCortexM4.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.endianMode.v8.0.0.524487448" name="Endian mode:" superClass="iar.arm.toolchain.option.endianMode.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.bigEndianFormat.v8.0.0.866489571" name="Big-endian format:" superClass="iar.arm.toolchain.option.bigEndianFormat.v8.0.0" value="iar.arm.toolchain.option.bigEndianFormat.BE8.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.bufferedOutput.v8.0.0.1102174647" name="Buffered terminal output" superClass="iar.arm.toolchain.option.bufferedOutput.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.mfc.v8.0.0.1585037731" name="Enable multi-file compilation" superClass="iar.arm.toolchain.option.mfc.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfig.v8.0.0.1985779361" name="Library:" superClass="iar.arm.toolchain.option.libraryConfig.v8.0.0" value="iar.arm.toolchain.option.libraryConfig.full.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.deviceInfo.v8.0.0.1745900593" name="Device info storage option" superClass="iar.arm.toolchain.option.deviceInfo.v8.0.0" value="config/devices/XHSC/HC32F4/HC32F460/HC32F460xE.menu" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceName.v8.0.0.718034148" name="Device (change with Project &gt; Select Device...)" superClass="iar.arm.toolchain.option.deviceName.v8.0.0" value="XHSC HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceTag.v8.0.0.2010946137" name="Device tag storage option" superClass="iar.arm.toolchain.option.deviceTag.v8.0.0" value="HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.executionMode.v9.0.0.375208680" name="Execution mode" superClass="iar.arm.toolchain.option.executionMode.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0.1108406054" name="DSP Extension" superClass="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0" value="true" valueType="boolean"/>
+							<option id="iar.arm.toolchain.option.useTrustZone.v8.0.0.423362398" name="Use TrustZone" superClass="iar.arm.toolchain.option.useTrustZone.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0.233611150" name="FPU" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor.TaChipInfo::PossibleFPUs::kNoFpu.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0.1860037080" name="D registers" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.TaChipInfo::MaxFPUregs::kVFP_Dreg_noopt.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0.652688947" name="Advanced SIMD (NEON)" superClass="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.abi.v9.0.0.378124033" name="Data model" superClass="iar.arm.toolchain.option.abi.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.useCMSIS.v8.0.0.1011718781" name="Use CMSIS" superClass="iar.arm.toolchain.option.useCMSIS.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfigFile.v8.0.0.65221374" name="Configuration file:" superClass="iar.arm.toolchain.option.libraryConfigFile.v8.0.0" value="${TOOLKIT_DIR}/inc/c/DLib_Config_Full.h" valueType="string"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0.1549233560" name="Library low-level&#10;interface implementation&#10;(Cortex-M cores):" superClass="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterface.v8.0.0.1550547904" name="Library low-level&#10;interface implementation:" superClass="iar.arm.toolchain.option.lowLevelInterface.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0.1677825443" name="Pointer authentication (PACBTI)" superClass="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0"/>
+							<option id="iar.arm.toolchain.option.semihosted.v8.0.0.1328608130" name="Include semihosting interface" superClass="iar.arm.toolchain.option.semihosted.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.useDSPLibrary.v8.0.0.1929970772" name="DSP Library" superClass="iar.arm.toolchain.option.useDSPLibrary.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.threaded_lib.v8.0.0.1685411441" name="Enable thread support in library" superClass="iar.arm.toolchain.option.threaded_lib.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcEnable.v8.0.0.115442387" name="Enable" superClass="iar.arm.toolchain.option.AgatonSax::rtcEnable.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcEnableBounds.v8.0.0.914147133" name="Enable bounds checking" superClass="iar.arm.toolchain.option.AgatonSax::rtcEnableBounds.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcTrackPtrBounds.v8.0.0.1148340506" name="Track pointer bounds" superClass="iar.arm.toolchain.option.AgatonSax::rtcTrackPtrBounds.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckAccesses.v8.0.0.786803517" name="Check accesses" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckAccesses.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcGenerateEntries.v8.0.0.817711173" name="Generate functions callable from non-instrumented code" superClass="iar.arm.toolchain.option.AgatonSax::rtcGenerateEntries.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers_icc.v8.0.0.1689994494" name="Check pointers from non-&#10;instrumented functions" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers_icc.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntOverflow.v8.0.0.1194206382" name="Integer overflow" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclUnsigned.v8.0.0.353571350" name="Including unsigned" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclUnsigned.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntConversion.v8.0.0.2127964418" name="Integer conversion" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntConversion.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclExplicit.v8.0.0.1635981421" name="Including explicit casts" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclExplicit.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntShiftOverflow.v8.0.0.2073243794" name="Integer shift overflow" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntShiftOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclUnsignedShiftOverflow.v8.0.0.326769165" name="Including unsigned shifts" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclUnsignedShiftOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcUnhandledCase.v8.0.0.944977347" name="Unhandled switch case" superClass="iar.arm.toolchain.option.AgatonSax::rtcUnhandledCase.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcDivByZero.v8.0.0.45390197" name="Division by zero" superClass="iar.arm.toolchain.option.AgatonSax::rtcDivByZero.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.printfFormatter.v8.0.0.2105859727" name="Printf formatter:" superClass="iar.arm.toolchain.option.printfFormatter.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.printfFormatterMultibyte.v8.0.0.1225769787" name="Enable multibyte support" superClass="iar.arm.toolchain.option.printfFormatterMultibyte.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.scanfFormatter.v8.0.0.842835843" name="Scanf formatter:" superClass="iar.arm.toolchain.option.scanfFormatter.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.scanfFormatterMultibyte.v8.0.0.1046859050" name="Enable multibyte support" superClass="iar.arm.toolchain.option.scanfFormatterMultibyte.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcDebugHeap.v8.0.0.1187015665" name="Use checked heap" superClass="iar.arm.toolchain.option.AgatonSax::rtcDebugHeap.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers.v8.0.0.667779617" name="Check pointers from non-&#10;instrumented memory" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcNrTrackedPointers.v8.0.0.1637333183" name="Number of entries:" superClass="iar.arm.toolchain.option.AgatonSax::rtcNrTrackedPointers.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGLibraryOptions2::heapSelection.v8.0.0.1334369101" name="Heap selection" superClass="iar.arm.toolchain.option.OGLibraryOptions2::heapSelection.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.trustZoneMode.v8.0.0.733226588" name="TrustZone Mode:" superClass="iar.arm.toolchain.option.trustZoneMode.v8.0.0"/>
+							<targetPlatform binaryParser="org.eclipse.cdt.core.ELF" id="iar.arm.toolchain.targetPlatform.v8.0.0.498159746" isAbstract="false" name="IAR Target platform for Arm (ELF)" osList="win32,linux" superClass="iar.arm.toolchain.targetPlatform.v8.0.0"/>
+							<builder buildPath="${workspace_loc:/iap_ymodem_app}/Debug" id="iar.arm.toolchain.builder.v8.0.0.1190452293" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="CDT Internal Builder" superClass="iar.arm.toolchain.builder.v8.0.0"/>
+							<tool id="iar.arm.toolchain.compiler.v8.0.0.505157361" name="IAR C/C++ Compiler for Arm" superClass="iar.arm.toolchain.compiler.v8.0.0">
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0.1542610700" name="Generate debug information" superClass="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option defaultValue="iar.arm.toolchain.compiler.option.optLevel.none.v8.0.0" id="iar.arm.toolchain.compiler.option.optLevel.v8.0.0.1915115369" name="Optimization level:" superClass="iar.arm.toolchain.compiler.option.optLevel.v8.0.0" valueType="enumerated"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optCSE.v8.0.0.84366374" name="Disable common subexpression elimination" superClass="iar.arm.toolchain.compiler.option.optCSE.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optUnroll.v8.0.0.1456131962" name="Disable loop unrolling" superClass="iar.arm.toolchain.compiler.option.optUnroll.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optInline.v8.0.0.361803850" name="Disable function inlining" superClass="iar.arm.toolchain.compiler.option.optInline.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optCodeMotion.v8.0.0.1642229608" name="Disable code motion" superClass="iar.arm.toolchain.compiler.option.optCodeMotion.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optAliasAnalysis.v8.0.0.2124316197" name="Disable type-based alias analysis" superClass="iar.arm.toolchain.compiler.option.optAliasAnalysis.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optStaticClustering.v8.0.0.1105052997" name="Disable static clustering" superClass="iar.arm.toolchain.compiler.option.optStaticClustering.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optScheduling.v8.0.0.421765085" name="Disable instruction scheduling" superClass="iar.arm.toolchain.compiler.option.optScheduling.v8.0.0" valueType="boolean"/>
+								<option id="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0.2039297108" name="Processor mode:" superClass="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0" value="iar.arm.toolchain.compiler.option.cpuMode.thumb.v8.0.0" valueType="enumerated"/>
+								<option id="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0.622739301" name="Compiler extra options from device i79 file" superClass="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0"/>
+								<option id="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0.1520507572" name="No data reads in code memory" superClass="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0.1565306950" name="Preinclude file:" superClass="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0" valueType="includeFiles"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.defines.v8.0.0.881920462" name="Defined Symbols:" superClass="iar.arm.toolchain.compiler.option.defines.v8.0.0" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="__DEBUG=1"/>
+									<listOptionValue builtIn="false" value="HC32F460=1"/>
+									<listOptionValue builtIn="false" value="USE_DDL_DRIVER=1"/>
+									<listOptionValue builtIn="false" value="APP_DEBUG=1"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.language.v8.0.0.1788585139" name="Language" superClass="iar.arm.toolchain.compiler.option.language.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.incPaths.v8.0.0.1781077969" name="Additional include directories" superClass="iar.arm.toolchain.compiler.option.incPaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Device/HDSC/hc32f4xx/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/hc32_ll_driver/inc&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/ev_hc32f460_lqfp100_v2&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib/device_class&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib/device_core&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/w25qxx&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/24cxx&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/wm8731&quot;"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0.318025787" name="Enable remarks" superClass="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0.1442096561" name="Treat these as remarks:" superClass="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.suppress.v8.0.0.658066555" name="Suppress these diagnostics:" superClass="iar.arm.toolchain.compiler.option.suppress.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0.1007101901" name="Treat these as warnings:" superClass="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0.1595521572" name="Treat all warnings as errors" superClass="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0.825770379" name="Wrap compiler diagnostics" superClass="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0.1216777692" name="Use C++ inline semantics" superClass="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0.297709041" name="Use command line options" superClass="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0"/>
+								<inputType id="iar.arm.toolchain.compiler.inputType.c.v8.0.0.457740584" name="IAR C/C++ Compiler Input Type" superClass="iar.arm.toolchain.compiler.inputType.c.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.assembler.v8.0.0.1194589057" name="IAR Assembler for Arm" superClass="iar.arm.toolchain.assembler.v8.0.0">
+								<option defaultValue="true" id="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0.689026177" name="Generate debug information" superClass="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0.1405782934" name="Allow alternative register names, mnemonics and operands" superClass="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0.1553047123" name="Output list file" superClass="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0.1777962591" name="Omit header" superClass="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0.1809246266" name="Include listing" superClass="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0.1765181879" name="#included text" superClass="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0.1692381017" name="Macro definitions" superClass="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0.594008086" name="Macro expansions" superClass="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0.1920010338" name="Macro execution info" superClass="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0.1502870103" name="Assembled lines only" superClass="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0.699606199" name="Multiline code" superClass="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0.1795849896" name="Include cross reference" superClass="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0.1097685552" name="#defines" superClass="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0.1148586727" name="Internal symbols" superClass="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0.2057053154" name="Dual line spacing" superClass="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0.722533342" name="Tab spacing:" superClass="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0" value="8" valueType="string"/>
+								<option id="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0.371685429" name="No data reads in code memory" superClass="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0.1062401464" name="Macro quote characters:" superClass="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0.606830963" name="User symbols are case sensitive" superClass="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0.169729555" name="Enable multibyte support" superClass="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0.752264232" name="Use command line options:" superClass="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.assembler.option.includePaths.v8.0.0.9032697" name="Additional include directories:" superClass="iar.arm.toolchain.assembler.option.includePaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0.154452551" name="Defined symbols:" superClass="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0" valueType="definedSymbols"/>
+								<inputType id="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0.839865268" name="IAR Assembler input type for Arm (asm, s)" superClass="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.linker.v8.0.0.1511611832" name="IAR Linker for Arm" superClass="iar.arm.toolchain.linker.v8.0.0">
+								<option id="iar.arm.toolchain.linker.option.icfFile.v8.0.0.1031213672" name="Linker configuration file:" superClass="iar.arm.toolchain.linker.option.icfFile.v8.0.0" value="${TOOLKIT_DIR}/config/linker/XHSC/HC32F460xE.icf" valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0.410454672" name="IElfToolPostProcess" superClass="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0.1038578055" name="Linker extra options from device i79 file" superClass="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0.1699004545" name="Additional libraries" superClass="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0" valueType="libs"/>
+								<option id="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0.1410674207" name="Default input file encoding" superClass="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0.640953902" name="Text output file encoding" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0.1327174140" name="With BOM" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptions.v8.0.0.1123099795" name="Use command line options:" superClass="iar.arm.toolchain.linker.option.extraOptions.v8.0.0" value=" " valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0.1059568928" name="Section:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0.1685543095" name="Align:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.fill.v8.0.0.654233816" name="Fill unused code memory" superClass="iar.arm.toolchain.linker.option.fill.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillPattern.v8.0.0.1907174945" name="Fill pattern:" superClass="iar.arm.toolchain.linker.option.fillPattern.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillStart.v8.0.0.563607894" name="Start address:" superClass="iar.arm.toolchain.linker.option.fillStart.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillEnd.v8.0.0.1168793382" name="End address:" superClass="iar.arm.toolchain.linker.option.fillEnd.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0.1943793875" name="Generate checksum" superClass="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumSize.v8.0.0.664362956" name="Checksum size:" superClass="iar.arm.toolchain.linker.option.checksumSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0.225685572" name="Alignment:" superClass="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumType.v8.0.0.1332514040" name="Algorithm:" superClass="iar.arm.toolchain.linker.option.checksumType.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0.1961958415" name="Crc polynomial:" superClass="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0.1148661201" name="Result in full size" superClass="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.complement.v8.0.0.738791037" name="Complement:" superClass="iar.arm.toolchain.linker.option.complement.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.bitOrder.v8.0.0.1188828928" name="Bit order:" superClass="iar.arm.toolchain.linker.option.bitOrder.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0.21205439" name="Reverse byte order within word" superClass="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.initialValue.v8.0.0.1959825237" name="Initial value:" superClass="iar.arm.toolchain.linker.option.initialValue.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.useAsInput.v8.0.0.1939132884" name="Use as input" superClass="iar.arm.toolchain.linker.option.useAsInput.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0.310039749" name="Checksum unit size:" superClass="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0.1814228368" name="Raw binary image file:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0.151075261" name="Symbol:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0.59592694" name="Configuration file symbol definitions" superClass="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0" valueType="stringList">
+									<listOptionValue builtIn="false" value="_LINK_FLASH_=0"/>
+									<listOptionValue builtIn="false" value="_HC32F460_512K_=1"/>
+									<listOptionValue builtIn="false" value="ICG_ENABLE=1"/>
+								</option>
+								<option id="iar.arm.toolchain.linker.option.programEntry.v8.0.0.2033364903" name="Entry symbol:" superClass="iar.arm.toolchain.linker.option.programEntry.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryOverride.v8.0.0.212463310" name="Override default program entry" superClass="iar.arm.toolchain.linker.option.entryOverride.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0.981684467" name="Defined by application" superClass="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.suppressThese.v8.0.0.1274374796" name="Suppress these diagnostics (e.g. e106):" superClass="iar.arm.toolchain.linker.option.suppressThese.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0.274969696" name="Treat these as warnings:" superClass="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0.137031825" name="Treat these as errors:" superClass="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0.869628037" name="Enable remarks" superClass="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0.1246993499" name="Treat these as remarks:" superClass="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0.1475195008" name="Treat all warnings as errors" superClass="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.imageInput.v8.0.0.889067306" name="Raw binary image (LEGACY):" superClass="iar.arm.toolchain.linker.option.imageInput.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.performVFE.v8.0.0.8322867" name="Perform C++ Virtual Function Elimination" superClass="iar.arm.toolchain.linker.option.performVFE.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.forceVFE.v8.0.0.1310993161" name="Even if some modules are missing VFE information" superClass="iar.arm.toolchain.linker.option.forceVFE.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.outFormat.v8.0.0.1003075273" name="Output format:" superClass="iar.arm.toolchain.linker.option.outFormat.v8.0.0" value="iar.arm.toolchain.linker.option.outFormat.intelExtended.v8.0.0" valueType="enumerated"/>
+								<option id="iar.arm.toolchain.linker.option.overrideDefaultOutputFile.v8.0.0.1400130731" name="Override default output file" superClass="iar.arm.toolchain.linker.option.overrideDefaultOutputFile.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.generateAdditonalOutput.v8.0.0.804227375" name="Generate additional output" superClass="iar.arm.toolchain.linker.option.generateAdditonalOutput.v8.0.0" value="true" valueType="boolean"/>
+								<inputType id="iar.arm.toolchain.linker.inputType.object.v8.0.0.675152295" name="IAR Linker Input Type for Arm (o)" superClass="iar.arm.toolchain.linker.inputType.object.v8.0.0">
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+								</inputType>
+							</tool>
+							<tool id="iar.arm.toolchain.archive.v8.0.0.697039009" name="IAR Library Builder for Arm" superClass="iar.arm.toolchain.archive.v8.0.0"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_24cxx.c|drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_wm8731.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="iar.arm.toolchain.project.exe.configuration.release.v8.0.0.1690768145">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="iar.arm.toolchain.project.exe.configuration.release.v8.0.0.1690768145" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="com.iar.cdt.errorParser.com.iar.cdt.errorParser.ErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="out" artifactName="iap_ymodem_app" buildArtefactType="com.iar.cdt.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=com.iar.cdt.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release" description="" id="iar.arm.toolchain.project.exe.configuration.release.v8.0.0.1690768145" name="Release" optionalBuildProperties="" parent="iar.arm.toolchain.project.exe.configuration.release.v8.0.0">
+					<folderInfo id="iar.arm.toolchain.project.exe.configuration.release.v8.0.0.1690768145." name="/" resourcePath="">
+						<toolChain id="iar.arm.toolchain.project.exe.configuration.release.toolchain.v8.0.0.2103496679" name="IAR Toolchain for Arm - (9.x)" superClass="iar.arm.toolchain.project.exe.configuration.release.toolchain.v8.0.0">
+							<option id="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0.630587129" name="Processor core:" superClass="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGProcessor::descriptor.OGProcessor::Cores::kCortexM4.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.endianMode.v8.0.0.486409690" name="Endian mode:" superClass="iar.arm.toolchain.option.endianMode.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.bigEndianFormat.v8.0.0.880673515" name="Big-endian format:" superClass="iar.arm.toolchain.option.bigEndianFormat.v8.0.0" value="iar.arm.toolchain.option.bigEndianFormat.BE8.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.bufferedOutput.v8.0.0.2130809007" name="Buffered terminal output" superClass="iar.arm.toolchain.option.bufferedOutput.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.mfc.v8.0.0.364581900" name="Enable multi-file compilation" superClass="iar.arm.toolchain.option.mfc.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfig.v8.0.0.1659789242" name="Library:" superClass="iar.arm.toolchain.option.libraryConfig.v8.0.0" value="iar.arm.toolchain.option.libraryConfig.full.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.deviceInfo.v8.0.0.1683015362" name="Device info storage option" superClass="iar.arm.toolchain.option.deviceInfo.v8.0.0" value="config/devices/XHSC/HC32F4/HC32F460/HC32F460xE.menu" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceName.v8.0.0.1224640515" name="Device (change with Project &gt; Select Device...)" superClass="iar.arm.toolchain.option.deviceName.v8.0.0" value="XHSC HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceTag.v8.0.0.1298706892" name="Device tag storage option" superClass="iar.arm.toolchain.option.deviceTag.v8.0.0" value="HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.executionMode.v9.0.0.1519739012" name="Execution mode" superClass="iar.arm.toolchain.option.executionMode.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0.1734014896" name="DSP Extension" superClass="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0" value="true" valueType="boolean"/>
+							<option id="iar.arm.toolchain.option.useTrustZone.v8.0.0.12275328" name="Use TrustZone" superClass="iar.arm.toolchain.option.useTrustZone.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0.1224343855" name="FPU" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor.TaChipInfo::PossibleFPUs::kVFPv4sp.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0.1444786009" name="D registers" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.TaChipInfo::MaxFPUregs::kVFP_D16.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0.1373665474" name="Advanced SIMD (NEON)" superClass="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.abi.v9.0.0.999986734" name="Data model" superClass="iar.arm.toolchain.option.abi.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.useCMSIS.v8.0.0.453349080" name="Use CMSIS" superClass="iar.arm.toolchain.option.useCMSIS.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfigFile.v8.0.0.917689762" name="Configuration file:" superClass="iar.arm.toolchain.option.libraryConfigFile.v8.0.0" value="${TOOLKIT_DIR}/INC/c/DLib_Config_Full.h" valueType="string"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0.773883777" name="Library low-level&#10;interface implementation&#10;(Cortex-M cores):" superClass="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterface.v8.0.0.89880922" name="Library low-level&#10;interface implementation:" superClass="iar.arm.toolchain.option.lowLevelInterface.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0.1379368589" name="Pointer authentication (PACBTI)" superClass="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0"/>
+							<option id="iar.arm.toolchain.option.semihosted.v8.0.0.321024637" name="Include semihosting interface" superClass="iar.arm.toolchain.option.semihosted.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.useDSPLibrary.v8.0.0.397924896" name="DSP Library" superClass="iar.arm.toolchain.option.useDSPLibrary.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.threaded_lib.v8.0.0.294165221" name="Enable thread support in library" superClass="iar.arm.toolchain.option.threaded_lib.v8.0.0"/>
+							<targetPlatform binaryParser="org.eclipse.cdt.core.ELF" id="iar.arm.toolchain.targetPlatform.v8.0.0.1759399393" isAbstract="false" name="IAR Target platform for Arm (ELF)" osList="win32,linux" superClass="iar.arm.toolchain.targetPlatform.v8.0.0"/>
+							<builder buildPath="${workspace_loc:/iap_ymodem_app}/Release" id="iar.arm.toolchain.builder.v8.0.0.361110268" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="CDT Internal Builder" superClass="iar.arm.toolchain.builder.v8.0.0"/>
+							<tool id="iar.arm.toolchain.compiler.v8.0.0.1347959248" name="IAR C/C++ Compiler for Arm" superClass="iar.arm.toolchain.compiler.v8.0.0">
+								<option defaultValue="false" id="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0.898887901" name="Generate debug information" superClass="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option defaultValue="iar.arm.toolchain.compiler.option.optLevel.highBalance.v8.0.0" id="iar.arm.toolchain.compiler.option.optLevel.v8.0.0.268540826" name="Optimization level:" superClass="iar.arm.toolchain.compiler.option.optLevel.v8.0.0" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.defines.v8.0.0.1060138146" name="Defined Symbols:" superClass="iar.arm.toolchain.compiler.option.defines.v8.0.0" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="HC32F460=1"/>
+									<listOptionValue builtIn="false" value="USE_DDL_DRIVER=1"/>
+									<listOptionValue builtIn="false" value="NDEBUG"/>
+									<listOptionValue builtIn="false" value="NDEBUG"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0.465681336" name="Processor mode:" superClass="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0" value="iar.arm.toolchain.compiler.option.cpuMode.thumb.v8.0.0" valueType="enumerated"/>
+								<option id="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0.1747419395" name="Compiler extra options from device i79 file" superClass="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0"/>
+								<option id="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0.500132273" name="No data reads in code memory" superClass="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0.1406597544" name="Preinclude file:" superClass="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0" valueType="includeFiles"/>
+								<option id="iar.arm.toolchain.compiler.option.language.v8.0.0.423364661" name="Language" superClass="iar.arm.toolchain.compiler.option.language.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.incPaths.v8.0.0.2091673466" name="Additional include directories" superClass="iar.arm.toolchain.compiler.option.incPaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Device/HDSC/hc32f4xx/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/hc32_ll_driver/inc&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/ev_hc32f460_lqfp100_v2&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0.1034862440" name="Enable remarks" superClass="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0.1386812209" name="Treat these as remarks:" superClass="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.suppress.v8.0.0.552429173" name="Suppress these diagnostics:" superClass="iar.arm.toolchain.compiler.option.suppress.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0.764148271" name="Treat these as warnings:" superClass="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0.2116424484" name="Treat all warnings as errors" superClass="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0.1896358297" name="Wrap compiler diagnostics" superClass="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0.1656207819" name="Use C++ inline semantics" superClass="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0.871350481" name="Use command line options" superClass="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0"/>
+								<inputType id="iar.arm.toolchain.compiler.inputType.c.v8.0.0.2026677588" name="IAR C/C++ Compiler Input Type" superClass="iar.arm.toolchain.compiler.inputType.c.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.assembler.v8.0.0.1688956306" name="IAR Assembler for Arm" superClass="iar.arm.toolchain.assembler.v8.0.0">
+								<option defaultValue="false" id="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0.1865775580" name="Generate debug information" superClass="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0.2130356432" name="Allow alternative register names, mnemonics and operands" superClass="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0.2021623875" name="Output list file" superClass="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0.1339913084" name="Omit header" superClass="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0.115818369" name="Include listing" superClass="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0.1095770863" name="#included text" superClass="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0.87186346" name="Macro definitions" superClass="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0.704741149" name="Macro expansions" superClass="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0.1781589603" name="Macro execution info" superClass="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0.1473896117" name="Assembled lines only" superClass="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0.1503570562" name="Multiline code" superClass="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0.2046735916" name="Include cross reference" superClass="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0.1549410312" name="#defines" superClass="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0.1511072029" name="Internal symbols" superClass="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0.1480777648" name="Dual line spacing" superClass="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0.1425573800" name="Tab spacing:" superClass="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0" value="8" valueType="string"/>
+								<option id="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0.280409163" name="No data reads in code memory" superClass="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0.1489260710" name="Macro quote characters:" superClass="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0.1033931814" name="User symbols are case sensitive" superClass="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0.1606326872" name="Enable multibyte support" superClass="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0.693752336" name="Use command line options:" superClass="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.assembler.option.includePaths.v8.0.0.1152018565" name="Additional include directories:" superClass="iar.arm.toolchain.assembler.option.includePaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0.627231512" name="Defined symbols:" superClass="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0" valueType="definedSymbols"/>
+								<inputType id="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0.1699089280" name="IAR Assembler input type for Arm (asm, s)" superClass="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.linker.v8.0.0.2096020469" name="IAR Linker for Arm" superClass="iar.arm.toolchain.linker.v8.0.0">
+								<option id="iar.arm.toolchain.linker.option.icfFile.v8.0.0.1543984946" name="Linker configuration file:" superClass="iar.arm.toolchain.linker.option.icfFile.v8.0.0" value="${TOOLKIT_DIR}/config/linker/XHSC/HC32F460xE.icf" valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0.588335596" name="IElfToolPostProcess" superClass="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0.1670886710" name="Linker extra options from device i79 file" superClass="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0.1798748881" name="Additional libraries" superClass="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0" valueType="libs"/>
+								<option id="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0.1784296332" name="Default input file encoding" superClass="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0.2005259239" name="Text output file encoding" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0.347913690" name="With BOM" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptions.v8.0.0.1994811303" name="Use command line options:" superClass="iar.arm.toolchain.linker.option.extraOptions.v8.0.0" value=" " valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0.931258256" name="Section:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0.1722787722" name="Align:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.fill.v8.0.0.1874803545" name="Fill unused code memory" superClass="iar.arm.toolchain.linker.option.fill.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillPattern.v8.0.0.1859289158" name="Fill pattern:" superClass="iar.arm.toolchain.linker.option.fillPattern.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillStart.v8.0.0.631052764" name="Start address:" superClass="iar.arm.toolchain.linker.option.fillStart.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillEnd.v8.0.0.1140851061" name="End address:" superClass="iar.arm.toolchain.linker.option.fillEnd.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0.576543561" name="Generate checksum" superClass="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumSize.v8.0.0.1033689113" name="Checksum size:" superClass="iar.arm.toolchain.linker.option.checksumSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0.404940142" name="Alignment:" superClass="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumType.v8.0.0.565301874" name="Algorithm:" superClass="iar.arm.toolchain.linker.option.checksumType.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0.162531682" name="Crc polynomial:" superClass="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0.1646630596" name="Result in full size" superClass="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.complement.v8.0.0.1940160393" name="Complement:" superClass="iar.arm.toolchain.linker.option.complement.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.bitOrder.v8.0.0.739735737" name="Bit order:" superClass="iar.arm.toolchain.linker.option.bitOrder.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0.1176709174" name="Reverse byte order within word" superClass="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.initialValue.v8.0.0.1039746142" name="Initial value:" superClass="iar.arm.toolchain.linker.option.initialValue.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.useAsInput.v8.0.0.378069575" name="Use as input" superClass="iar.arm.toolchain.linker.option.useAsInput.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0.902582626" name="Checksum unit size:" superClass="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0.1589831102" name="Raw binary image file:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0.472354265" name="Symbol:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0.979498764" name="Configuration file symbol definitions" superClass="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0" valueType="stringList">
+									<listOptionValue builtIn="false" value="_LINK_FLASH_= 0"/>
+									<listOptionValue builtIn="false" value="_HC32F460_512K_= 1"/>
+								</option>
+								<option id="iar.arm.toolchain.linker.option.programEntry.v8.0.0.180170944" name="Entry symbol:" superClass="iar.arm.toolchain.linker.option.programEntry.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryOverride.v8.0.0.1116773058" name="Override default program entry" superClass="iar.arm.toolchain.linker.option.entryOverride.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0.186302708" name="Defined by application" superClass="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.suppressThese.v8.0.0.1782973215" name="Suppress these diagnostics (e.g. e106):" superClass="iar.arm.toolchain.linker.option.suppressThese.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0.1874247741" name="Treat these as warnings:" superClass="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0.1550548878" name="Treat these as errors:" superClass="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0.656560571" name="Enable remarks" superClass="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0.1090886620" name="Treat these as remarks:" superClass="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0.913023186" name="Treat all warnings as errors" superClass="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0"/>
+								<inputType id="iar.arm.toolchain.linker.inputType.object.v8.0.0.1269357599" name="IAR Linker Input Type for Arm (o)" superClass="iar.arm.toolchain.linker.inputType.object.v8.0.0">
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+								</inputType>
+							</tool>
+							<tool id="iar.arm.toolchain.archive.v8.0.0.1990541891" name="IAR Library Builder for Arm" superClass="iar.arm.toolchain.archive.v8.0.0"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_wm8731.c|drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_24cxx.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513.1316152870">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513.1316152870" moduleId="org.eclipse.cdt.core.settings" name="BinFile">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="com.iar.cdt.errorParser.com.iar.cdt.errorParser.ErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="iap_ymodem_app" buildArtefactType="com.iar.cdt.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=com.iar.cdt.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" description="GenUpdateFile" id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513.1316152870" name="BinFile" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.dockerdpath=,org.eclipse.cdt.docker.launcher.containerbuild.property.enablement=null,org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.image=null,org.eclipse.cdt.docker.launcher.containerbuild.property.connection=null" parent="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0" postbuildStep="">
+					<folderInfo id="iar.arm.toolchain.project.exe.configuration.debug.v8.0.0.382376513.1316152870." name="/" resourcePath="">
+						<toolChain id="iar.arm.toolchain.project.exe.configuration.debug.toolchain.v8.0.0.221891982" name="IAR Toolchain for Arm - (9.x)" superClass="iar.arm.toolchain.project.exe.configuration.debug.toolchain.v8.0.0">
+							<option id="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0.762764631" name="Processor core:" superClass="iar.arm.toolchain.option.OGProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGProcessor::descriptor.OGProcessor::Cores::kCortexM4.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.endianMode.v8.0.0.32522759" name="Endian mode:" superClass="iar.arm.toolchain.option.endianMode.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.bigEndianFormat.v8.0.0.1323017132" name="Big-endian format:" superClass="iar.arm.toolchain.option.bigEndianFormat.v8.0.0" value="iar.arm.toolchain.option.bigEndianFormat.BE8.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.bufferedOutput.v8.0.0.1463517550" name="Buffered terminal output" superClass="iar.arm.toolchain.option.bufferedOutput.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.mfc.v8.0.0.507803402" name="Enable multi-file compilation" superClass="iar.arm.toolchain.option.mfc.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfig.v8.0.0.792846245" name="Library:" superClass="iar.arm.toolchain.option.libraryConfig.v8.0.0" value="iar.arm.toolchain.option.libraryConfig.full.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.deviceInfo.v8.0.0.2113118819" name="Device info storage option" superClass="iar.arm.toolchain.option.deviceInfo.v8.0.0" value="config/devices/XHSC/HC32F4/HC32F460/HC32F460xE.menu" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceName.v8.0.0.1949385407" name="Device (change with Project &gt; Select Device...)" superClass="iar.arm.toolchain.option.deviceName.v8.0.0" value="XHSC HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.deviceTag.v8.0.0.351023366" name="Device tag storage option" superClass="iar.arm.toolchain.option.deviceTag.v8.0.0" value="HC32F460xE" valueType="string"/>
+							<option id="iar.arm.toolchain.option.executionMode.v9.0.0.318090705" name="Execution mode" superClass="iar.arm.toolchain.option.executionMode.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0.631738250" name="DSP Extension" superClass="iar.arm.toolchain.option.OGFpuProcessor::useDSPExtension.v8.0.0" value="true" valueType="boolean"/>
+							<option id="iar.arm.toolchain.option.useTrustZone.v8.0.0.2010950621" name="Use TrustZone" superClass="iar.arm.toolchain.option.useTrustZone.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0.1453947336" name="FPU" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor.TaChipInfo::PossibleFPUs::kNoFpu.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0.153190024" name="D registers" superClass="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.v8.0.0" value="iar.arm.toolchain.option.OGFpuProcessor::descriptor2.TaChipInfo::MaxFPUregs::kVFP_Dreg_noopt.v8.0.0" valueType="enumerated"/>
+							<option id="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0.326735201" name="Advanced SIMD (NEON)" superClass="iar.arm.toolchain.option.OGFpuProcessor::useNEON.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.abi.v9.0.0.982310976" name="Data model" superClass="iar.arm.toolchain.option.abi.v9.0.0"/>
+							<option id="iar.arm.toolchain.option.useCMSIS.v8.0.0.2030448114" name="Use CMSIS" superClass="iar.arm.toolchain.option.useCMSIS.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.libraryConfigFile.v8.0.0.337056899" name="Configuration file:" superClass="iar.arm.toolchain.option.libraryConfigFile.v8.0.0" value="${TOOLKIT_DIR}/inc/c/DLib_Config_Full.h" valueType="string"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0.1168421865" name="Library low-level&#10;interface implementation&#10;(Cortex-M cores):" superClass="iar.arm.toolchain.option.lowLevelInterfaceCortex.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.lowLevelInterface.v8.0.0.1915067781" name="Library low-level&#10;interface implementation:" superClass="iar.arm.toolchain.option.lowLevelInterface.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0.991990373" name="Pointer authentication (PACBTI)" superClass="iar.arm.toolchain.option.OGPointerAuthentication::usePointerAuthentication.v9.3.0"/>
+							<option id="iar.arm.toolchain.option.semihosted.v8.0.0.385532760" name="Include semihosting interface" superClass="iar.arm.toolchain.option.semihosted.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.useDSPLibrary.v8.0.0.1936928028" name="DSP Library" superClass="iar.arm.toolchain.option.useDSPLibrary.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.threaded_lib.v8.0.0.515154017" name="Enable thread support in library" superClass="iar.arm.toolchain.option.threaded_lib.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcEnable.v8.0.0.2036152811" name="Enable" superClass="iar.arm.toolchain.option.AgatonSax::rtcEnable.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcEnableBounds.v8.0.0.904309539" name="Enable bounds checking" superClass="iar.arm.toolchain.option.AgatonSax::rtcEnableBounds.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcTrackPtrBounds.v8.0.0.311353062" name="Track pointer bounds" superClass="iar.arm.toolchain.option.AgatonSax::rtcTrackPtrBounds.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckAccesses.v8.0.0.1641454288" name="Check accesses" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckAccesses.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcGenerateEntries.v8.0.0.1351631755" name="Generate functions callable from non-instrumented code" superClass="iar.arm.toolchain.option.AgatonSax::rtcGenerateEntries.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers_icc.v8.0.0.1025265264" name="Check pointers from non-&#10;instrumented functions" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers_icc.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntOverflow.v8.0.0.378100669" name="Integer overflow" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclUnsigned.v8.0.0.195241241" name="Including unsigned" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclUnsigned.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntConversion.v8.0.0.1819703956" name="Integer conversion" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntConversion.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclExplicit.v8.0.0.1436782728" name="Including explicit casts" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclExplicit.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcIntShiftOverflow.v8.0.0.1165624859" name="Integer shift overflow" superClass="iar.arm.toolchain.option.AgatonSax::rtcIntShiftOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcInclUnsignedShiftOverflow.v8.0.0.1045493420" name="Including unsigned shifts" superClass="iar.arm.toolchain.option.AgatonSax::rtcInclUnsignedShiftOverflow.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcUnhandledCase.v8.0.0.620610230" name="Unhandled switch case" superClass="iar.arm.toolchain.option.AgatonSax::rtcUnhandledCase.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcDivByZero.v8.0.0.222809214" name="Division by zero" superClass="iar.arm.toolchain.option.AgatonSax::rtcDivByZero.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.printfFormatter.v8.0.0.386414890" name="Printf formatter:" superClass="iar.arm.toolchain.option.printfFormatter.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.printfFormatterMultibyte.v8.0.0.1327596288" name="Enable multibyte support" superClass="iar.arm.toolchain.option.printfFormatterMultibyte.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.scanfFormatter.v8.0.0.282807927" name="Scanf formatter:" superClass="iar.arm.toolchain.option.scanfFormatter.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.scanfFormatterMultibyte.v8.0.0.1409536248" name="Enable multibyte support" superClass="iar.arm.toolchain.option.scanfFormatterMultibyte.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcDebugHeap.v8.0.0.1207872221" name="Use checked heap" superClass="iar.arm.toolchain.option.AgatonSax::rtcDebugHeap.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers.v8.0.0.873253821" name="Check pointers from non-&#10;instrumented memory" superClass="iar.arm.toolchain.option.AgatonSax::rtcCheckNonInstrumentedPointers.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.AgatonSax::rtcNrTrackedPointers.v8.0.0.1299603600" name="Number of entries:" superClass="iar.arm.toolchain.option.AgatonSax::rtcNrTrackedPointers.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.OGLibraryOptions2::heapSelection.v8.0.0.2108574910" name="Heap selection" superClass="iar.arm.toolchain.option.OGLibraryOptions2::heapSelection.v8.0.0"/>
+							<option id="iar.arm.toolchain.option.trustZoneMode.v8.0.0.1382508728" name="TrustZone Mode:" superClass="iar.arm.toolchain.option.trustZoneMode.v8.0.0"/>
+							<targetPlatform binaryParser="org.eclipse.cdt.core.ELF" id="iar.arm.toolchain.targetPlatform.v8.0.0.267573572" isAbstract="false" name="IAR Target platform for Arm (ELF)" osList="win32,linux" superClass="iar.arm.toolchain.targetPlatform.v8.0.0"/>
+							<builder buildPath="${workspace_loc:/iap_ymodem_app}/Debug" id="iar.arm.toolchain.builder.v8.0.0.1363863610" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="CDT Internal Builder" superClass="iar.arm.toolchain.builder.v8.0.0"/>
+							<tool id="iar.arm.toolchain.compiler.v8.0.0.382007300" name="IAR C/C++ Compiler for Arm" superClass="iar.arm.toolchain.compiler.v8.0.0">
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0.1935047412" name="Generate debug information" superClass="iar.arm.toolchain.compiler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option defaultValue="iar.arm.toolchain.compiler.option.optLevel.none.v8.0.0" id="iar.arm.toolchain.compiler.option.optLevel.v8.0.0.989020149" name="Optimization level:" superClass="iar.arm.toolchain.compiler.option.optLevel.v8.0.0" value="iar.arm.toolchain.compiler.option.optLevel.none.v8.0.0" valueType="enumerated"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optCSE.v8.0.0.1955422672" name="Disable common subexpression elimination" superClass="iar.arm.toolchain.compiler.option.optCSE.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optUnroll.v8.0.0.682785161" name="Disable loop unrolling" superClass="iar.arm.toolchain.compiler.option.optUnroll.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optInline.v8.0.0.345369351" name="Disable function inlining" superClass="iar.arm.toolchain.compiler.option.optInline.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optCodeMotion.v8.0.0.1319263935" name="Disable code motion" superClass="iar.arm.toolchain.compiler.option.optCodeMotion.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optAliasAnalysis.v8.0.0.2059408195" name="Disable type-based alias analysis" superClass="iar.arm.toolchain.compiler.option.optAliasAnalysis.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optStaticClustering.v8.0.0.1806183945" name="Disable static clustering" superClass="iar.arm.toolchain.compiler.option.optStaticClustering.v8.0.0" valueType="boolean"/>
+								<option defaultValue="true" id="iar.arm.toolchain.compiler.option.optScheduling.v8.0.0.1902378540" name="Disable instruction scheduling" superClass="iar.arm.toolchain.compiler.option.optScheduling.v8.0.0" valueType="boolean"/>
+								<option id="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0.1168264655" name="Processor mode:" superClass="iar.arm.toolchain.compiler.option.cpuMode.v8.0.0" value="iar.arm.toolchain.compiler.option.cpuMode.thumb.v8.0.0" valueType="enumerated"/>
+								<option id="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0.1169948943" name="Compiler extra options from device i79 file" superClass="iar.arm.toolchain.compiler.option.extraOptionsI79.v8.5.0"/>
+								<option id="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0.375370115" name="No data reads in code memory" superClass="iar.arm.toolchain.compiler.option.noLiteralPool.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0.1109545986" name="Preinclude file:" superClass="iar.arm.toolchain.compiler.option.preincludeFile.v8.0.0" valueType="includeFiles"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.defines.v8.0.0.223192546" name="Defined Symbols:" superClass="iar.arm.toolchain.compiler.option.defines.v8.0.0" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="__DEBUG=1"/>
+									<listOptionValue builtIn="false" value="HC32F460=1"/>
+									<listOptionValue builtIn="false" value="USE_DDL_DRIVER=1"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.language.v8.0.0.1777859301" name="Language" superClass="iar.arm.toolchain.compiler.option.language.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.compiler.option.incPaths.v8.0.0.1530624591" name="Additional include directories" superClass="iar.arm.toolchain.compiler.option.incPaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Device/HDSC/hc32f4xx/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/cmsis/Include&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/hc32_ll_driver/inc&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/ev_hc32f460_lqfp100_v2&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib/device_class&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/source/usb/usb_device_lib/device_core&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/w25qxx&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/24cxx&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components/wm8731&quot;"/>
+								</option>
+								<option id="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0.433925404" name="Enable remarks" superClass="iar.arm.toolchain.compiler.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0.1791646968" name="Treat these as remarks:" superClass="iar.arm.toolchain.compiler.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.suppress.v8.0.0.1551722318" name="Suppress these diagnostics:" superClass="iar.arm.toolchain.compiler.option.suppress.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0.925352786" name="Treat these as warnings:" superClass="iar.arm.toolchain.compiler.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0.1714848250" name="Treat all warnings as errors" superClass="iar.arm.toolchain.compiler.option.treatAllWarningsAsErrors.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0.32560633" name="Wrap compiler diagnostics" superClass="iar.arm.toolchain.compiler.option.wrapDiagnostics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0.703845844" name="Use C++ inline semantics" superClass="iar.arm.toolchain.compiler.option.cppInlineSemantics.v8.0.0"/>
+								<option id="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0.1866106511" name="Use command line options" superClass="iar.arm.toolchain.compiler.option.additionalUserOptions.v8.0.0"/>
+								<inputType id="iar.arm.toolchain.compiler.inputType.c.v8.0.0.1846546772" name="IAR C/C++ Compiler Input Type" superClass="iar.arm.toolchain.compiler.inputType.c.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.assembler.v8.0.0.340725638" name="IAR Assembler for Arm" superClass="iar.arm.toolchain.assembler.v8.0.0">
+								<option defaultValue="true" id="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0.1456733334" name="Generate debug information" superClass="iar.arm.toolchain.assembler.option.debugInfo.v8.0.0" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0.1936293513" name="Allow alternative register names, mnemonics and operands" superClass="iar.arm.toolchain.assembler.option.alternativeRegisterNames.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0.1662386422" name="Output list file" superClass="iar.arm.toolchain.assembler.option.generateListFile.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0.677854076" name="Omit header" superClass="iar.arm.toolchain.assembler.option.omitHeader.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0.295152636" name="Include listing" superClass="iar.arm.toolchain.assembler.option.asmListContents.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0.294938357" name="#included text" superClass="iar.arm.toolchain.assembler.option.includeInclude.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0.1507142419" name="Macro definitions" superClass="iar.arm.toolchain.assembler.option.includeMacroDefinitions.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0.1703614297" name="Macro expansions" superClass="iar.arm.toolchain.assembler.option.includeMacroExpansions.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0.647280997" name="Macro execution info" superClass="iar.arm.toolchain.assembler.option.includeMacroInfo.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0.232385359" name="Assembled lines only" superClass="iar.arm.toolchain.assembler.option.includeAsmLinesOnly.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0.1489862691" name="Multiline code" superClass="iar.arm.toolchain.assembler.option.includeMultilineCode.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0.584240394" name="Include cross reference" superClass="iar.arm.toolchain.assembler.option.asmCrossReference.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0.782262210" name="#defines" superClass="iar.arm.toolchain.assembler.option.crossRefDefines.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0.815438068" name="Internal symbols" superClass="iar.arm.toolchain.assembler.option.crossRefInternalSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0.845202797" name="Dual line spacing" superClass="iar.arm.toolchain.assembler.option.crossRefDualLineSpacing.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0.149238723" name="Tab spacing:" superClass="iar.arm.toolchain.assembler.option.tabSpacing.v8.0.0" value="8" valueType="string"/>
+								<option id="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0.2097709993" name="No data reads in code memory" superClass="iar.arm.toolchain.assembler.option.noLiteralPool.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0.2087183303" name="Macro quote characters:" superClass="iar.arm.toolchain.assembler.option.quoteCharacters.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0.200639743" name="User symbols are case sensitive" superClass="iar.arm.toolchain.assembler.option.caseSensitiveSymbols.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0.1614325144" name="Enable multibyte support" superClass="iar.arm.toolchain.assembler.option.enableMultibyte.v8.0.0"/>
+								<option id="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0.753145646" name="Use command line options:" superClass="iar.arm.toolchain.assembler.option.extraOptions.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.assembler.option.includePaths.v8.0.0.1957271988" name="Additional include directories:" superClass="iar.arm.toolchain.assembler.option.includePaths.v8.0.0" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/drivers/bsp/components&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0.54575777" name="Defined symbols:" superClass="iar.arm.toolchain.assembler.option.definedSymbols.v8.0.0" valueType="definedSymbols"/>
+								<inputType id="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0.120543002" name="IAR Assembler input type for Arm (asm, s)" superClass="iar.arm.toolchain.assembler.inputType.asmFile.v8.0.0"/>
+							</tool>
+							<tool id="iar.arm.toolchain.linker.v8.0.0.1693996494" name="IAR Linker for Arm" superClass="iar.arm.toolchain.linker.v8.0.0">
+								<option id="iar.arm.toolchain.linker.option.icfFile.v8.0.0.372764484" name="Linker configuration file:" superClass="iar.arm.toolchain.linker.option.icfFile.v8.0.0" value="${ProjDirPath}/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/EWARM/config/linker/HC32F460.icf" valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0.2053743468" name="IElfToolPostProcess" superClass="iar.arm.toolchain.linker.option.devicePostProcess.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0.1032586864" name="Linker extra options from device i79 file" superClass="iar.arm.toolchain.linker.option.extraOptionsI79.v8.5.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0.1337388313" name="Additional libraries" superClass="iar.arm.toolchain.linker.option.additionalLibraries.v8.0.0" valueType="libs"/>
+								<option id="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0.392013965" name="Default input file encoding" superClass="iar.arm.toolchain.linker.option.defaultInputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0.201597464" name="Text output file encoding" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0.1606234502" name="With BOM" superClass="iar.arm.toolchain.linker.option.textOutputEncoding.useBom.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.linker.option.extraOptions.v8.0.0.1043765907" name="Use command line options:" superClass="iar.arm.toolchain.linker.option.extraOptions.v8.0.0" value=" " valueType="string"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0.316870156" name="Section:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::segment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0.440063280" name="Align:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::alignment.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.fill.v8.0.0.1784547336" name="Fill unused code memory" superClass="iar.arm.toolchain.linker.option.fill.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillPattern.v8.0.0.292703597" name="Fill pattern:" superClass="iar.arm.toolchain.linker.option.fillPattern.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillStart.v8.0.0.44915088" name="Start address:" superClass="iar.arm.toolchain.linker.option.fillStart.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.fillEnd.v8.0.0.747822701" name="End address:" superClass="iar.arm.toolchain.linker.option.fillEnd.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0.1696788673" name="Generate checksum" superClass="iar.arm.toolchain.linker.option.generateChecksum.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumSize.v8.0.0.804877730" name="Checksum size:" superClass="iar.arm.toolchain.linker.option.checksumSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0.1348777528" name="Alignment:" superClass="iar.arm.toolchain.linker.option.checksumAlignment.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumType.v8.0.0.931281840" name="Algorithm:" superClass="iar.arm.toolchain.linker.option.checksumType.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0.1082346904" name="Crc polynomial:" superClass="iar.arm.toolchain.linker.option.checksumCrcPolynomial.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0.1952545115" name="Result in full size" superClass="iar.arm.toolchain.linker.option.checksumResultFullSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.complement.v8.0.0.13891582" name="Complement:" superClass="iar.arm.toolchain.linker.option.complement.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.bitOrder.v8.0.0.66936082" name="Bit order:" superClass="iar.arm.toolchain.linker.option.bitOrder.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0.1674606515" name="Reverse byte order within word" superClass="iar.arm.toolchain.linker.option.checksumReverse.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.initialValue.v8.0.0.225070084" name="Initial value:" superClass="iar.arm.toolchain.linker.option.initialValue.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.useAsInput.v8.0.0.1744064772" name="Use as input" superClass="iar.arm.toolchain.linker.option.useAsInput.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0.37728468" name="Checksum unit size:" superClass="iar.arm.toolchain.linker.option.checksumUnitSize.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0.1240744672" name="Raw binary image file:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::file.v8.4.0"/>
+								<option id="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0.424904084" name="Symbol:" superClass="iar.arm.toolchain.linker.option.OhIlinkCom::OIlinkRawBinaryImage::symbol.v8.4.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0.959822030" name="Configuration file symbol definitions" superClass="iar.arm.toolchain.linker.option.configSymbolDefs.v8.0.0" valueType="stringList">
+									<listOptionValue builtIn="false" value="_LINK_FLASH_=0"/>
+									<listOptionValue builtIn="false" value="_HC32F460_512K_=1"/>
+								</option>
+								<option id="iar.arm.toolchain.linker.option.programEntry.v8.0.0.622872299" name="Entry symbol:" superClass="iar.arm.toolchain.linker.option.programEntry.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryOverride.v8.0.0.1668288378" name="Override default program entry" superClass="iar.arm.toolchain.linker.option.entryOverride.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0.1043585662" name="Defined by application" superClass="iar.arm.toolchain.linker.option.entryDefinedByApplication.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.suppressThese.v8.0.0.2110090903" name="Suppress these diagnostics (e.g. e106):" superClass="iar.arm.toolchain.linker.option.suppressThese.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0.1686384255" name="Treat these as warnings:" superClass="iar.arm.toolchain.linker.option.treatAsWarnings.v8.0.0" valueType="stringList"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0.796704687" name="Treat these as errors:" superClass="iar.arm.toolchain.linker.option.treatAsErrors.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0.2007487863" name="Enable remarks" superClass="iar.arm.toolchain.linker.option.enableRemarks.v8.0.0"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0.777536213" name="Treat these as remarks:" superClass="iar.arm.toolchain.linker.option.treatAsRemarks.v8.0.0" valueType="stringList"/>
+								<option id="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0.1872955280" name="Treat all warnings as errors" superClass="iar.arm.toolchain.linker.option.warningsAreErrors.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.imageInput.v8.0.0.1502187992" name="Raw binary image (LEGACY):" superClass="iar.arm.toolchain.linker.option.imageInput.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.performVFE.v8.0.0.1011663155" name="Perform C++ Virtual Function Elimination" superClass="iar.arm.toolchain.linker.option.performVFE.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.forceVFE.v8.0.0.57176020" name="Even if some modules are missing VFE information" superClass="iar.arm.toolchain.linker.option.forceVFE.v8.0.0"/>
+								<option id="iar.arm.toolchain.linker.option.outFormat.v8.0.0.1462721153" name="Output format:" superClass="iar.arm.toolchain.linker.option.outFormat.v8.0.0" value="iar.arm.toolchain.linker.option.outFormat.binary.v8.0.0" valueType="enumerated"/>
+								<option id="iar.arm.toolchain.linker.option.overrideDefaultOutputFile.v8.0.0.1116592557" name="Override default output file" superClass="iar.arm.toolchain.linker.option.overrideDefaultOutputFile.v8.0.0" value="false" valueType="boolean"/>
+								<option id="iar.arm.toolchain.linker.option.generateAdditonalOutput.v8.0.0.1294384335" name="Generate additional output" superClass="iar.arm.toolchain.linker.option.generateAdditonalOutput.v8.0.0" value="true" valueType="boolean"/>
+								<option id="iar.arm.toolchain.linker.option.mapFile.v8.0.0.633305207" name="Generate linker map file" superClass="iar.arm.toolchain.linker.option.mapFile.v8.0.0" value="true" valueType="boolean"/>
+								<inputType id="iar.arm.toolchain.linker.inputType.object.v8.0.0.1321592052" name="IAR Linker Input Type for Arm (o)" superClass="iar.arm.toolchain.linker.inputType.object.v8.0.0">
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+								</inputType>
+							</tool>
+							<tool id="iar.arm.toolchain.archive.v8.0.0.1328844039" name="IAR Library Builder for Arm" superClass="iar.arm.toolchain.archive.v8.0.0"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_wm8731.c|drivers/bsp/ev_hc32f460_lqfp100_v2/ev_hc32f460_lqfp100_v2_24cxx.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="iap_ymodem_app.iar.arm.toolchain.project.exe.v8.0.0.1075049995" name="Executable (IAR)" projectType="iar.arm.toolchain.project.exe.v8.0.0"/>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="org.eclipse.cdt.core.language.mapping">
+		<project-mappings>
+			<content-type-mapping configuration="" content-type="org.eclipse.cdt.core.asmSource" language="com.iar.cdt.arm.language.asm"/>
+			<content-type-mapping configuration="" content-type="org.eclipse.cdt.core.cHeader" language="com.iar.cdt.arm.language.IARc"/>
+			<content-type-mapping configuration="" content-type="org.eclipse.cdt.core.cSource" language="com.iar.cdt.arm.language.IARc"/>
+			<content-type-mapping configuration="" content-type="org.eclipse.cdt.core.cxxHeader" language="com.iar.cdt.arm.language.IARcpp"/>
+			<content-type-mapping configuration="" content-type="org.eclipse.cdt.core.cxxSource" language="com.iar.cdt.arm.language.IARcpp"/>
+		</project-mappings>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="BinFile"/>
+		<configuration configurationName="newDebug"/>
+		<configuration configurationName="Debug_Hex"/>
+		<configuration configurationName="Debug">
+			<resource resourceType="PROJECT" workspacePath="/iap_ymodem_app"/>
+		</configuration>
+		<configuration configurationName="Release">
+			<resource resourceType="PROJECT" workspacePath="/iap_ymodem_app"/>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.internal.ui.text.commentOwnerProjectMappings"/>
+</cproject>

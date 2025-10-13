@@ -1,0 +1,1813 @@
+###############################################################################
+#
+# IAR ELF Linker V9.30.1.335/W64 for ARM                  13/Oct/2025  09:36:38
+# Copyright 2007-2022 IAR Systems AB.
+#
+#    Output file  =  iap_ymodem_app.out
+#    Map file     =
+#        C:/Users/shijij/eclipse-workspace/iap_ymodem_app/BinFile/iap_ymodem_app.map
+#    Command line =
+#        -f ilinkCommandLine_iap_ymodem_app.xcl
+#        (drivers\bsp\components\24cxx\24cxx.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\cdc_data_process.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\crc32.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\drc_IIC.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\drc_IIC2.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\drc_IIC3.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\ECCtrl.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\eeprom.o
+#        drivers\bsp\ev_hc32f460_lqfp100_v2\ev_hc32f460_lqfp100_v2.o
+#        drivers\bsp\ev_hc32f460_lqfp100_v2\ev_hc32f460_lqfp100_v2_w25qxx.o
+#        drivers\hc32_ll_driver\src\hc32_ll.o
+#        drivers\hc32_ll_driver\src\hc32_ll_adc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_aes.o
+#        drivers\hc32_ll_driver\src\hc32_ll_aos.o
+#        drivers\hc32_ll_driver\src\hc32_ll_can.o
+#        drivers\hc32_ll_driver\src\hc32_ll_clk.o
+#        drivers\hc32_ll_driver\src\hc32_ll_cmp.o
+#        drivers\hc32_ll_driver\src\hc32_ll_crc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_dbgc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_dcu.o
+#        drivers\hc32_ll_driver\src\hc32_ll_dma.o
+#        drivers\hc32_ll_driver\src\hc32_ll_efm.o
+#        drivers\hc32_ll_driver\src\hc32_ll_emb.o
+#        drivers\hc32_ll_driver\src\hc32_ll_event_port.o
+#        drivers\hc32_ll_driver\src\hc32_ll_fcg.o
+#        drivers\hc32_ll_driver\src\hc32_ll_fcm.o
+#        drivers\hc32_ll_driver\src\hc32_ll_gpio.o
+#        drivers\hc32_ll_driver\src\hc32_ll_hash.o
+#        drivers\hc32_ll_driver\src\hc32_ll_i2c.o
+#        drivers\hc32_ll_driver\src\hc32_ll_i2s.o
+#        drivers\hc32_ll_driver\src\hc32_ll_icg.o
+#        drivers\hc32_ll_driver\src\hc32_ll_interrupts.o
+#        drivers\hc32_ll_driver\src\hc32_ll_keyscan.o
+#        drivers\hc32_ll_driver\src\hc32_ll_mpu.o
+#        drivers\hc32_ll_driver\src\hc32_ll_ots.o
+#        drivers\hc32_ll_driver\src\hc32_ll_pwc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_qspi.o
+#        drivers\hc32_ll_driver\src\hc32_ll_rmu.o
+#        drivers\hc32_ll_driver\src\hc32_ll_rtc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_sdioc.o
+#        drivers\hc32_ll_driver\src\hc32_ll_spi.o
+#        drivers\hc32_ll_driver\src\hc32_ll_sram.o
+#        drivers\hc32_ll_driver\src\hc32_ll_swdt.o
+#        drivers\hc32_ll_driver\src\hc32_ll_tmr0.o
+#        drivers\hc32_ll_driver\src\hc32_ll_tmr4.o
+#        drivers\hc32_ll_driver\src\hc32_ll_tmr6.o
+#        drivers\hc32_ll_driver\src\hc32_ll_tmra.o
+#        drivers\hc32_ll_driver\src\hc32_ll_trng.o
+#        drivers\hc32_ll_driver\src\hc32_ll_usart.o
+#        drivers\hc32_ll_driver\src\hc32_ll_usb.o
+#        drivers\hc32_ll_driver\src\hc32_ll_utility.o
+#        drivers\hc32_ll_driver\src\hc32_ll_wdt.o
+#        drivers\hc32_ll_driver\src\hc32f460_ll_interrupts_share.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\ICM_42688.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\IIC_adapt.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\ISL97900.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\JBD13VGA.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\main.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\OPT3001.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\RDC200A.o
+#        .metadata\.plugins\org.eclipse.cdt.make.core\specs.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\SPI_shijij.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM\startup_hc32f460.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\sys_timer.o
+#        drivers\cmsis\Device\HDSC\hc32f4xx\Source\system_hc32f460.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_app.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_bsp.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_class\single_cdc\usb_dev_cdc_class.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core\usb_dev_core.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core\usb_dev_ctrleptrans.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_dev_desc.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core\usb_dev_driver.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core\usb_dev_int.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core\usb_dev_stdreq.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_dev_user.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\VCNL4030.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\vcp_uart.o
+#        projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\W25Q128.o
+#        drivers\bsp\components\w25qxx\w25qxx.o
+#        drivers\bsp\components\wm8731\wm8731.o -o iap_ymodem_app.out --config
+#        C:/Users/shijij/eclipse-workspace/iap_ymodem_app/projects/ev_hc32f460_lqfp100_v2/applications/iap/iap_ymodem_app/EWARM/config/linker/HC32F460.icf
+#        --cpu Cortex-M4 --fpu None --config_def _LINK_FLASH_=0 --config_def
+#        _HC32F460_512K_=1 --no_wrap_diagnostics --map
+#        C:/Users/shijij/eclipse-workspace/iap_ymodem_app/BinFile/iap_ymodem_app.map
+#        --semihosting --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x8000 { ro section .intvec };
+"P1":  place in [from 0x8000 to 0x7'ffff] { ro };
+define block CSTACK with size = 3K, alignment = 8 { };
+define block HEAP with size = 1K, alignment = 8 { };
+"P3":  place in [from 0x1fff'8000 to 0x2002'6fff] |
+                [from 0x200f'0000 to 0x200f'0fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+No sections matched the following patterns:
+
+  ro section .otp_data  in "P2"
+
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x280
+  .intvec            ro code       0x8000   0x280  startup_hc32f460.o [8]
+                                 - 0x8280   0x280
+
+"P1":                                      0xd780
+  .text              ro code       0x8280  0x1d18  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9f98     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9f9a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9f9c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9f9e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fa0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fa2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fa4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fa6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fa8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9faa     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fac     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fae     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fb0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fb2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fb4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fb6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fb8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fba     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fbc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fbe     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fc0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fc2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fc4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fc6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fc8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fca     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fcc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fce     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fd0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fd2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fd4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fd6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fd8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fda     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fdc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fde     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fe0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fe2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fe4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fe6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fe8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fea     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fec     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9fee     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ff0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ff2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ff4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ff6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ff8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ffa     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ffc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0x9ffe     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa000     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa002     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa004     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa006     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa008     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa00a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa00c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa00e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa010     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa012     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa014     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa016     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa018     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa01a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa01c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa01e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa020     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa022     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa024     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa026     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa028     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa02a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa02c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa02e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa030     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa032     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa034     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa036     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa038     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa03a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa03c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa03e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa040     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa042     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa044     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa046     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa048     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa04a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa04c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa04e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa050     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa052     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa054     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa056     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa058     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa05a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa05c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa05e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa060     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa062     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa064     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa066     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa068     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa06a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa06c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa06e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa070     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa072     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa074     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa076     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa078     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa07a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa07c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa07e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa080     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa082     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa084     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa086     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa088     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa08a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa08c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa08e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa090     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa092     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa094     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa096     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa098     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa09a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa09c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa09e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0a0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0a2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0a4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0a6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0a8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0aa     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ac     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ae     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0b0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0b2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0b4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0b6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0b8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ba     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0bc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0be     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0c0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0c2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0c4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0c6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0c8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ca     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0cc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ce     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0d0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0d2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0d4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0d6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0d8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0da     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0dc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0de     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0e0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0e2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0e4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0e6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0e8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ea     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ec     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0ee     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0f0     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0f2     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0f4     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0f6     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0f8     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0fa     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0fc     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa0fe     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa100     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa102     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa104     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa106     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa108     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa10a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa10c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa10e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa110     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa112     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa114     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa116     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa118     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa11a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa11c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa11e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa120     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa122     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa124     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa126     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa128     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa12a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa12c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa12e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa130     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa132     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa134     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa136     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa138     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa13a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa13c     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa13e     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa140     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa142     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa144     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa146     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa148     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa14a     0x2  hc32f460_ll_interrupts_share.o [7]
+  .text              ro code       0xa14c   0xe88  vcp_uart.o [10]
+  .text              ro code       0xafd4    0x46  crc32.o [9]
+  .text              ro code       0xb01a    0x2a  copy_init3.o [15]
+  .text              ro code       0xb044   0x2e8  IIC_adapt.o [9]
+  .text              ro code       0xb32c    0x66  ABImemset.o [15]
+  .text              ro code       0xb392     0xe  usb_dev_user.o [10]
+  .text              ro code       0xb3a0    0xa6  ABImemcpy.o [15]
+  .text              ro code       0xb448   0x824  JBD13VGA.o [9]
+  .text              ro code       0xbc6c   0x4f0  hc32_ll_gpio.o [7]
+  .text              ro code       0xc15c    0x2a  strncmp.o [13]
+  Veneer             ro code       0xc188     0x8  - Linker created -
+  .text              ro code       0xc190   0x124  eeprom.o [9]
+  .text              ro code       0xc2b4    0x44  hc32_ll_utility.o [7]
+  .text              ro code       0xc2f8   0x110  sys_timer.o [9]
+  .text              ro code       0xc408   0x120  hc32_ll_fcg.o [7]
+  .text              ro code       0xc528   0x1c8  hc32_ll_crc.o [7]
+  .text              ro code       0xc6f0   0x9e4  hc32_ll_i2c.o [7]
+  .text              ro code       0xd0d4   0x31c  drc_IIC3.o [9]
+  .text              ro code       0xd3f0   0x338  drc_IIC.o [9]
+  .text              ro code       0xd728   0x320  drc_IIC2.o [9]
+  .text              ro code       0xda48   0x258  SPI_shijij.o [9]
+  .text              ro code       0xdca0    0x1c  U32ToDbl.o [14]
+  .text              ro code       0xdcbc   0x65c  pow64.o [14]
+  .text              ro code       0xe318    0x22  S32ToDbl.o [14]
+  .text              ro code       0xe33c   0x1aa  DblMul.o [14]
+  .text              ro code       0xe4e8   0x25e  DblAddSub.o [14]
+  .text              ro code       0xe748    0x36  DblToS32.o [14]
+  .text              ro code       0xe780   0x81e  hc32_ll_spi.o [7]
+  .text              ro code       0xef9e     0x2  hc32_ll_utility.o [7]
+  .text              ro code       0xefa0   0x10c  hc32_ll.o [7]
+  .text              ro code       0xf0ac   0x56c  hc32_ll_efm.o [7]
+  .text              ro code       0xf618     0xc  hc32_ll_utility.o [7]
+  .text              ro code       0xf624    0x1a  U32ToFlt.o [14]
+  .text              ro code       0xf640   0x118  FltDiv.o [14]
+  .text              ro code       0xf758    0xd8  FltMul.o [14]
+  .text              ro code       0xf830   0x16e  FltAddSub.o [14]
+  .text              ro code       0xf9a0    0x18  FltToU32.o [14]
+  .text              ro code       0xf9b8    0x28  FltCmpGe.o [14]
+  .text              ro code       0xf9e0    0x20  DblCmpEq.o [14]
+  .text              ro code       0xfa00    0x70  frexp.o [14]
+  .text              ro code       0xfa70    0x34  DblCmpLe.o [14]
+  .text              ro code       0xfaa4   0x13a  ldexp.o [14]
+  .text              ro code       0xfbe0   0x246  DblDiv.o [14]
+  .text              ro code       0xfe28    0x34  DblCmpGe.o [14]
+  .text              ro code       0xfe5c   0x2c8  iar_Exp64.o [14]
+  .text              ro code     0x1'0124   0xd4c  hc32_ll_clk.o [7]
+  .text              ro code     0x1'0e70    0xf0  hc32_ll_utility.o [7]
+  .text              ro code     0x1'0f60    0xe0  system_hc32f460.o [6]
+  .text              ro code     0x1'1040   0xa48  hc32_ll_interrupts.o [7]
+  .text              ro code     0x1'1a88   0x890  hc32_ll_usb.o [7]
+  .text              ro code     0x1'2318   0x1b2  usb_bsp.o [10]
+  .text              ro code     0x1'24cc   0x6e8  usb_dev_int.o [12]
+  .text              ro code     0x1'2bb4   0x726  usb_dev_stdreq.o [12]
+  .text              ro code     0x1'32da    0x90  usb_dev_ctrleptrans.o [12]
+  .text              ro code     0x1'336a   0x3b0  usb_dev_driver.o [12]
+  .text              ro code     0x1'371c   0x45c  hc32_ll_tmra.o [7]
+  .rodata            const       0x1'3b78   0x420  pow64.o [14]
+  .text              ro code     0x1'3f98   0x320  usb_dev_cdc_class.o [11]
+  .text              ro code     0x1'42b8    0x90  cdc_data_process.o [10]
+  .text              ro code     0x1'4348   0x2f4  main.o [9]
+  .text              ro code     0x1'463c    0x18  hc32_ll_utility.o [7]
+  .text              ro code     0x1'4654    0x1c  ISL97900.o [9]
+  .text              ro code     0x1'4670    0xc0  ECCtrl.o [9]
+  .text              ro code     0x1'4730    0x7c  VCNL4030.o [9]
+  .text              ro code     0x1'47ac    0xc4  ev_hc32f460_lqfp100_v2.o [5]
+  .text              ro code     0x1'4870    0x50  hc32_ll_utility.o [7]
+  .text              ro code     0x1'48c0   0x140  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+  .text              ro code     0x1'4a00    0x2c  usb_app.o [10]
+  .text              ro code     0x1'4a2c   0x198  OPT3001.o [9]
+  .text              ro code     0x1'4bc4    0xa8  hc32_ll_sram.o [7]
+  .text              ro code     0x1'4c6c    0x4c  hc32_ll_pwc.o [7]
+  .text              ro code     0x1'4cb8    0x18  w25qxx.o [3]
+  .text              ro code     0x1'4cd0   0x2ec  usb_dev_core.o [12]
+  .text              ro code     0x1'4fbc    0x68  DblToFlt.o [14]
+  .text              ro code     0x1'5024    0x24  S32ToFlt.o [14]
+  .text              ro code     0x1'5048    0x28  FltCmpLe.o [14]
+  .text              ro code     0x1'5070    0x98  usb_dev_desc.o [10]
+  .rodata            const       0x1'5108    0x60  OPT3001.o [9]
+  .text              ro code     0x1'5168    0x44  startup_hc32f460.o [8]
+  .rodata            const       0x1'51ac    0x38  main.o [9]
+  .text              ro code     0x1'51e4    0x38  zero_init3.o [15]
+  .rodata            const       0x1'521c    0x34  hc32_ll_interrupts.o [7]
+  .rodata            const       0x1'5250    0x30  hc32_ll_gpio.o [7]
+  .rodata            const       0x1'5280    0x30  hc32_ll_sram.o [7]
+  .rodata            const       0x1'52b0    0x30  hc32_ll_tmra.o [7]
+  .rodata            const       0x1'52e0    0x2c  hc32_ll_clk.o [7]
+  .rodata            const       0x1'530c    0x2c  hc32_ll_crc.o [7]
+  .rodata            const       0x1'5338    0x2c  hc32_ll_efm.o [7]
+  .rodata            const       0x1'5364    0x2c  hc32_ll_fcg.o [7]
+  .rodata            const       0x1'5390    0x2c  hc32_ll_i2c.o [7]
+  .rodata            const       0x1'53bc    0x2c  hc32_ll_pwc.o [7]
+  .rodata            const       0x1'53e8    0x2c  hc32_ll_spi.o [7]
+  .rodata            const       0x1'5414    0x2c  hc32_ll_usb.o [7]
+  .rodata            const       0x1'5440    0x28  main.o [9]
+  .text              ro code     0x1'5468    0x28  data_init.o [15]
+  .iar.init_table    const       0x1'5490    0x24  - Linker created -
+  .text              ro code     0x1'54b4    0x1e  cmain.o [15]
+  .text              ro code     0x1'54d2     0x4  low_level_init.o [13]
+  .text              ro code     0x1'54d6     0x4  exit.o [13]
+  .text              ro code     0x1'54dc     0xa  cexit.o [15]
+  .text              ro code     0x1'54e8    0x14  exit.o [16]
+  .text              ro code     0x1'54fc    0x1c  cstartup_M.o [15]
+  .rodata            const       0x1'5518    0x10  usb_dev_desc.o [10]
+  .rodata            const       0x1'5528    0x10  usb_dev_desc.o [10]
+  .rodata            const       0x1'5538    0x10  usb_dev_desc.o [10]
+  .rodata            const       0x1'5548     0xc  JBD13VGA.o [9]
+  .rodata            const       0x1'5554     0xc  JBD13VGA.o [9]
+  .rodata            const       0x1'5560     0xc  SPI_shijij.o [9]
+  .rodata            const       0x1'556c     0xc  SPI_shijij.o [9]
+  .rodata            const       0x1'5578     0xc  SPI_shijij.o [9]
+  .rodata            const       0x1'5584     0xc  SPI_shijij.o [9]
+  .rodata            const       0x1'5590     0xc  usb_dev_desc.o [10]
+  .rodata            const       0x1'559c     0x8  SPI_shijij.o [9]
+  .rodata            const       0x1'55a4     0x8  SPI_shijij.o [9]
+  .rodata            const       0x1'55ac     0x8  usb_dev_desc.o [10]
+  .rodata            const       0x1'55b4     0x8  vcp_uart.o [10]
+  .text              ro code     0x1'55bc     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55c0     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55c4     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55c8     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55cc     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55d0     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55d4     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55d8     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55dc     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55e0     0x4  startup_hc32f460.o [8]
+  .text              ro code     0x1'55e4     0x4  startup_hc32f460.o [8]
+  .rodata            const       0x1'55e8     0x0  zero_init3.o [15]
+  .rodata            const       0x1'55e8     0x0  copy_init3.o [15]
+  Initializer bytes  const       0x1'55e8   0x418  <for P3 s0>
+                               - 0x1'5a00  0xd780
+
+"P3", part 1 of 3:                          0x418
+  P3 s0                       0x1fff'8000   0x418  <Init block>
+    .textrw          inited   0x1fff'8000   0x2e8  hc32_ll_efm.o [7]
+    .data            inited   0x1fff'82e8    0x4c  usb_dev_cdc_class.o [11]
+    .data            inited   0x1fff'8334    0x2c  usb_dev_cdc_class.o [11]
+    .data            inited   0x1fff'8360    0x28  usb_dev_core.o [12]
+    .data            inited   0x1fff'8388    0x1c  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+    .data            inited   0x1fff'83a4    0x1c  usb_dev_desc.o [10]
+    .data            inited   0x1fff'83c0    0x1c  usb_dev_user.o [10]
+    .data            inited   0x1fff'83dc    0x14  usb_dev_desc.o [10]
+    .data            inited   0x1fff'83f0     0x8  cdc_data_process.o [10]
+    .data            inited   0x1fff'83f8     0x8  OPT3001.o [9]
+    .data            inited   0x1fff'8400     0x4  ECCtrl.o [9]
+    .data            inited   0x1fff'8404     0x4  usb_dev_cdc_class.o [11]
+    .data            inited   0x1fff'8408     0x4  usb_dev_core.o [12]
+    .data            inited   0x1fff'840c     0x4  usb_dev_desc.o [10]
+    .data            inited   0x1fff'8410     0x2  VCNL4030.o [9]
+    .data            inited   0x1fff'8412     0x2  VCNL4030.o [9]
+    .data            inited   0x1fff'8414     0x2  vcp_uart.o [10]
+    .data            inited   0x1fff'8416     0x1  JBD13VGA.o [9]
+    .data            inited   0x1fff'8417     0x1  OPT3001.o [9]
+                            - 0x1fff'8418   0x418
+
+"P3", part 2 of 3:                         0x5418
+  .bss               zero     0x1fff'8418  0x1388  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'97a0  0x1388  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'ab28  0x1388  vcp_uart.o [10]
+  .bss               zero     0x1fff'beb0  0x1010  vcp_uart.o [10]
+  .bss               zero     0x1fff'cec0   0x4c8  usb_app.o [10]
+  .bss               zero     0x1fff'd388   0x200  hc32_ll_interrupts.o [7]
+  .bss               zero     0x1fff'd588    0x80  usb_dev_desc.o [10]
+  .bss               zero     0x1fff'd608    0x44  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd64c    0x40  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd68c    0x40  vcp_uart.o [10]
+  .bss               zero     0x1fff'd6cc    0x30  vcp_uart.o [10]
+  .bss               zero     0x1fff'd6fc    0x2c  vcp_uart.o [10]
+  .bss               zero     0x1fff'd728    0x14  vcp_uart.o [10]
+  .bss               zero     0x1fff'd73c    0x14  vcp_uart.o [10]
+  .bss               zero     0x1fff'd750    0x14  vcp_uart.o [10]
+  .bss               zero     0x1fff'd764     0x8  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd76c     0x8  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd774     0x8  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd77c     0x4  hc32_ll_utility.o [7]
+  .bss               zero     0x1fff'd780     0x4  hc32_ll_utility.o [7]
+  .bss               zero     0x1fff'd784     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd788     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd78c     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd790     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd794     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd798     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd79c     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd7a0     0x4  IIC_adapt.o [9]
+  .bss               zero     0x1fff'd7a4     0x4  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd7a8     0x4  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd7ac     0x4  OPT3001.o [9]
+  .bss               zero     0x1fff'd7b0     0x4  OPT3001.o [9]
+  .bss               zero     0x1fff'd7b4     0x4  OPT3001.o [9]
+  .bss               zero     0x1fff'd7b8     0x4  OPT3001.o [9]
+  .bss               zero     0x1fff'd7bc     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7c0     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7c4     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7c8     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7cc     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7d0     0x4  sys_timer.o [9]
+  .bss               zero     0x1fff'd7d4     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7d8     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7dc     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7e0     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7e4     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7e8     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7ec     0x4  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd7f0     0x4  usb_dev_core.o [12]
+  .bss               zero     0x1fff'd7f4     0x4  usb_dev_stdreq.o [12]
+  .bss               zero     0x1fff'd7f8     0x4  usb_dev_stdreq.o [12]
+  .bss               zero     0x1fff'd7fc     0x4  usb_dev_stdreq.o [12]
+  .bss               zero     0x1fff'd800     0x4  vcp_uart.o [10]
+  .bss               zero     0x1fff'd804     0x4  vcp_uart.o [10]
+  .bss               zero     0x1fff'd808     0x4  vcp_uart.o [10]
+  .bss               zero     0x1fff'd80c     0x4  vcp_uart.o [10]
+  .bss               zero     0x1fff'd810     0x4  vcp_uart.o [10]
+  .bss               zero     0x1fff'd814     0x2  OPT3001.o [9]
+  .bss               zero     0x1fff'd816     0x2  VCNL4030.o [9]
+  .bss               zero     0x1fff'd818     0x2  vcp_uart.o [10]
+  .bss               zero     0x1fff'd81a     0x2  vcp_uart.o [10]
+  .bss               zero     0x1fff'd81c     0x1  ECCtrl.o [9]
+  .bss               zero     0x1fff'd81d     0x1  ISL97900.o [9]
+  .bss               zero     0x1fff'd81e     0x1  JBD13VGA.o [9]
+  .bss               zero     0x1fff'd81f     0x1  OPT3001.o [9]
+  .bss               zero     0x1fff'd820     0x1  OPT3001.o [9]
+  .bss               zero     0x1fff'd821     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd822     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd823     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd824     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd825     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd826     0x1  sys_timer.o [9]
+  .bss               zero     0x1fff'd827     0x1  usb_dev_cdc_class.o [11]
+  .bss               zero     0x1fff'd828     0x1  usb_dev_stdreq.o [12]
+  .bss               zero     0x1fff'd829     0x1  VCNL4030.o [9]
+  .bss               zero     0x1fff'd82a     0x1  VCNL4030.o [9]
+  .bss               zero     0x1fff'd82b     0x1  vcp_uart.o [10]
+  .bss               zero     0x1fff'd82c     0x1  vcp_uart.o [10]
+  .bss               zero     0x1fff'd82d     0x1  vcp_uart.o [10]
+                            - 0x1fff'd82e  0x5416
+
+"P3", part 3 of 3:                          0xc08
+  .noinit            uninit   0x1fff'd830     0x4  system_hc32f460.o [6]
+  .noinit            uninit   0x1fff'd834     0x4  system_hc32f460.o [6]
+  CSTACK                      0x1fff'd838   0xc00  <Block>
+    CSTACK           uninit   0x1fff'd838   0xc00  <Block tail>
+                            - 0x1fff'e438   0xc08
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+     0x1'5a00     0x7'ffff  0x6'a600
+  0x1fff'e438  0x2002'6fff  0x2'8bc8
+  0x200f'0000  0x200f'0fff    0x1000
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x5416:
+          0x1fff'8418  0x5416
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x418:
+             0x1'55e8   0x418
+    1 destination range, total size 0x418:
+          0x1fff'8000   0x418
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                           ro code  rw code  ro data  rw data
+    ------                           -------  -------  -------  -------
+command line/config:
+    -------------------------------------------------------------------
+    Total:
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\.metadata\.plugins\org.eclipse.cdt.make.core: [1]
+    -------------------------------------------------------------------
+    Total:
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\24cxx: [2]
+    -------------------------------------------------------------------
+    Total:
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\w25qxx: [3]
+    w25qxx.o                              24
+    -------------------------------------------------------------------
+    Total:                                24
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\wm8731: [4]
+    -------------------------------------------------------------------
+    Total:
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\ev_hc32f460_lqfp100_v2: [5]
+    ev_hc32f460_lqfp100_v2.o             196
+    ev_hc32f460_lqfp100_v2_w25qxx.o      320                28       28
+    -------------------------------------------------------------------
+    Total:                               516                28       28
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\cmsis\Device\HDSC\hc32f4xx\Source: [6]
+    system_hc32f460.o                    224                          8
+    -------------------------------------------------------------------
+    Total:                               224                          8
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\hc32_ll_driver\src: [7]
+    hc32_ll.o                            268
+    hc32_ll_clk.o                      3'404                44
+    hc32_ll_crc.o                        456                44
+    hc32_ll_efm.o                      1'388      744      788
+    hc32_ll_fcg.o                        288                44
+    hc32_ll_gpio.o                     1'264                48
+    hc32_ll_i2c.o                      2'532                44
+    hc32_ll_interrupts.o               2'632                52      512
+    hc32_ll_pwc.o                         76                44
+    hc32_ll_spi.o                      2'078                44
+    hc32_ll_sram.o                       168                48
+    hc32_ll_tmra.o                     1'116                48
+    hc32_ll_usb.o                      2'192                44
+    hc32_ll_utility.o                    426                          8
+    hc32f460_ll_interrupts_share.o     7'884
+    -------------------------------------------------------------------
+    Total:                            26'172      744    1'292      520
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM: [8]
+    startup_hc32f460.o                   752
+    -------------------------------------------------------------------
+    Total:                               752
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source: [9]
+    ECCtrl.o                             192                 4        5
+    IIC_adapt.o                          744                         32
+    ISL97900.o                            28                          1
+    JBD13VGA.o                         2'084                25       94
+    OPT3001.o                            408               105       29
+    SPI_shijij.o                         600                64
+    VCNL4030.o                           124                 4        8
+    crc32.o                               70
+    drc_IIC.o                            824
+    drc_IIC2.o                           800
+    drc_IIC3.o                           796
+    eeprom.o                             292
+    main.o                               756                96
+    sys_timer.o                          272                         30
+    -------------------------------------------------------------------
+    Total:                             7'990               298      199
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb: [10]
+    cdc_data_process.o                   144                 8        8
+    usb_app.o                             44                      1'224
+    usb_bsp.o                            434
+    usb_dev_desc.o                       152               120      180
+    usb_dev_user.o                        14                28       28
+    vcp_uart.o                         3'720                10    9'357
+    -------------------------------------------------------------------
+    Total:                             4'508               166   10'797
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_class\single_cdc: [11]
+    usb_dev_cdc_class.o                  800               124   10'225
+    -------------------------------------------------------------------
+    Total:                               800               124   10'225
+
+C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core: [12]
+    usb_dev_core.o                       748                44       48
+    usb_dev_ctrleptrans.o                144
+    usb_dev_driver.o                     944
+    usb_dev_int.o                      1'768
+    usb_dev_stdreq.o                   1'830                         13
+    -------------------------------------------------------------------
+    Total:                             5'434                44       61
+
+dl7M_tln.a: [13]
+    exit.o                                 4
+    low_level_init.o                       4
+    strncmp.o                             42
+    -------------------------------------------------------------------
+    Total:                                50
+
+m7M_tl.a: [14]
+    DblAddSub.o                          606
+    DblCmpEq.o                            32
+    DblCmpGe.o                            52
+    DblCmpLe.o                            52
+    DblDiv.o                             582
+    DblMul.o                             426
+    DblToFlt.o                           104
+    DblToS32.o                            54
+    FltAddSub.o                          366
+    FltCmpGe.o                            40
+    FltCmpLe.o                            40
+    FltDiv.o                             280
+    FltMul.o                             216
+    FltToU32.o                            24
+    S32ToDbl.o                            34
+    S32ToFlt.o                            36
+    U32ToDbl.o                            28
+    U32ToFlt.o                            26
+    frexp.o                              112
+    iar_Exp64.o                          712
+    ldexp.o                              314
+    pow64.o                            1'628             1'056
+    -------------------------------------------------------------------
+    Total:                             5'764             1'056
+
+rt7M_tl.a: [15]
+    ABImemcpy.o                          166
+    ABImemset.o                          102
+    cexit.o                               10
+    cmain.o                               30
+    copy_init3.o                          42
+    cstartup_M.o                          28
+    data_init.o                           40
+    zero_init3.o                          56
+    -------------------------------------------------------------------
+    Total:                               474
+
+shb_l.a: [16]
+    exit.o                                20
+    -------------------------------------------------------------------
+    Total:                                20
+
+    Gaps                                  28
+    Linker created                         8                36    3'072
+-----------------------------------------------------------------------
+    Grand Total:                      52'764      744    3'044   24'910
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address    Size  Type      Object
+-----                       -------    ----  ----      ------
+.iar.init_table$$Base      0x1'5490           --   Gb  - Linker created -
+.iar.init_table$$Limit     0x1'54b4           --   Gb  - Linker created -
+?main                      0x1'54b5          Code  Gb  cmain.o [15]
+ADC1_ChCmp_IrqHandler        0xa13b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC1_SeqA_IrqHandler         0xa137     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC1_SeqB_IrqHandler         0xa139     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC1_SeqCmp_IrqHandler       0xa13d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC2_ChCmp_IrqHandler        0xa143     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC2_SeqA_IrqHandler         0xa13f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC2_SeqB_IrqHandler         0xa141     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+ADC2_SeqCmp_IrqHandler       0xa145     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+APP_Rx_length           0x1fff'd7e0     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+APP_Rx_ptr_in           0x1fff'd7d8     0x4  Data  Gb  usb_dev_cdc_class.o [11]
+APP_Rx_ptr_out          0x1fff'd7dc     0x4  Data  Gb  usb_dev_cdc_class.o [11]
+BSP_CLK_Init               0x1'47ad    0xc4  Code  Wk  ev_hc32f460_lqfp100_v2.o [5]
+BSP_EXTINT_Init            0x1'4443    0x90  Code  Lc  main.o [9]
+BSP_GPIO_PORT_PIN          0x1'51ac    0x38  Data  Lc  main.o [9]
+BSP_SPI_Active             0x1'48c1     0xc  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_SPI_DeInit             0x1'4997     0xa  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_SPI_Inactive           0x1'48cd     0xc  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_SPI_Init               0x1'48d9    0xbe  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_SPI_Receive            0x1'49c3    0x22  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_SPI_Trans              0x1'49a1    0x22  Code  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BSP_W25QXX_Init            0x1'49e5     0xa  Code  Gb  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+BusFault_Handler           0x1'55c9          Code  Wk  startup_hc32f460.o [8]
+CAN_IrqHandler               0xa14b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+CLK_GetStableStatus        0x1'0d47    0x3a  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLCmd                 0x1'0b8d    0xa2  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLInit                0x1'0977   0x212  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLStructInit          0x1'0919    0x5e  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLxCmd                0x1'0cb9    0x8e  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLxInit               0x1'0c83    0x32  Code  Gb  hc32_ll_clk.o [7]
+CLK_PLLxStructInit         0x1'0c2f    0x54  Code  Gb  hc32_ll_clk.o [7]
+CLK_SetClockDiv            0x1'0da1    0x14  Code  Gb  hc32_ll_clk.o [7]
+CLK_SetSysClockSrc         0x1'0d89    0x12  Code  Gb  hc32_ll_clk.o [7]
+CLK_SetUSBClockSrc         0x1'0db9    0x74  Code  Gb  hc32_ll_clk.o [7]
+CLK_WaitStable             0x1'0125    0x32  Code  Lc  hc32_ll_clk.o [7]
+CLK_XtalCmd                0x1'0833    0x9c  Code  Gb  hc32_ll_clk.o [7]
+CLK_XtalInit               0x1'0741    0xf2  Code  Gb  hc32_ll_clk.o [7]
+CLK_XtalStop_IrqHandler
+                             0xa001     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+CLK_XtalStructInit         0x1'071b    0x26  Code  Gb  hc32_ll_clk.o [7]
+CRC_CRC32_AccumulateData
+                             0xc645    0x6a  Code  Gb  hc32_ll_crc.o [7]
+CRC_CRC32_Calculate          0xc6af    0x30  Code  Gb  hc32_ll_crc.o [7]
+CRC_Init                     0xc5ab    0x9a  Code  Gb  hc32_ll_crc.o [7]
+CRC_WriteData16              0xc553    0x2c  Code  Lc  hc32_ll_crc.o [7]
+CRC_WriteData32              0xc57f    0x2c  Code  Lc  hc32_ll_crc.o [7]
+CRC_WriteData8               0xc529    0x2a  Code  Lc  hc32_ll_crc.o [7]
+CSTACK$$Base            0x1fff'd838           --   Gb  - Linker created -
+CSTACK$$Limit           0x1fff'e438           --   Gb  - Linker created -
+CmdBuff                 0x1fff'd774     0x8  Data  Lc  usb_dev_cdc_class.o [11]
+DCU1_IrqHandler              0x9ff1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DCU2_IrqHandler              0x9ff3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DCU3_IrqHandler              0x9ff5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DCU4_IrqHandler              0x9ff7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DDL_AssertHandler            0xef9f     0x2  Code  Wk  hc32_ll_utility.o [7]
+DDL_DelayMS                0x1'0ecd    0x3a  Code  Gb  hc32_ll_utility.o [7]
+DDL_DelayUS                0x1'0f07    0x36  Code  Gb  hc32_ll_utility.o [7]
+DMA1_BTC0_IrqHandler         0x9fbb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_BTC1_IrqHandler         0x9fc1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_BTC2_IrqHandler         0x9fc7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_BTC3_IrqHandler         0x9fcd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_Error0_IrqHandler       0x9fbd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_Error1_IrqHandler       0x9fc3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_Error2_IrqHandler       0x9fc9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_Error3_IrqHandler       0x9fcf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_TC0_IrqHandler          0x9fb9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_TC1_IrqHandler          0x9fbf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_TC2_IrqHandler          0x9fc5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA1_TC3_IrqHandler          0x9fcb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_BTC0_IrqHandler         0x9fd3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_BTC1_IrqHandler         0x9fd9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_BTC2_IrqHandler         0x9fdf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_BTC3_IrqHandler         0x9fe5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_Error0_IrqHandler       0x9fd5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_Error1_IrqHandler       0x9fdb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_Error2_IrqHandler       0x9fe1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_Error3_IrqHandler       0x9fe7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_TC0_IrqHandler          0x9fd1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_TC1_IrqHandler          0x9fd7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_TC2_IrqHandler          0x9fdd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DMA2_TC3_IrqHandler          0x9fe3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+DebugMon_Handler           0x1'55d5          Code  Wk  startup_hc32f460.o [8]
+EFM_ClearStatus              0xf17d    0x3e  Code  Gb  hc32_ll_efm.o [7]
+EFM_ColError_IrqHandler
+                             0x9feb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EFM_FWMC_Cmd                 0xf5ad    0x2c  Code  Gb  hc32_ll_efm.o [7]
+EFM_GetStatus                0xf14b    0x32  Code  Gb  hc32_ll_efm.o [7]
+EFM_OpEnd_IrqHandler         0x9fed     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EFM_Program                  0xf2e1   0x1dc  Code  Gb  hc32_ll_efm.o [7]
+EFM_ProgramEraseError_IrqHandler
+                             0x9fe9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EFM_REG_Lock                 0xefb1     0x8  Code  Lc  hc32_ll.o [7]
+EFM_REG_Unlock               0xefa1    0x10  Code  Lc  hc32_ll.o [7]
+EFM_ReadByte                 0xf207    0xda  Code  Gb  hc32_ll_efm.o [7]
+EFM_SectorErase              0xf4c5    0xe4  Code  Gb  hc32_ll_efm.o [7]
+EFM_SequenceProgram     0x1fff'8001   0x2b4  Code  Gb  hc32_ll_efm.o [7]
+EFM_SetBusStatus             0xf1bb    0x4c  Code  Gb  hc32_ll_efm.o [7]
+EFM_SetWaitCycle             0xf0d9    0x72  Code  Gb  hc32_ll_efm.o [7]
+EFM_WaitFlag                 0xf0ad    0x2c  Code  Lc  hc32_ll_efm.o [7]
+EMB_GR0_IrqHandler           0xa0f3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EMB_GR1_IrqHandler           0xa0f5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EMB_GR2_IrqHandler           0xa0f7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EMB_GR3_IrqHandler           0xa0f9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT00_IrqHandler          0x9f99     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT01_IrqHandler          0x9f9b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT02_IrqHandler          0x9f9d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT03_IrqHandler          0x9f9f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT04_IrqHandler          0x9fa1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT05_IrqHandler          0x9fa3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT06_IrqHandler          0x9fa5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT07_IrqHandler          0x9fa7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT08_IrqHandler          0x9fa9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT09_IrqHandler          0x9fab     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT10_IrqHandler          0x9fad     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT11_IrqHandler          0x9faf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT12_IrqHandler          0x9fb1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT13_IrqHandler          0x9fb3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT14_IrqHandler          0x9fb5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT15_IrqHandler          0x9fb7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+EXTINT_ClearExtIntStatus
+                           0x1'11e9    0x2c  Code  Gb  hc32_ll_interrupts.o [7]
+EXTINT_GetExtIntStatus     0x1'1215    0x34  Code  Gb  hc32_ll_interrupts.o [7]
+EXTINT_Init                0x1'10f9    0xd2  Code  Gb  hc32_ll_interrupts.o [7]
+EXTINT_KEY_IrqCallback     0x1'43c1    0x82  Code  Lc  main.o [9]
+EXTINT_StructInit          0x1'11cb    0x1e  Code  Gb  hc32_ll_interrupts.o [7]
+ExtIntCfg                  0x1'5440    0x28  Data  Lc  main.o [9]
+FCG_Fcg0PeriphClockCmd       0xc409    0x60  Code  Gb  hc32_ll_fcg.o [7]
+FCG_Fcg1PeriphClockCmd       0xc469    0x50  Code  Gb  hc32_ll_fcg.o [7]
+FCG_Fcg2PeriphClockCmd       0xc4b9    0x50  Code  Gb  hc32_ll_fcg.o [7]
+FCM_End_IrqHandler           0xa131     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+FCM_Error_IrqHandler         0xa12f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+FCM_Ovf_IrqHandler           0xa133     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+FLASH_WriteData              0xc23b    0x74  Code  Gb  eeprom.o [9]
+GPIO_AnalogCmd               0xc097    0xaa  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_Init                    0xbc6d   0x1e4  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_Out_Init              0x1'44d3    0x7e  Code  Gb  main.o [9]
+GPIO_REG_Lock                0xefb9     0xa  Code  Lc  hc32_ll.o [7]
+GPIO_REG_Unlock              0xefc3     0xa  Code  Lc  hc32_ll.o [7]
+GPIO_ResetPins               0xc02b    0x6c  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_SetFunc                 0xbe87    0xd8  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_SetPins                 0xbfbf    0x6c  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_SetReadWaitCycle        0xbf5f    0x60  Code  Gb  hc32_ll_gpio.o [7]
+GPIO_StructInit              0xbe51    0x36  Code  Gb  hc32_ll_gpio.o [7]
+GptConfiguration_1ms         0xc2f9    0x8a  Code  Gb  sys_timer.o [9]
+Gpt_1000msFlag          0x1fff'd826     0x1  Data  Gb  sys_timer.o [9]
+Gpt_1000msTick          0x1fff'd7d0     0x4  Data  Lc  sys_timer.o [9]
+Gpt_100msFlag           0x1fff'd824     0x1  Data  Gb  sys_timer.o [9]
+Gpt_100msTick           0x1fff'd7c8     0x4  Data  Lc  sys_timer.o [9]
+Gpt_1msFlag             0x1fff'd821     0x1  Data  Gb  sys_timer.o [9]
+Gpt_1msTick             0x1fff'd7bc     0x4  Data  Lc  sys_timer.o [9]
+Gpt_2msFlag             0x1fff'd822     0x1  Data  Gb  sys_timer.o [9]
+Gpt_2msTick             0x1fff'd7c0     0x4  Data  Lc  sys_timer.o [9]
+Gpt_4msFlag             0x1fff'd825     0x1  Data  Gb  sys_timer.o [9]
+Gpt_4msTick             0x1fff'd7cc     0x4  Data  Lc  sys_timer.o [9]
+Gpt_50msFlag            0x1fff'd823     0x1  Data  Gb  sys_timer.o [9]
+Gpt_50msTick            0x1fff'd7c4     0x4  Data  Lc  sys_timer.o [9]
+HRC_VALUE               0x1fff'd834     0x4  Data  Gb  system_hc32f460.o [6]
+HardFault_Handler          0x1'55c1          Code  Wk  startup_hc32f460.o [8]
+I2C1_EE_IrqHandler           0xa119     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C1_RxFull_IrqHandler       0xa113     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C1_TxComplete_IrqHandler
+                             0xa117     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C1_TxEmpty_IrqHandler
+                             0xa115     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C2_EE_IrqHandler           0xa121     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C2_RxFull_IrqHandler       0xa11b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C2_TxComplete_IrqHandler
+                             0xa11f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C2_TxEmpty_IrqHandler
+                             0xa11d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C3_EE_IrqHandler           0xa129     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C3_RxFull_IrqHandler       0xa123     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C3_TxComplete_IrqHandler
+                             0xa127     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C3_TxEmpty_IrqHandler
+                             0xa125     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2C_AckConfig                0xcd23    0x4e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_BaudrateConfig           0xc81f   0x21e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_BusWaitCmd               0xcb73    0x62  Code  Gb  hc32_ll_i2c.o [7]
+I2C_ClearStatus              0xcc23    0x44  Code  Gb  hc32_ll_i2c.o [7]
+I2C_Cmd                      0xcb1f    0x54  Code  Gb  hc32_ll_i2c.o [7]
+I2C_DeInit                   0xca3d    0x3a  Code  Gb  hc32_ll_i2c.o [7]
+I2C_GenerateRestart          0xc7bf    0x30  Code  Gb  hc32_ll_i2c.o [7]
+I2C_GenerateStart            0xc78f    0x30  Code  Gb  hc32_ll_i2c.o [7]
+I2C_GenerateStop             0xc7ef    0x30  Code  Gb  hc32_ll_i2c.o [7]
+I2C_GetStatus                0xcbd5    0x4e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_Init                     0xca77    0xa8  Code  Gb  hc32_ll_i2c.o [7]
+I2C_MasterReceiveDataAndStop
+                             0xcf71    0xd8  Code  Gb  hc32_ll_i2c.o [7]
+I2C_ReadData                 0xccf5    0x2e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_Restart                  0xcdd9    0x48  Code  Gb  hc32_ll_i2c.o [7]
+I2C_SWResetCmd               0xcc67    0x4e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_Start                    0xcd81    0x58  Code  Gb  hc32_ll_i2c.o [7]
+I2C_Stop                     0xd049    0x52  Code  Gb  hc32_ll_i2c.o [7]
+I2C_StructInit               0xd0b5    0x20  Code  Gb  hc32_ll_i2c.o [7]
+I2C_TransAddr                0xce21    0xc4  Code  Gb  hc32_ll_i2c.o [7]
+I2C_TransData                0xcee9    0x88  Code  Gb  hc32_ll_i2c.o [7]
+I2C_WaitStatus               0xc6f1    0x9e  Code  Gb  hc32_ll_i2c.o [7]
+I2C_WriteData                0xccc5    0x30  Code  Gb  hc32_ll_i2c.o [7]
+I2S1_Error_IrqHandler        0xa0ff     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S1_Rx_IrqHandler           0xa0fd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S1_Tx_IrqHandler           0xa0fb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S2_Error_IrqHandler        0xa105     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S2_Rx_IrqHandler           0xa103     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S2_Tx_IrqHandler           0xa101     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S3_Error_IrqHandler        0xa10b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S3_Rx_IrqHandler           0xa109     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S3_Tx_IrqHandler           0xa107     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S4_Error_IrqHandler        0xa111     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S4_Rx_IrqHandler           0xa10f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+I2S4_Tx_IrqHandler           0xa10d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+IIC1_Master_Receive          0xd36d    0x70  Code  Gb  drc_IIC3.o [9]
+IIC1_Master_Send             0xd2f7    0x76  Code  Gb  drc_IIC3.o [9]
+IIC2_Master_Receive          0xd6a3    0x70  Code  Gb  drc_IIC.o [9]
+IIC2_Master_Send             0xd635    0x6e  Code  Gb  drc_IIC.o [9]
+IIC3_Master_Receive          0xd9c3    0x70  Code  Gb  drc_IIC2.o [9]
+IIC3_Master_Send             0xd94b    0x78  Code  Gb  drc_IIC2.o [9]
+IIC_DelayUS                  0xd417    0x22  Code  Lc  drc_IIC.o [9]
+IIC_Init                     0xb0d9    0x56  Code  Gb  IIC_adapt.o [9]
+IIC_Master_Receive           0xb223    0xdc  Code  Gb  IIC_adapt.o [9]
+IIC_Master_Receive::su32Err
+                        0x1fff'd79c     0x4  Data  Lc  IIC_adapt.o [9]
+IIC_Master_Receive::su32Err2
+                        0x1fff'd7a0     0x4  Data  Lc  IIC_adapt.o [9]
+IIC_Master_Send              0xb149    0xda  Code  Gb  IIC_adapt.o [9]
+IIC_ReInit                   0xb12f    0x1a  Code  Gb  IIC_adapt.o [9]
+INTC_IrqSignIn             0x1'1041    0xb8  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ000_Handler             0x1'1249    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ001_Handler             0x1'1259    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ002_Handler             0x1'1269    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ003_Handler             0x1'1279    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ004_Handler             0x1'1289    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ005_Handler             0x1'1299    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ006_Handler             0x1'12a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ007_Handler             0x1'12b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ008_Handler             0x1'12c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ009_Handler             0x1'12d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ010_Handler             0x1'12e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ011_Handler             0x1'12f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ012_Handler             0x1'1309    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ013_Handler             0x1'1319    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ014_Handler             0x1'1329    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ015_Handler             0x1'1339    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ016_Handler             0x1'1349    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ017_Handler             0x1'1359    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ018_Handler             0x1'1369    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ019_Handler             0x1'1379    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ020_Handler             0x1'1389    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ021_Handler             0x1'1399    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ022_Handler             0x1'13a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ023_Handler             0x1'13b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ024_Handler             0x1'13c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ025_Handler             0x1'13d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ026_Handler             0x1'13e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ027_Handler             0x1'13f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ028_Handler             0x1'1409    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ029_Handler             0x1'1419    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ030_Handler             0x1'1429    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ031_Handler             0x1'1439    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ032_Handler             0x1'1449    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ033_Handler             0x1'145b    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ034_Handler             0x1'146d    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ035_Handler             0x1'147f    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ036_Handler             0x1'1491    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ037_Handler             0x1'14a3    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ038_Handler             0x1'14b5    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ039_Handler             0x1'14c7    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ040_Handler             0x1'14d9    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ041_Handler             0x1'14eb    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ042_Handler             0x1'14fd    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ043_Handler             0x1'150f    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ044_Handler             0x1'1521    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ045_Handler             0x1'1533    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ046_Handler             0x1'1545    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ047_Handler             0x1'1557    0x12  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ048_Handler             0x1'1569    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ049_Handler             0x1'1579    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ050_Handler             0x1'1589    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ051_Handler             0x1'1599    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ052_Handler             0x1'15a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ053_Handler             0x1'15b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ054_Handler             0x1'15c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ055_Handler             0x1'15d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ056_Handler             0x1'15e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ057_Handler             0x1'15f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ058_Handler             0x1'1609    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ059_Handler             0x1'1619    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ060_Handler             0x1'1629    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ061_Handler             0x1'1639    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ062_Handler             0x1'1649    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ063_Handler             0x1'1659    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ064_Handler             0x1'1669    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ065_Handler             0x1'1679    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ066_Handler             0x1'1689    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ067_Handler             0x1'1699    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ068_Handler             0x1'16a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ069_Handler             0x1'16b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ070_Handler             0x1'16c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ071_Handler             0x1'16d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ072_Handler             0x1'16e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ073_Handler             0x1'16f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ074_Handler             0x1'1709    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ075_Handler             0x1'1719    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ076_Handler             0x1'1729    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ077_Handler             0x1'1739    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ078_Handler             0x1'1749    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ079_Handler             0x1'1759    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ080_Handler             0x1'1769    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ081_Handler             0x1'1779    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ082_Handler             0x1'1789    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ083_Handler             0x1'179b    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ084_Handler             0x1'17ab    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ085_Handler             0x1'17bb    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ086_Handler             0x1'17d1    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ087_Handler             0x1'17e1    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ088_Handler             0x1'17f1    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ089_Handler             0x1'1801    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ090_Handler             0x1'1815    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ091_Handler             0x1'1825    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ092_Handler             0x1'1835    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ093_Handler             0x1'1845    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ094_Handler             0x1'1855    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ095_Handler             0x1'1865    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ096_Handler             0x1'1875    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ097_Handler             0x1'1889    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ098_Handler             0x1'1899    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ099_Handler             0x1'18a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ100_Handler             0x1'18b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ101_Handler             0x1'18c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ102_Handler             0x1'18d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ103_Handler             0x1'18e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ104_Handler             0x1'18f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ105_Handler             0x1'1909    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ106_Handler             0x1'1919    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ107_Handler             0x1'1929    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ108_Handler             0x1'1939    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ109_Handler             0x1'1949    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ110_Handler             0x1'1959    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ111_Handler             0x1'1969    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ112_Handler             0x1'1979    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ113_Handler             0x1'1989    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ114_Handler             0x1'1999    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ115_Handler             0x1'19a9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ116_Handler             0x1'19b9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ117_Handler             0x1'19c9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ118_Handler             0x1'19d9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ119_Handler             0x1'19e9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ120_Handler             0x1'19f9    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ121_Handler             0x1'1a09    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ122_Handler             0x1'1a19    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ123_Handler             0x1'1a29    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ124_Handler             0x1'1a39    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ125_Handler             0x1'1a49    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ126_Handler             0x1'1a59    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ127_Handler             0x1'1a69    0x10  Code  Gb  hc32_ll_interrupts.o [7]
+IRQ128_Handler               0x8281   0x12e  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ129_Handler               0x83af   0x466  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ130_Handler               0x8815    0xc6  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ131_Handler               0x8915   0x290  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ132_Handler               0x8c01   0x150  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ133_Handler             0x1'55dd          Code  Wk  startup_hc32f460.o [8]
+IRQ134_Handler             0x1'55e1          Code  Wk  startup_hc32f460.o [8]
+IRQ135_Handler             0x1'55e5          Code  Wk  startup_hc32f460.o [8]
+IRQ136_Handler               0x8e19   0x320  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ137_Handler               0x91bd   0x21c  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ138_Handler               0x9435   0x1d2  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ139_Handler               0x962d    0xf0  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ140_Handler               0x97ad   0x1f2  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ141_Handler               0x99e9   0x220  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ142_Handler               0x9c19    0xca  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+IRQ143_Handler               0x9d05    0xf2  Code  Gb  hc32f460_ll_interrupts_share.o [7]
+InitCfg                      0xdb05    0xb0  Code  Gb  SPI_shijij.o [9]
+InitCfg_CS_R                 0xdbb5    0xca  Code  Gb  SPI_shijij.o [9]
+Irq_SetKeyValue              0xaf43    0x10  Code  Gb  vcp_uart.o [10]
+JBD13_Init                   0xb5b3   0x11c  Code  Gb  JBD13VGA.o [9]
+JBD13_InitSingle             0xb6d1   0x150  Code  Lc  JBD13VGA.o [9]
+JBD13_ReadReg                0xb545    0x6e  Code  Gb  JBD13VGA.o [9]
+JBD13_ReadReg::rx_buf   0x1fff'd7a4     0x4  Data  Lc  JBD13VGA.o [9]
+JBD13_ReadReg::tx_buf   0x1fff'd7a8     0x4  Data  Lc  JBD13VGA.o [9]
+JBD13_ReadTemperatureSensor
+                             0xb821   0x146  Code  Gb  JBD13VGA.o [9]
+JBD13_SRAM_Init              0xb6cf     0x2  Code  Lc  JBD13VGA.o [9]
+JBD13_WriteReg               0xb457    0x4e  Code  Gb  JBD13VGA.o [9]
+JBD13_WriteReg::tx_buf  0x1fff'd764     0x8  Data  Lc  JBD13VGA.o [9]
+JBD13_WriteRegBuf            0xb4a5    0x5c  Code  Gb  JBD13VGA.o [9]
+JBD13_WriteRegBuf::tx_buf
+                        0x1fff'd608    0x44  Data  Lc  JBD13VGA.o [9]
+JBD13_WriteReg_16            0xb501    0x44  Code  Gb  JBD13VGA.o [9]
+JBD13_WriteReg_16::tx_buf
+                        0x1fff'd76c     0x8  Data  Lc  JBD13VGA.o [9]
+JBD_ReadReg                  0xb967    0x1c  Code  Gb  JBD13VGA.o [9]
+KEY1_IrqCallback           0x1'46df    0x44  Code  Gb  ECCtrl.o [9]
+KEY2_IrqCallback           0x1'4655     0xc  Code  Gb  ISL97900.o [9]
+KEY3_IrqCallback           0x1'4661     0xc  Code  Gb  ISL97900.o [9]
+LL_PERIPH_WE                 0xf031    0x3e  Code  Gb  hc32_ll.o [7]
+LL_PERIPH_WP                 0xf06f    0x3e  Code  Gb  hc32_ll.o [7]
+LT7911_VSYNC_Irq             0xaf31    0x12  Code  Gb  vcp_uart.o [10]
+LastPackLen             0x1fff'd7e8     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+Master_Initialize            0xb045    0x94  Code  Lc  IIC_adapt.o [9]
+MemManage_Handler          0x1'55c5          Code  Wk  startup_hc32f460.o [8]
+NMI_Handler                0x1'55bd          Code  Wk  startup_hc32f460.o [8]
+OPT3001_Init               0x1'4a83    0x18  Code  Gb  OPT3001.o [9]
+OPT3001_ReadReg            0x1'4a4d    0x36  Code  Lc  OPT3001.o [9]
+OPT3001_ReadReg::rx_buf
+                        0x1fff'd814     0x2  Data  Lc  OPT3001.o [9]
+OPT3001_ReadReg::tx_buf
+                        0x1fff'd820     0x1  Data  Lc  OPT3001.o [9]
+OPT3001_Task               0x1'4a9b    0xf8  Code  Gb  OPT3001.o [9]
+OPT3001_Task::fail      0x1fff'd7b4     0x4  Data  Lc  OPT3001.o [9]
+OPT3001_Task::sfAvgLux  0x1fff'd7b8     0x4  Data  Lc  OPT3001.o [9]
+OPT3001_Task::succ      0x1fff'd7b0     0x4  Data  Lc  OPT3001.o [9]
+OPT3001_WriteReg           0x1'4a2d    0x20  Code  Lc  OPT3001.o [9]
+OPT3001_WriteReg::tx_buf
+                        0x1fff'd7ac     0x4  Data  Lc  OPT3001.o [9]
+PLLxParamCheck             0x1'0157   0x1e2  Code  Lc  hc32_ll_clk.o [7]
+PWC_FCG0_REG_Lock            0xefe5     0x8  Code  Lc  hc32_ll.o [7]
+PWC_FCG0_REG_Unlock          0xefed     0x8  Code  Lc  hc32_ll.o [7]
+PWC_HighSpeedToHighPerformance
+                           0x1'4c6d    0x3a  Code  Gb  hc32_ll_pwc.o [7]
+PWC_LVD1_IrqHandler          0xa12b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+PWC_LVD2_IrqHandler          0xa12d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+PWC_REG_Lock                 0xefcd     0xe  Code  Lc  hc32_ll.o [7]
+PWC_REG_Unlock               0xefdb     0xa  Code  Lc  hc32_ll.o [7]
+PWC_WakeupTimer_IrqHandler
+                             0xa003     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+PWM_Init                   0x1'4671    0x6e  Code  Gb  ECCtrl.o [9]
+PendSV_Handler             0x1'55d9          Code  Wk  startup_hc32f460.o [8]
+QSPI_Error_IrqHandler        0x9fef     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+Read12BytesFromSPI           0xbac3    0x6a  Code  Gb  JBD13VGA.o [9]
+Read12BytesFromSPI_CS_R
+                             0xbb2d    0x66  Code  Gb  JBD13VGA.o [9]
+ReadGamData                  0xda49    0x60  Code  Gb  SPI_shijij.o [9]
+ReadGamData2                 0xdaa9    0x5c  Code  Gb  SPI_shijij.o [9]
+ReadSpiDataToU16             0xb983    0x6e  Code  Lc  JBD13VGA.o [9]
+Region$$Table$$Base        0x1'5490           --   Gb  - Linker created -
+Region$$Table$$Limit       0x1'54b4           --   Gb  - Linker created -
+Reset_Handler              0x1'5169          Code  Wk  startup_hc32f460.o [8]
+SDIOC1_IrqHandler            0xa147     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SDIOC2_IrqHandler            0xa149     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SET_TEST_MODE           0x1fff'd7f0     0x4  Data  Gb  usb_dev_core.o [12]
+SPI1_Error_IrqHandler        0xa09d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI1_Idle_IrqHandler         0xa09b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI1_RxFull_IrqHandler       0xa097     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI1_TxEmpty_IrqHandler
+                             0xa099     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI2_Error_IrqHandler        0xa0a5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI2_Idle_IrqHandler         0xa0a3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI2_RxFull_IrqHandler       0xa09f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI2_TxEmpty_IrqHandler
+                             0xa0a1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI3_Error_IrqHandler        0xa0ad     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI3_Idle_IrqHandler         0xa0ab     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI3_RxFull_IrqHandler       0xa0a7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI3_TxEmpty_IrqHandler
+                             0xa0a9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI4_Error_IrqHandler        0xa0b5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI4_Idle_IrqHandler         0xa0b3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI4_RxFull_IrqHandler       0xa0af     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI4_TxEmpty_IrqHandler
+                             0xa0b1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SPI_Cmd                      0xeccd    0x84  Code  Gb  hc32_ll_spi.o [7]
+SPI_DeInit                   0xec45    0x4a  Code  Gb  hc32_ll_spi.o [7]
+SPI_DelayStructInit          0xeef3    0x1c  Code  Gb  hc32_ll_spi.o [7]
+SPI_DelayTimeConfig          0xed51   0x1a2  Code  Gb  hc32_ll_spi.o [7]
+SPI_Init                     0xe9e5   0x260  Code  Gb  hc32_ll_spi.o [7]
+SPI_Receive                  0xef71    0x2e  Code  Gb  hc32_ll_spi.o [7]
+SPI_StructInit               0xec8f    0x3e  Code  Gb  hc32_ll_spi.o [7]
+SPI_Trans                    0xef25    0x4c  Code  Gb  hc32_ll_spi.o [7]
+SPI_Tx                       0xe92b    0xba  Code  Lc  hc32_ll_spi.o [7]
+SPI_TxRx                     0xe7a3   0x188  Code  Gb  hc32_ll_spi.o [7]
+SPI_WaitStatus               0xe781    0x22  Code  Lc  hc32_ll_spi.o [7]
+SRAM_REG_Lock                0xeff5     0xe  Code  Lc  hc32_ll.o [7]
+SRAM_REG_Unlock              0xf003     0xe  Code  Lc  hc32_ll.o [7]
+SRAM_SetWaitCycle          0x1'4bc5    0x9c  Code  Gb  hc32_ll_sram.o [7]
+SVC_Handler                0x1'55d1          Code  Wk  startup_hc32f460.o [8]
+SWDT_IrqHandler              0xa005     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+SetCurJBD                    0xb449     0xe  Code  Lc  JBD13VGA.o [9]
+SetSysClockDiv             0x1'0433   0x2e8  Code  Lc  hc32_ll_clk.o [7]
+SetSysClockSrc             0x1'0339    0xfa  Code  Lc  hc32_ll_clk.o [7]
+SysTick_Config             0x1'0e9d    0x30  Code  Lc  hc32_ll_utility.o [7]
+SysTick_Delay                0xc2b5    0x44  Code  Wk  hc32_ll_utility.o [7]
+SysTick_GetTick              0xf619     0xc  Code  Wk  hc32_ll_utility.o [7]
+SysTick_Handler            0x1'43b1    0x10  Code  Gb  main.o [9]
+SysTick_IncTick            0x1'463d    0x18  Code  Wk  hc32_ll_utility.o [7]
+SysTick_Init               0x1'4871    0x50  Code  Wk  hc32_ll_utility.o [7]
+SysTimer_DelayMs             0xc3b9    0x2e  Code  Gb  sys_timer.o [9]
+SysTimer_DelayUs             0xc3e7    0x22  Code  Gb  sys_timer.o [9]
+SysTimer_GetCurMs            0xc383     0x6  Code  Gb  sys_timer.o [9]
+SystemCoreClock         0x1fff'd830     0x4  Data  Gb  system_hc32f460.o [6]
+SystemCoreClockUpdate      0x1'0f71    0xac  Code  Gb  system_hc32f460.o [6]
+SystemInit                 0x1'0f61    0x10  Code  Gb  system_hc32f460.o [6]
+TMR0_1_CmpA_IrqHandler       0x9ff9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR0_1_CmpB_IrqHandler       0x9ffb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR0_2_CmpA_IrqHandler       0x9ffd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR0_2_CmpB_IrqHandler       0x9fff     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpUH_IrqHandler
+                             0xa0b7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpUL_IrqHandler
+                             0xa0b9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpVH_IrqHandler
+                             0xa0bb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpVL_IrqHandler
+                             0xa0bd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpWH_IrqHandler
+                             0xa0bf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GCmpWL_IrqHandler
+                             0xa0c1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GOvf_IrqHandler       0xa0c3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_GUdf_IrqHandler       0xa0c5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_ReloadU_IrqHandler
+                             0xa0c7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_ReloadV_IrqHandler
+                             0xa0c9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_1_ReloadW_IrqHandler
+                             0xa0cb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GCmpVH_IrqHandler
+                             0xa0cd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GCmpVL_IrqHandler
+                             0xa0cf     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GCmpWH_IrqHandler
+                             0xa0d1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GCmpWL_IrqHandler
+                             0xa0d3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GOvf_IrqHandler       0xa0d5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_GUdf_IrqHandler       0xa0d7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_ReloadU_IrqHandler
+                             0xa0d9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_ReloadV_IrqHandler
+                             0xa0db     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_2_ReloadW_IrqHandler
+                             0xa0dd     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpUH_IrqHandler
+                             0xa0df     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpUL_IrqHandler
+                             0xa0e1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpVH_IrqHandler
+                             0xa0e3     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpVL_IrqHandler
+                             0xa0e5     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpWH_IrqHandler
+                             0xa0e7     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GCmpWL_IrqHandler
+                             0xa0e9     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GOvf_IrqHandler       0xa0eb     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_GUdf_IrqHandler       0xa0ed     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_ReloadV_IrqHandler
+                             0xa0ef     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR4_3_ReloadW_IrqHandler
+                             0xa0f1     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpA_IrqHandler
+                             0xa007     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpB_IrqHandler
+                             0xa009     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpC_IrqHandler
+                             0xa00b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpD_IrqHandler
+                             0xa00d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpE_IrqHandler
+                             0xa00f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GCmpF_IrqHandler
+                             0xa011     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GDte_IrqHandler       0xa017     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GOvf_IrqHandler       0xa013     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_GUdf_IrqHandler       0xa015     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_SCmpA_IrqHandler
+                             0xa019     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_1_SCmpB_IrqHandler
+                             0xa01b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpA_IrqHandler
+                             0xa01d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpB_IrqHandler
+                             0xa01f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpC_IrqHandler
+                             0xa021     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpD_IrqHandler
+                             0xa023     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpE_IrqHandler
+                             0xa025     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GCmpF_IrqHandler
+                             0xa027     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GDte_IrqHandler       0xa02d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GOvf_IrqHandler       0xa029     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_GUdf_IrqHandler       0xa02b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_SCmpA_IrqHandler
+                             0xa02f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_2_SCmpB_IrqHandler
+                             0xa031     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpA_IrqHandler
+                             0xa033     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpB_IrqHandler
+                             0xa035     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpC_IrqHandler
+                             0xa037     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpD_IrqHandler
+                             0xa039     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpE_IrqHandler
+                             0xa03b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GCmpF_IrqHandler
+                             0xa03d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GDte_IrqHandler       0xa043     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GOvf_IrqHandler       0xa03f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_GUdf_IrqHandler       0xa041     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_SCmpA_IrqHandler
+                             0xa045     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMR6_3_SCmpB_IrqHandler
+                             0xa047     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_1_Cmp_IrqHandler        0xa04d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_1_Ovf_IrqHandler        0xa049     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_1_Udf_IrqHandler        0xa04b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_2_Cmp_IrqHandler        0xa053     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_2_Ovf_IrqHandler        0xa04f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_2_Udf_IrqHandler        0xa051     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_3_Cmp_IrqHandler        0xa059     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_3_Ovf_IrqHandler        0xa055     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_3_Udf_IrqHandler        0xa057     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_4_Cmp_IrqHandler        0xa05f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_4_Ovf_IrqHandler        0xa05b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_4_Udf_IrqHandler        0xa05d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_5_Cmp_IrqHandler        0xa065     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_5_Ovf_IrqHandler        0xa061     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_5_Udf_IrqHandler        0xa063     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_6_Cmp_IrqHandler        0xa06b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_6_Ovf_IrqHandler        0xa067     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_6_Udf_IrqHandler        0xa069     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+TMRA_Init                  0x1'371d   0x15c  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_PWM_Init              0x1'38a7   0x10e  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_PWM_OutputCmd         0x1'39db    0x72  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_PWM_StructInit        0x1'39b5    0x26  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_SetCompareValue       0x1'3ab1    0x4a  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_SetPeriodValue        0x1'3a69    0x48  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_Start                 0x1'3b1d    0x40  Code  Gb  hc32_ll_tmra.o [7]
+TMRA_StructInit            0x1'3879    0x2e  Code  Gb  hc32_ll_tmra.o [7]
+USART1_RxError_IrqHandler
+                             0xa06f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART1_RxFull_IrqHandler
+                             0xa071     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART1_RxTO_IrqHandler       0xa077     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART1_TxComplete_IrqHandler
+                             0xa075     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART1_TxEmpty_IrqHandler
+                             0xa073     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART2_RxError_IrqHandler
+                             0xa079     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART2_RxFull_IrqHandler
+                             0xa07b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART2_RxTO_IrqHandler       0xa081     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART2_TxComplete_IrqHandler
+                             0xa07f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART2_TxEmpty_IrqHandler
+                             0xa07d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART3_RxError_IrqHandler
+                             0xa083     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART3_RxFull_IrqHandler
+                             0xa085     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART3_RxTO_IrqHandler       0xa08b     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART3_TxComplete_IrqHandler
+                             0xa089     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART3_TxEmpty_IrqHandler
+                             0xa087     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART4_RxError_IrqHandler
+                             0xa08d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART4_RxFull_IrqHandler
+                             0xa08f     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART4_RxTO_IrqHandler       0xa095     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART4_TxComplete_IrqHandler
+                             0xa093     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USART4_TxEmpty_IrqHandler
+                             0xa091     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USBFS_Global_IrqHandler
+                             0xa06d     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+USB_DEV_LangIDDesc      0x1fff'840c     0x4  Data  Lc  usb_dev_desc.o [10]
+USB_IRQ_Handler            0x1'2381     0xa  Code  Lc  usb_bsp.o [10]
+USB_Tx_State            0x1fff'd827     0x1  Data  Lc  usb_dev_cdc_class.o [11]
+UsageFault_Handler         0x1'55cd          Code  Wk  startup_hc32f460.o [8]
+UsbClockInit               0x1'238b    0x4e  Code  Lc  usb_bsp.o [10]
+VCNL4030_IRQ_Cbk           0x1'4767    0x32  Code  Gb  VCNL4030.o [9]
+VCNL4030_ReadReg           0x1'4731    0x36  Code  Lc  VCNL4030.o [9]
+VCNL4030_ReadReg::rx_buf
+                        0x1fff'd816     0x2  Data  Lc  VCNL4030.o [9]
+VCNL4030_ReadReg::tx_buf
+                        0x1fff'd82a     0x1  Data  Lc  VCNL4030.o [9]
+W25QXX_Init                0x1'4cb9    0x18  Code  Gb  w25qxx.o [3]
+WDT_IrqHandler               0xa135     0x2  Code  Wk  hc32f460_ll_interrupts_share.o [7]
+WriteJbdConfig               0xb9f1    0x3e  Code  Lc  JBD13VGA.o [9]
+__NVIC_ClearPendingIRQ     0x1'4367    0x1e  Code  Lc  main.o [9]
+__NVIC_ClearPendingIRQ     0x1'2337    0x1e  Code  Lc  usb_bsp.o [10]
+__NVIC_EnableIRQ           0x1'4349    0x1e  Code  Lc  main.o [9]
+__NVIC_EnableIRQ           0x1'2319    0x1e  Code  Lc  usb_bsp.o [10]
+__NVIC_SetPriority         0x1'0e71    0x2c  Code  Lc  hc32_ll_utility.o [7]
+__NVIC_SetPriority         0x1'4385    0x2c  Code  Lc  main.o [9]
+__NVIC_SetPriority         0x1'2355    0x2c  Code  Lc  usb_bsp.o [10]
+__NVIC_SystemReset           0xa163    0x1e  Code  Lc  vcp_uart.o [10]
+__aeabi_cdcmpeq              0xf9e1          Code  Gb  DblCmpEq.o [14]
+__aeabi_cdcmple              0xfa71          Code  Gb  DblCmpLe.o [14]
+__aeabi_cdrcmple             0xfe29          Code  Gb  DblCmpGe.o [14]
+__aeabi_cfcmple            0x1'5049          Code  Gb  FltCmpLe.o [14]
+__aeabi_cfrcmple             0xf9b9          Code  Gb  FltCmpGe.o [14]
+__aeabi_d2f                0x1'4fbd          Code  Gb  DblToFlt.o [14]
+__aeabi_d2iz                 0xe749          Code  Gb  DblToS32.o [14]
+__aeabi_dadd                 0xe4e9          Code  Gb  DblAddSub.o [14]
+__aeabi_ddiv                 0xfbe1          Code  Gb  DblDiv.o [14]
+__aeabi_dmul                 0xe33d          Code  Gb  DblMul.o [14]
+__aeabi_dsub                 0xe665          Code  Gb  DblAddSub.o [14]
+__aeabi_f2uiz                0xf9a1          Code  Gb  FltToU32.o [14]
+__aeabi_fadd                 0xf831          Code  Gb  FltAddSub.o [14]
+__aeabi_fdiv                 0xf641          Code  Gb  FltDiv.o [14]
+__aeabi_fmul                 0xf759          Code  Gb  FltMul.o [14]
+__aeabi_fsub                 0xf911          Code  Gb  FltAddSub.o [14]
+__aeabi_i2d                  0xe319          Code  Gb  S32ToDbl.o [14]
+__aeabi_i2f                0x1'5025          Code  Gb  S32ToFlt.o [14]
+__aeabi_memcpy               0xb3a1          Code  Gb  ABImemcpy.o [15]
+__aeabi_memcpy4              0xb3c1          Code  Gb  ABImemcpy.o [15]
+__aeabi_memcpy8              0xb3c1          Code  Gb  ABImemcpy.o [15]
+__aeabi_memset               0xb32d          Code  Gb  ABImemset.o [15]
+__aeabi_ui2d                 0xdca1          Code  Gb  U32ToDbl.o [14]
+__aeabi_ui2f                 0xf625          Code  Gb  U32ToFlt.o [14]
+__cmain                    0x1'54b5          Code  Gb  cmain.o [15]
+__exit                     0x1'54e9    0x14  Code  Gb  exit.o [16]
+__iar_Exp64                  0xfe5d   0x276  Code  Gb  iar_Exp64.o [14]
+__iar_Memset                 0xb32d          Code  Gb  ABImemset.o [15]
+__iar_Memset_word            0xb335          Code  Gb  ABImemset.o [15]
+__iar_copy_init3             0xb01b    0x2a  Code  Gb  copy_init3.o [15]
+__iar_data_init3           0x1'5469    0x28  Code  Gb  data_init.o [15]
+__iar_frexp                  0xfa0d          Code  Gb  frexp.o [14]
+__iar_frexp64                0xfa01          Code  Gb  frexp.o [14]
+__iar_frexpl                 0xfa0d          Code  Gb  frexp.o [14]
+__iar_ldexp64                0xfaa5          Code  Gb  ldexp.o [14]
+__iar_pow64                  0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+__iar_pow_medium             0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+__iar_pow_medium64           0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+__iar_pow_mediuml            0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+__iar_program_start        0x1'54fd          Code  Gb  cstartup_M.o [15]
+__iar_scalbln64              0xfaa5          Code  Gb  ldexp.o [14]
+__iar_scalbn64               0xfaa5          Code  Gb  ldexp.o [14]
+__iar_zero_init3           0x1'51e5    0x38  Code  Gb  zero_init3.o [15]
+__low_level_init           0x1'54d3     0x4  Code  Gb  low_level_init.o [13]
+__vector_table               0x8000          Data  Gb  startup_hc32f460.o [8]
+_call_main                 0x1'54c1          Code  Gb  cmain.o [15]
+_exit                      0x1'54dd          Code  Gb  cexit.o [15]
+addUartCrc                   0xa181    0x5c  Code  Lc  vcp_uart.o [10]
+alternate_setting       0x1fff'd7d4     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+cLuxCfg                    0x1'5108    0x60  Data  Gb  OPT3001.o [9]
+cdcCmd                  0x1fff'8404     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+cdcLen                  0x1fff'd7e4     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+class_cdc_cbk           0x1fff'8334    0x2c  Data  Gb  usb_dev_cdc_class.o [11]
+crc32_Calculate              0xb005    0x16  Code  Gb  crc32.o [9]
+crc32_init                   0xafd5    0x30  Code  Gb  crc32.o [9]
+dev_cfg_status          0x1fff'd7fc     0x4  Data  Lc  usb_dev_stdreq.o [12]
+dev_default_cfg         0x1fff'd7f8     0x4  Data  Lc  usb_dev_stdreq.o [12]
+dev_ep_status           0x1fff'd7f4     0x4  Data  Lc  usb_dev_stdreq.o [12]
+dev_int_cbk             0x1fff'8360    0x28  Data  Lc  usb_dev_core.o [12]
+dev_int_cbkpr           0x1fff'8408     0x4  Data  Gb  usb_dev_core.o [12]
+eeprom_readCalData           0xc1ed    0x4e  Code  Gb  eeprom.o [9]
+eeprom_writeCalData          0xc191    0x5c  Code  Gb  eeprom.o [9]
+exit                       0x1'54d7     0x4  Code  Gb  exit.o [13]
+flash_iic                    0xba2f    0x94  Code  Gb  JBD13VGA.o [9]
+frexp                        0xfa01          Code  Gb  frexp.o [14]
+frexpl                       0xfa01          Code  Gb  frexp.o [14]
+g_su32ErrCnt            0x1fff'd78c     0x4  Data  Gb  IIC_adapt.o [9]
+g_su32ErrCnt2           0x1fff'd790     0x4  Data  Gb  IIC_adapt.o [9]
+g_su32JBDLeftErrCnt     0x1fff'd788     0x4  Data  Gb  IIC_adapt.o [9]
+g_su32JBDRightErrCnt    0x1fff'd784     0x4  Data  Gb  IIC_adapt.o [9]
+gbReceiveFlag           0x1fff'd82d     0x1  Data  Gb  vcp_uart.o [10]
+iic1_gpio_init               0xd0d5    0x26  Code  Gb  drc_IIC3.o [9]
+iic2_gpio_init               0xd3f1    0x26  Code  Gb  drc_IIC.o [9]
+iic3_gpio_init               0xd729    0x26  Code  Gb  drc_IIC2.o [9]
+ldexp                        0xfaa5          Code  Gb  ldexp.o [14]
+ldexpl                       0xfaa5          Code  Gb  ldexp.o [14]
+linecoding              0x1fff'83f0     0x8  Data  Lc  cdc_data_process.o [10]
+lnbias                     0x1'3b78   0x420  Data  Lc  pow64.o [14]
+m_apfnIrqHandler        0x1fff'd388   0x200  Data  Lc  hc32_ll_interrupts.o [7]
+m_stcW25qxxLL           0x1fff'8388    0x1c  Data  Lc  ev_hc32f460_lqfp100_v2_w25qxx.o [5]
+m_u32TickCount          0x1fff'd780     0x4  Data  Lc  hc32_ll_utility.o [7]
+m_u32TickStep           0x1fff'd77c     0x4  Data  Lc  hc32_ll_utility.o [7]
+main                       0x1'4551    0xc6  Code  Gb  main.o [9]
+pow                          0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+powl                         0xdcbd   0x5dc  Code  Gb  pow64.o [14]
+process_asynchdata_uart2usb
+                           0x1'41d7    0xa2  Code  Gb  usb_dev_cdc_class.o [11]
+s16MaxTemp              0x1fff'd818     0x2  Data  Lc  vcp_uart.o [10]
+sCalData                0x1fff'beb0  0x1010  Data  Gb  vcp_uart.o [10]
+sIMUData                0x1fff'd6cc    0x30  Data  Gb  vcp_uart.o [10]
+sKeyValueData           0x1fff'd750    0x14  Data  Gb  vcp_uart.o [10]
+sPeriodData             0x1fff'd68c    0x40  Data  Gb  vcp_uart.o [10]
+sResData                0x1fff'd728    0x14  Data  Gb  vcp_uart.o [10]
+sTempValue              0x1fff'd6fc    0x2c  Data  Gb  vcp_uart.o [10]
+sVsyncData              0x1fff'd73c    0x14  Data  Gb  vcp_uart.o [10]
+sbSendKeyValueFlag      0x1fff'd82c     0x1  Data  Lc  vcp_uart.o [10]
+sbSendVsyncFlag         0x1fff'd82b     0x1  Data  Lc  vcp_uart.o [10]
+scalbln                      0xfaa5          Code  Gb  ldexp.o [14]
+scalblnl                     0xfaa5          Code  Gb  ldexp.o [14]
+scalbn                       0xfaa5          Code  Gb  ldexp.o [14]
+scalbnl                      0xfaa5          Code  Gb  ldexp.o [14]
+setUartDataLen               0xa14d    0x16  Code  Lc  vcp_uart.o [10]
+sfAveLuxBuf             0x1fff'83f8     0x8  Data  Lc  OPT3001.o [9]
+soc_iic_ack                  0xd4c1    0x44  Code  Lc  drc_IIC.o [9]
+soc_iic_ack                  0xd7d7    0x44  Code  Lc  drc_IIC2.o [9]
+soc_iic_ack                  0xd183    0x44  Code  Lc  drc_IIC3.o [9]
+soc_iic_no_ack               0xd505    0x2c  Code  Lc  drc_IIC.o [9]
+soc_iic_no_ack               0xd81b    0x2c  Code  Lc  drc_IIC2.o [9]
+soc_iic_no_ack               0xd1c7    0x2c  Code  Lc  drc_IIC3.o [9]
+soc_iic_read_byte            0xd5e5    0x50  Code  Gb  drc_IIC.o [9]
+soc_iic_read_byte            0xd8fb    0x50  Code  Lc  drc_IIC2.o [9]
+soc_iic_read_byte            0xd2a7    0x50  Code  Lc  drc_IIC3.o [9]
+soc_iic_send_byte            0xd581    0x64  Code  Lc  drc_IIC.o [9]
+soc_iic_send_byte            0xd897    0x64  Code  Lc  drc_IIC2.o [9]
+soc_iic_send_byte            0xd243    0x64  Code  Lc  drc_IIC3.o [9]
+soc_iic_start                0xd439    0x44  Code  Lc  drc_IIC.o [9]
+soc_iic_start                0xd74f    0x44  Code  Lc  drc_IIC2.o [9]
+soc_iic_start                0xd0fb    0x44  Code  Lc  drc_IIC3.o [9]
+soc_iic_stop                 0xd47d    0x44  Code  Lc  drc_IIC.o [9]
+soc_iic_stop                 0xd793    0x44  Code  Lc  drc_IIC2.o [9]
+soc_iic_stop                 0xd13f    0x44  Code  Lc  drc_IIC3.o [9]
+soc_iic_wait_ack             0xd531    0x50  Code  Lc  drc_IIC.o [9]
+soc_iic_wait_ack             0xd847    0x50  Code  Lc  drc_IIC2.o [9]
+soc_iic_wait_ack             0xd1f3    0x50  Code  Lc  drc_IIC3.o [9]
+strncmp                      0xc15d    0x2a  Code  Gb  strncmp.o [13]
+su16PSHighLimit         0x1fff'8410     0x2  Data  Lc  VCNL4030.o [9]
+su16PSLowLimit          0x1fff'8412     0x2  Data  Lc  VCNL4030.o [9]
+su16TxSn                0x1fff'8414     0x2  Data  Lc  vcp_uart.o [10]
+su32Err3                0x1fff'd794     0x4  Data  Lc  IIC_adapt.o [9]
+su32Err4                0x1fff'd798     0x4  Data  Lc  IIC_adapt.o [9]
+su32KeyValue            0x1fff'd80c     0x4  Data  Lc  vcp_uart.o [10]
+su32LT7911_Vsync_tick   0x1fff'd808     0x4  Data  Lc  vcp_uart.o [10]
+su32RxBufIndex_In       0x1fff'd800     0x4  Data  Lc  vcp_uart.o [10]
+su32RxBufIndex_Out      0x1fff'd804     0x4  Data  Lc  vcp_uart.o [10]
+su8BlkMode              0x1fff'd81d     0x1  Data  Lc  ISL97900.o [9]
+su8CurAddr              0x1fff'8416     0x1  Data  Lc  JBD13VGA.o [9]
+su8CurLR                0x1fff'd81e     0x1  Data  Lc  JBD13VGA.o [9]
+su8CurLuxLv             0x1fff'8417     0x1  Data  Lc  OPT3001.o [9]
+su8DutyCfg              0x1fff'8400     0x4  Data  Lc  ECCtrl.o [9]
+su8ECCtlrLv             0x1fff'd81c     0x1  Data  Lc  ECCtrl.o [9]
+su8Index                0x1fff'd81f     0x1  Data  Lc  OPT3001.o [9]
+su8IsGlassWear          0x1fff'd829     0x1  Data  Lc  VCNL4030.o [9]
+uartI2cReadReg               0xa3a9   0x24c  Code  Lc  vcp_uart.o [10]
+uartI2cWriteReg              0xa1dd   0x1cc  Code  Lc  vcp_uart.o [10]
+uart_rx_buffer          0x1fff'97a0  0x1388  Data  Gb  usb_dev_cdc_class.o [11]
+uart_tx_buffer          0x1fff'8418  0x1388  Data  Gb  usb_dev_cdc_class.o [11]
+usb_BurstLenConfig         0x1'1b1f     0xe  Code  Lc  hc32_ll_usb.o [7]
+usb_DevFSFifoConfig        0x1'1e4b    0x3c  Code  Lc  hc32_ll_usb.o [7]
+usb_DevPhySelect           0x1'1ae9    0x24  Code  Lc  hc32_ll_usb.o [7]
+usb_DmaCmd                 0x1'1b0d    0x12  Code  Lc  hc32_ll_usb.o [7]
+usb_FrameIntervalConfig
+                           0x1'1b2d     0xe  Code  Lc  hc32_ll_usb.o [7]
+usb_PhySelect              0x1'1ac5    0x24  Code  Lc  hc32_ll_usb.o [7]
+usb_addrset                0x1'3707    0x14  Code  Gb  usb_dev_driver.o [12]
+usb_app_init               0x1'4a01    0x2c  Code  Gb  usb_app.o [10]
+usb_bsp_init               0x1'23d9    0x4c  Code  Gb  usb_bsp.o [10]
+usb_bsp_nvicconfig         0x1'2425    0x38  Code  Gb  usb_bsp.o [10]
+usb_clearepstall           0x1'229d    0x36  Code  Gb  hc32_ll_usb.o [7]
+usb_clrandmskepint         0x1'1a9b    0x1c  Code  Lc  hc32_ll_usb.o [7]
+usb_clrfeature             0x1'31a5    0x38  Code  Gb  usb_dev_stdreq.o [12]
+usb_clrstall               0x1'369d    0x6a  Code  Gb  usb_dev_driver.o [12]
+usb_coreconn               0x1'1ab7     0xe  Code  Lc  hc32_ll_usb.o [7]
+usb_coresoftrst            0x1'1b3b    0x78  Code  Gb  hc32_ll_usb.o [7]
+usb_ctrlconn               0x1'4d47    0x3c  Code  Gb  usb_dev_core.o [12]
+usb_ctrldatarx             0x1'3309    0x2e  Code  Gb  usb_dev_ctrleptrans.o [12]
+usb_ctrldatatx             0x1'32db    0x2e  Code  Gb  usb_dev_ctrleptrans.o [12]
+usb_ctrlerr                0x1'3221    0x1c  Code  Gb  usb_dev_stdreq.o [12]
+usb_ctrlstatusrx           0x1'3351    0x1a  Code  Gb  usb_dev_ctrleptrans.o [12]
+usb_ctrlstatustx           0x1'3337    0x1a  Code  Gb  usb_dev_ctrleptrans.o [12]
+usb_datain_process         0x1'4ebd    0xda  Code  Gb  usb_dev_core.o [12]
+usb_dataout_process        0x1'4e1d    0xa0  Code  Gb  usb_dev_core.o [12]
+usb_dev                 0x1fff'cec0   0x4c8  Data  Gb  usb_app.o [10]
+usb_dev_cdc_cfgdesc     0x1fff'82e8    0x4c  Data  Lc  usb_dev_cdc_class.o [11]
+usb_dev_cdc_ctrlep_rxready
+                           0x1'40cf    0x1e  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_datain         0x1'40ed    0x94  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_dataout        0x1'4181    0x38  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_deinit         0x1'3fd3    0x1e  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_getcfgdesc     0x1'4279     0xa  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_init           0x1'3f99    0x3a  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_setup          0x1'3ff1    0xde  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_sof            0x1'41b9    0x1e  Code  Gb  usb_dev_cdc_class.o [11]
+usb_dev_cdc_sof::FrameCount
+                        0x1fff'd7ec     0x4  Data  Lc  usb_dev_cdc_class.o [11]
+usb_dev_configstrdesc      0x1'50c1    0x14  Code  Gb  usb_dev_desc.o [10]
+usb_dev_ctrlconfig         0x1'329f    0x3c  Code  Gb  usb_dev_stdreq.o [12]
+usb_dev_desc               0x1'5071     0xa  Code  Gb  usb_dev_desc.o [10]
+usb_dev_devicedesc      0x1fff'83dc    0x14  Data  Lc  usb_dev_desc.o [10]
+usb_dev_init               0x1'4cd7    0x44  Code  Gb  usb_dev_core.o [12]
+usb_dev_intfstrdesc        0x1'50d5    0x14  Code  Gb  usb_dev_desc.o [10]
+usb_dev_langiddesc         0x1'507b     0xa  Code  Gb  usb_dev_desc.o [10]
+usb_dev_manufacturerstr
+                           0x1'5099    0x14  Code  Gb  usb_dev_desc.o [10]
+usb_dev_productdesc        0x1'5085    0x14  Code  Gb  usb_dev_desc.o [10]
+usb_dev_resume             0x1'4d9f    0x16  Code  Gb  usb_dev_core.o [12]
+usb_dev_rst                0x1'4d1b    0x2c  Code  Gb  usb_dev_core.o [12]
+usb_dev_serialstr          0x1'50ad    0x14  Code  Gb  usb_dev_desc.o [10]
+usb_dev_strdesc         0x1fff'd588    0x80  Data  Lc  usb_dev_desc.o [10]
+usb_dev_susp               0x1'4d83    0x1c  Code  Gb  usb_dev_core.o [12]
+usb_dev_user_conn            0xb399     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_devcfg          0xb397     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_devresume       0xb39f     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_devsusp         0xb39d     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_disconn         0xb39b     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_init            0xb393     0x2  Code  Gb  usb_dev_user.o [10]
+usb_dev_user_rst             0xb395     0x2  Code  Gb  usb_dev_user.o [10]
+usb_devaddrset             0x1'3387     0xe  Code  Lc  usb_dev_driver.o [12]
+usb_devepdis               0x1'1d89    0xc2  Code  Gb  hc32_ll_usb.o [7]
+usb_deveptx                0x1'35c9    0x6a  Code  Gb  usb_dev_driver.o [12]
+usb_devinten               0x1'1ec7    0x3e  Code  Gb  hc32_ll_usb.o [7]
+usb_devmodeinit            0x1'1e87    0x40  Code  Gb  hc32_ll_usb.o [7]
+usb_enumfinish_isr         0x1'2acb    0x1c  Code  Lc  usb_dev_int.o [12]
+usb_ep0activate            0x1'1f05    0x40  Code  Gb  hc32_ll_usb.o [7]
+usb_ep0outstart            0x1'35a3    0x26  Code  Gb  usb_dev_driver.o [12]
+usb_ep0revcfg              0x1'22d3    0x26  Code  Gb  hc32_ll_usb.o [7]
+usb_ep0transbegin          0x1'215d    0xfe  Code  Gb  hc32_ll_usb.o [7]
+usb_epactive               0x1'1f45    0x5a  Code  Gb  hc32_ll_usb.o [7]
+usb_epdeactive             0x1'1f9f    0x5a  Code  Gb  hc32_ll_usb.o [7]
+usb_epntransbegin          0x1'1ff9   0x164  Code  Gb  hc32_ll_usb.o [7]
+usb_getalliepintr          0x1'2513    0x10  Code  Lc  usb_dev_int.o [12]
+usb_getalloepintr          0x1'24ed    0x10  Code  Lc  usb_dev_int.o [12]
+usb_getconfig              0x1'30a1    0x44  Code  Gb  usb_dev_stdreq.o [12]
+usb_getcoreintr            0x1'24df     0xe  Code  Lc  usb_dev_int.o [12]
+usb_getcurmod              0x1'24cd    0x12  Code  Lc  usb_dev_int.o [12]
+usb_getdesc                0x1'2e6b   0x11c  Code  Gb  usb_dev_stdreq.o [12]
+usb_getintf                0x1'311d    0x14  Code  Gb  usb_dev_stdreq.o [12]
+usb_getlength              0x1'328b    0x14  Code  Gb  usb_dev_stdreq.o [12]
+usb_getoepintbit           0x1'24fd    0x16  Code  Lc  usb_dev_int.o [12]
+usb_getstatus              0x1'30e5    0x38  Code  Gb  usb_dev_stdreq.o [12]
+usb_getstring              0x1'323d    0x4e  Code  Gb  usb_dev_stdreq.o [12]
+usb_gintdis                0x1'3379     0xe  Code  Lc  usb_dev_driver.o [12]
+usb_ginten                 0x1'336b     0xe  Code  Lc  usb_dev_driver.o [12]
+usb_inep_isr               0x1'26f1   0x110  Code  Lc  usb_dev_int.o [12]
+usb_initdev                0x1'3395    0xb0  Code  Gb  usb_dev_driver.o [12]
+usb_initusbcore            0x1'1cd5    0x38  Code  Gb  hc32_ll_usb.o [7]
+usb_isoinincomplt_isr      0x1'2ae7    0x18  Code  Lc  usb_dev_int.o [12]
+usb_isoinincomplt_process
+                           0x1'4f9d    0x10  Code  Gb  usb_dev_core.o [12]
+usb_isooutincomplt_isr     0x1'2aff    0x18  Code  Lc  usb_dev_int.o [12]
+usb_isooutincomplt_process
+                           0x1'4fad    0x10  Code  Gb  usb_dev_core.o [12]
+usb_isr_handler            0x1'2b1d    0x98  Code  Gb  usb_dev_int.o [12]
+usb_mdelay                 0x1'24b9    0x12  Code  Gb  usb_bsp.o [10]
+usb_modeset                0x1'1d55    0x34  Code  Gb  hc32_ll_usb.o [7]
+usb_normalinten            0x1'1a89    0x12  Code  Lc  hc32_ll_usb.o [7]
+usb_opendevep              0x1'3445    0x90  Code  Gb  usb_dev_driver.o [12]
+usb_outep_isr              0x1'2801   0x16c  Code  Lc  usb_dev_int.o [12]
+usb_parsesetupreq          0x1'31dd    0x44  Code  Gb  usb_dev_stdreq.o [12]
+usb_rddevinep              0x1'253d    0x28  Code  Lc  usb_dev_int.o [12]
+usb_rdineptxfspcavail      0x1'2523     0xc  Code  Lc  usb_dev_int.o [12]
+usb_rdpkt                  0x1'1c09    0x34  Code  Gb  hc32_ll_usb.o [7]
+usb_readytorx              0x1'352f    0x74  Code  Gb  usb_dev_driver.o [12]
+usb_reset_isr              0x1'2a37    0x94  Code  Lc  usb_dev_int.o [12]
+usb_resume_isr             0x1'2659    0x3c  Code  Lc  usb_dev_int.o [12]
+usb_runtestmode            0x1'4cd1     0x6  Code  Lc  usb_dev_core.o [12]
+usb_rx_buffer           0x1fff'd64c    0x40  Data  Lc  usb_dev_cdc_class.o [11]
+usb_rxstsqlvl_isr          0x1'2983    0xb4  Code  Lc  usb_dev_int.o [12]
+usb_sessionrequest_isr     0x1'2627    0x32  Code  Lc  usb_dev_int.o [12]
+usb_setaddr                0x1'2f87    0x5e  Code  Gb  usb_dev_stdreq.o [12]
+usb_setaroundtim           0x1'252f     0xe  Code  Lc  usb_dev_int.o [12]
+usb_setconfig              0x1'2fe5    0xbc  Code  Gb  usb_dev_stdreq.o [12]
+usb_setconfig::tmp_cfgidx
+                        0x1fff'd828     0x1  Data  Lc  usb_dev_stdreq.o [12]
+usb_setepstall             0x1'225b    0x42  Code  Gb  hc32_ll_usb.o [7]
+usb_setfeature             0x1'3131    0x60  Code  Gb  usb_dev_stdreq.o [12]
+usb_setregaddr             0x1'1c3d    0x98  Code  Gb  hc32_ll_usb.o [7]
+usb_setup_process          0x1'4dcf    0x4e  Code  Gb  usb_dev_core.o [12]
+usb_shutdevep              0x1'34d5    0x5a  Code  Gb  usb_dev_driver.o [12]
+usb_sof_isr                0x1'296d    0x16  Code  Lc  usb_dev_int.o [12]
+usb_sof_process            0x1'4db5    0x1a  Code  Gb  usb_dev_core.o [12]
+usb_stalldevep             0x1'3633    0x6a  Code  Gb  usb_dev_driver.o [12]
+usb_standarddevreq         0x1'2bb5    0x8e  Code  Gb  usb_dev_stdreq.o [12]
+usb_standardepreq          0x1'2cc7   0x1a4  Code  Gb  usb_dev_stdreq.o [12]
+usb_standarditfreq         0x1'2c43    0x84  Code  Gb  usb_dev_stdreq.o [12]
+usb_susp_isr               0x1'2695    0x5c  Code  Lc  usb_dev_int.o [12]
+usb_txfifoflush            0x1'1d0d    0x48  Code  Gb  hc32_ll_usb.o [7]
+usb_udelay                 0x1'245d    0x34  Code  Gb  usb_bsp.o [10]
+usb_wrblanktxfifo          0x1'2565    0xc2  Code  Lc  usb_dev_int.o [12]
+usb_wrpkt                  0x1'1bb3    0x56  Code  Gb  hc32_ll_usb.o [7]
+user_cb                 0x1fff'83c0    0x1c  Data  Gb  usb_dev_user.o [10]
+user_desc               0x1fff'83a4    0x1c  Data  Gb  usb_dev_desc.o [10]
+vcp_ctrlpare               0x1'42bb    0x88  Code  Gb  cdc_data_process.o [10]
+vcp_init                   0x1'42b9     0x2  Code  Gb  cdc_data_process.o [10]
+vcp_rx_data_pro              0xaa69   0x4c8  Code  Gb  vcp_uart.o [10]
+vcp_rx_data_pro::OutTmp
+                        0x1fff'ab28  0x1388  Data  Lc  vcp_uart.o [10]
+vcp_rx_data_pro::su16MsgSN
+                        0x1fff'd81a     0x2  Data  Lc  vcp_uart.o [10]
+vcp_rx_data_pro::su32ErrCnt
+                        0x1fff'd810     0x4  Data  Lc  vcp_uart.o [10]
+vcp_send_KeyValue            0xa979    0x68  Code  Gb  vcp_uart.o [10]
+vcp_send_temp                0xa7a9   0x16c  Code  Gb  vcp_uart.o [10]
+vcp_send_vsync               0xa915    0x64  Code  Gb  vcp_uart.o [10]
+vcp_uart_rx                  0xa9e1    0x7e  Code  Gb  vcp_uart.o [10]
+vcp_uart_tx                  0xa727    0x82  Code  Lc  vcp_uart.o [10]
+vpc_uart_init                0xa5f5   0x132  Code  Gb  vcp_uart.o [10]
+
+
+[1] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\.metadata\.plugins\org.eclipse.cdt.make.core
+[2] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\24cxx
+[3] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\w25qxx
+[4] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\components\wm8731
+[5] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\bsp\ev_hc32f460_lqfp100_v2
+[6] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\cmsis\Device\HDSC\hc32f4xx\Source
+[7] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\drivers\hc32_ll_driver\src
+[8] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\EWARM
+[9] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source
+[10] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb
+[11] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_class\single_cdc
+[12] = C:\Users\shijij\eclipse-workspace\iap_ymodem_app\BinFile\projects\ev_hc32f460_lqfp100_v2\applications\iap\iap_ymodem_app\source\usb\usb_device_lib\device_core
+[13] = dl7M_tln.a
+[14] = m7M_tl.a
+[15] = rt7M_tl.a
+[16] = shb_l.a
+
+  52'764 bytes of readonly  code memory
+     744 bytes of readwrite code memory
+   3'044 bytes of readonly  data memory
+  24'910 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

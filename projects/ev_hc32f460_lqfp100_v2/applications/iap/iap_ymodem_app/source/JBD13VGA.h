@@ -19,7 +19,7 @@ extern U32 JBD_ReadReg(U8 LR, U8 addr, U32 RegAddr);
 extern S16 JBD13_ReadTemperatureSensor(U8 LR, U8 addr);
 void JBD13_jiao_read(void);
 void flash_iic();
-
+uint32_t Get_Panle_Temp();
 extern void JBD13_WriteRegBuf(U32 RegAddr, U8* data, U32 len);
 extern void JBD13_WriteReg_16(U32 RegAddr, U16 data);
 

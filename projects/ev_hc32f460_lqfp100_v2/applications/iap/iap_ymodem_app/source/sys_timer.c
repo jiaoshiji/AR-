@@ -136,7 +136,7 @@ void SysTimer_DelayMs(uint16_t delayMs)
     }
 }
 
-#define Us_Nums 60 / 10   //当前频率145KHz左右
+#define Us_Nums 10 / 10   //接近300KHz
 
 // 延时一定的us，最多延时1000us，中间不可中断,只为了模拟IIC使用，并不少真正的us
 void SysTimer_DelayUs(uint16_t delayUs)

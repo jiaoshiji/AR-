@@ -26,4 +26,5 @@ void shijij_test(void);
 void spi_single_transaction(void);
 uint16_t w25qxx_read_id(void);
 uint32_t w25qxx_read_jedec_id(void);
+
 #endif /* PROJECTS_EV_HC32F460_LQFP100_V2_APPLICATIONS_IAP_IAP_YMODEM_APP_SOURCE_SPI_SHIJIJ_H_ */

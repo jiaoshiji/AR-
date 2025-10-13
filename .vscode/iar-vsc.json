@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\projects\\ev_hc32f460_lqfp100_v2\\applications\\iap\\iap_ymodem_app\\EWARM\\iap_ymodem_app.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\projects\\ev_hc32f460_lqfp100_v2\\applications\\iap\\iap_ymodem_app\\EWARM\\iap_ymodem_app.eww": {
+      "configs": {
+        "${workspaceFolder}\\projects\\ev_hc32f460_lqfp100_v2\\applications\\iap\\iap_ymodem_app\\EWARM\\iap_ymodem_app.ewp": "Debug"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\projects\\ev_hc32f460_lqfp100_v2\\applications\\iap\\iap_ymodem_app\\EWARM\\iap_ymodem_app.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "E:\\Program Files\\IAR Systems\\Embedded Workbench 9.1"
+  }
+}

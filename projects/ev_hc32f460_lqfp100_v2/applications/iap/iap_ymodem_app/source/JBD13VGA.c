@@ -43,6 +43,8 @@ void JBD13_WriteReg(uint32_t RegAddr, uint32_t data);
 void JBD13_WriteReg_16(U32 RegAddr, U16 data);
 
 U16 JBD13_ReadReg(U32 RegAddr);
+U32 JBD13_ReadReg_32(U32 RegAddr);
+
 static void SetCurJBD(U8 LR, U8 addr);
 static void JBD13_SRAM_Init(void);
 static void JBD13_InitSingle(void);
@@ -84,10 +86,9 @@ void JBD13_WriteReg(U32 RegAddr, U32 data)
 void JBD13_WriteRegBuf(U32 RegAddr, U8* data, U32 len)
 {
 //    static uint8_t tx_buf[7];
-    static uint8_t tx_buf[260];
+    static uint8_t tx_buf[67]={0};
     tIIC_Chnl chnl = eIIC_IMU;
 
-	// 拆分24位寄存器地址（RegAddr的低24位有效）
 	   tx_buf[0] = (RegAddr >> 16) & 0xFF; // 地址高8位
 	   tx_buf[1] = (RegAddr >> 8) & 0xFF;  // 地址中8位
 	   tx_buf[2] = RegAddr & 0xFF;         // 地址低8位
@@ -198,7 +199,38 @@ U16 JBD13_ReadReg(U32 RegAddr)
     return ret;
 }
 
+U32 JBD13_ReadReg_32(U32 RegAddr)
+{
+//    U32 ret = 0;
+    U16 ret = 0;
+    tIIC_Chnl chnl = eIIC_IMU;
 
+    static uint8_t rx_buf[4] = {0};
+    static uint8_t tx_buf[3];
+
+    if (su8CurLR == JBD_LEFT)
+    {
+        chnl= eIIC_RDC;
+    }
+
+    rx_buf[0] = 0; //每次都初始化为0
+    rx_buf[1] = 0; //每次都初始化为0
+    rx_buf[2] = 0; //每次都初始化为0
+    rx_buf[3] = 0; //每次都初始化为0
+
+    tx_buf[0] = (RegAddr >> 16) & 0xFF; // 地址高8位
+    tx_buf[1] = (RegAddr >> 8) & 0xFF;  // 地址中8位
+    tx_buf[2] = RegAddr & 0xFF;         // 地址低8位
+
+    IIC_Master_Send(chnl, su8CurAddr, tx_buf, 3); //发送寄存器地址
+
+//    IIC_Master_Receive(chnl, su8CurAddr, rx_buf, 4); //读取寄存器数据
+    IIC_Master_Receive(chnl, su8CurAddr, rx_buf, 4);
+
+    ret = (U32)rx_buf[0] | ((U32)rx_buf[1] << 8) | ((U32)rx_buf[2] << 16) | ((U32)rx_buf[3] << 24);
+//    ret = (U16)rx_buf[0] | ((U16)rx_buf[1] << 8);  // 类型与数据长度匹配
+    return ret;
+}
 
 
 //修改一个U32寄存器值
@@ -267,20 +299,20 @@ void JBD13_jiao_read(void)
 	numm = JBD13_ReadReg(0x202000);//0x0000000e
 	numm1  = JBD13_ReadReg(0x2021e0);//0x0100
 	numm2  = JBD13_ReadReg(0x202128);//
-	numm3  = JBD13_ReadReg(0x200100);//
-	numm4  = JBD13_ReadReg(0x200a00);//
+	numm3  = JBD13_ReadReg(0x200100);//0x32
+	numm4  = JBD13_ReadReg(0x200a00);//0xc
 	numm5  = JBD13_ReadReg(0x200a02);//    JBD13_WriteReg(0x201038,0x0004a0);    // enable dphy trigger feature
 
 
 	PL_CFG = JBD13_ReadReg(0x200a00);
-	DISP_CTL = JBD13_ReadReg(0x200a02);
-	PL_SYNC = JBD13_ReadReg(0x200a04);
-	LUM_REG = JBD13_ReadReg(0x200a14);
+	DISP_CTL = JBD13_ReadReg(0x200a02);//0x1
+	PL_SYNC = JBD13_ReadReg(0x200a04);//0x2
+	LUM_REG = JBD13_ReadReg(0x200a14);//c8
 	SF_SHIFT = JBD13_ReadReg(0x200a16);
 	ROLL_SCAN_LINE = JBD13_ReadReg(0x200a18);
 	GLB_SCAN_VAL = JBD13_ReadReg(0x200a1a);
 	IMG_XS_ADDR = JBD13_ReadReg(0x200a1c);
-	IMG_XE_ADDR = JBD13_ReadReg(0x200a1e);
+	IMG_XE_ADDR = JBD13_ReadReg(0x200b06);
 
 //
 //	JBD13_WriteReg(0x202000,0x0000007d);    // 启用 D-PHY（物理层接口）enable dphy
@@ -336,7 +368,26 @@ void JBD13_jiao_read(void)
 //	SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
 //	JBD13_SRAM_Init();
 //	JBD13_InitSingle();
+}
 
+void InitJBDChannels(uint8_t jbd_side, uint32_t cs_pin)
+{
+    // 初始化RGB三个通道
+    SetCurJBD(jbd_side, JBD13_R_ADDR);
+    InitCfgCommn(0, cs_pin);
+
+    SetCurJBD(jbd_side, JBD13_G_ADDR);
+    InitCfgCommn(1, cs_pin);
+
+    SetCurJBD(jbd_side, JBD13_B_ADDR);
+    InitCfgCommn(2, cs_pin);
+}
+
+uint32_t Get_Panle_Temp()
+{
+	//REG 0X200C24
+	uint32_t temp = (uint32_t)JBD13_ReadReg_32(0x200c24);
+	return temp;
 }
 
 extern void InitCfg(uint8_t panel);
@@ -423,7 +474,7 @@ void JBD13_Init(void)
     JBD13_InitSingle();
 
     //调镜像
-       SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
+    SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
    	JBD13_WriteReg_16(0x20020e,0x0001);
 
    	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
@@ -431,30 +482,36 @@ void JBD13_Init(void)
 
 
 
-//    JBD13_EnableDisplay(JBD_LEFT, JBD13_R_ADDR, FALSE);
-//    JBD13_EnableDisplay(JBD_RIGHT, JBD13_R_ADDR, FALSE);
-//    // JBD13_EnableDisplay(JBD_LEFT, JBD13_G_ADDR, FALSE);
-//    // JBD13_EnableDisplay(JBD_RIGHT, JBD13_G_ADDR, FALSE);
-//    JBD13_EnableDisplay(JBD_LEFT, JBD13_B_ADDR, FALSE);
-//    JBD13_EnableDisplay(JBD_RIGHT, JBD13_B_ADDR, FALSE);
-
 #endif
 
-    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
-    InitCfg(0);
-    SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
-    InitCfg(1);
-    SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
-    InitCfg(2);
+   	SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
+	InitCfg(0);
+	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
+	InitCfg(1);
+	SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
+	InitCfg(2);
 
-    SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
-    InitCfg_CS_R(0);
-    SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
-    InitCfg_CS_R(1);
-    SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
-    InitCfg_CS_R(2);
+	SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
+	InitCfg_CS_R(0);
+	SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
+	InitCfg_CS_R(1);
+	SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
+	InitCfg_CS_R(2);
 
+
+
+//两侧FFLASH写进两侧Panle
+//    InitJBDChannels(JBD_RIGHT,GPIO_PIN_07);
+//
+//    InitJBDChannels(JBD_LEFT,GPIO_PIN_00);
+
+//白平衡等校准
     flash_iic();
+
+//add test
+//    JBD13_WriteReg_16(0x200b06,0x0000);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
+
+
     while(SysTimer_GetCurMs() - u32Tick < 200)
     {
 
@@ -530,10 +587,10 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200a00,0x000c);  //0a(120HZ)   0c(240HZ)            // sf bit 10 with refresh frequency 240Hz
     JBD13_WriteReg_16(0x200a02,0x0001);                 // enable panel display
     JBD13_WriteReg_16(0x200a04,0x0002);                 // enable panel data load
-    JBD13_WriteReg_16(0x200a14,0x02EE);                 // luminance 亮度1388（500）1F4（50）3E8（100）FF（255）
+    JBD13_WriteReg_16(0x200a14,0x00c8);                 // luminance 亮度1388（500）1F4（50）3E8（100）FF（255）
 
     // algorithm initialization算法初始化
-    //JBD13_WriteReg_16(0x200200,0x0102);                 // gamma feature enabled with gamma lut 0 selected
+    JBD13_WriteReg_16(0x200200,0x0102);                 // gamma feature enabled with gamma lut 0 selected
     JBD13_WriteReg_16(0x200202,0x0100);                 // demura feature enabled with 1x1 demura data format (1bit+7bit) selected
     JBD13_WriteReg_16(0x200204,0x03ff);                 // pixel remapping value
     JBD13_WriteReg_16(0x200a1c,0x0000);                 // X-axis start coordinate
@@ -541,7 +598,7 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200a20,0x0000);                 // Y-axis start coordinate
     JBD13_WriteReg_16(0x200a22,0x01f3);                 // Y-axis end coordinate
     JBD13_WriteReg_16(0x200a24,0x0a06);                 // bit[4:0] X-axis offset, bit[12:8] Y-axis offset
-    JBD13_WriteReg_16(0x200b06,0x0001);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
+    JBD13_WriteReg_16(0x200b06,0x0000);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
 
     JBD13_WriteReg_16(0x200d34,0x80a1); 	// enable dsi启用 DSI（显示串行接口）
     JBD13_WriteReg_16(0x200204,0x03ff); 	// enable dsi启用 DSI（显示串行接口）
@@ -867,18 +924,83 @@ static void JBD13_WhiteOffsetMirrorFlipLoadingSOP(void)
 //读取温度
 S16 JBD13_ReadTemperatureSensor(U8 LR, U8 addr)
 {
-    U32 rdData = 0;
-    S16 s16Ret = 0;
+//    U32 rdData = 0;
+//    U32 rdData2 = 0;
+//
+//    S16 s16Ret = 0;
+//
+//    SetCurJBD(LR, addr); //设置当前Addr
+//
+//
+//    //jiao add
+//    rdData2 = JBD13_ReadReg(0x200906); //读取温度值 0x200402(原0x0200300C)0x200a14
+//
+//    if(rdData2==0)
+//    {
+//        JBD13_WriteReg_16(0x200402,0x1);
+//        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200404(原0x0200300C)
+//        JBD13_WriteReg_16(0x200404,0x0);
+//    }
+//    else{
+//        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200402(原0x0200300C)
+//
+//    }
+//
+//    // 定义Temp = f(Code)公式的系数
+//	   double a4 = -1.08168E-13;
+//	   double a3 = 1.73665E-09;
+//	   double a2 = -1.48650E-05;
+//	   double a1 = 9.32829E-02;
+//	   double a0 = -5.45788E+01;
+//
+//   // 计算Code的4次方、3次方、2次方
+//	   double code = rdData & 0xFFF;
+//	   double code_pow4 = pow(code, 4);
+//	   double code_pow3 = pow(code, 3);
+//	   double code_pow2 = pow(code, 2);
+//
+////    float fTemp = (rdData & 0x3FF) * 1.0f;//提取低10位有效数据
+////	   double fTemp = (rdData & 0xFFF) * 1.0f;//提取低12位有效数据
+//
+//// 根据Temp = f(Code) = a4*code^4 + a3*code^3 + a2*code^2 + a1*code + a0 计算温度
+//	   double fTemp = a4 * code_pow4 + a3 * code_pow3 + a2 * code_pow2 + a1 * code + a0;
+//
+////    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
+//    s16Ret = (S16)fTemp; //转换为实际温度值
+//
+//    return s16Ret;
 
-    SetCurJBD(LR, addr); //设置当前Addr
 
-    rdData = JBD13_ReadReg(0x0200300C); //读取温度值
+	U32 rdData = 0;
+	    S16 s16Ret = 0;
 
-    float fTemp = (rdData & 0x3FF) * 1.0f;
-    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
-    s16Ret = (S16)fTemp; //转换为实际温度值
+	    SetCurJBD(LR, addr); //设置当前Addr
 
-    return s16Ret;
+	    rdData = (U32)JBD13_ReadReg(0x0200300C); //读取温度值 0x200404
+
+	    // 定义Temp = f(Code)公式的系数
+		   double a4 = -1.08168E-13;
+		   double a3 = 1.73665E-09;
+		   double a2 = -1.48650E-05;
+		   double a1 = 9.32829E-02;
+		   double a0 = -5.45788E+01;
+
+	   // 计算Code的4次方、3次方、2次方
+		   double code = rdData;
+		   double code_pow4 = pow(code, 4);
+		   double code_pow3 = pow(code, 3);
+		   double code_pow2 = pow(code, 2);
+
+	//    float fTemp = (rdData & 0x3FF) * 1.0f;//提取低10位有效数据
+		   double fTemp = (rdData & 0xFFF) * 1.0f;//提取低12位有效数据
+
+	// 根据Temp = f(Code) = a4*code^4 + a3*code^3 + a2*code^2 + a1*code + a0 计算温度
+		 fTemp = a4 * code_pow4 + a3 * code_pow3 + a2 * code_pow2 + a1 * code + a0;
+
+	//    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
+	    s16Ret = (S16)fTemp; //转换为实际温度值
+
+	    return s16Ret;
 }
 
 void JBD13_Task(void)
@@ -1190,185 +1312,248 @@ static void JBD13_InitSingle2(void)
 }
 
 
+static void ReadSpiDataToU16(uint32_t spi_addr, uint8_t is_cs_right, uint16_t data_arr[6]) {
+    uint8_t buf[12];  // 单次固定读取12字节
+
+    // 根据CS选择对应的SPI读取函数
+    if (is_cs_right == 0) {
+        Read12BytesFromSPI(spi_addr, buf);
+    } else {
+        Read12BytesFromSPI_CS_R(spi_addr, buf);
+    }
+
+    // 字节序转换（小端：buf[低字节] << 8 | buf[高字节]），统一逻辑避免重复
+    data_arr[0] = (uint16_t)(buf[1] | (buf[0] << 8));  // 对应原data1
+    data_arr[1] = (uint16_t)(buf[3] | (buf[2] << 8));  // 对应原data2
+    data_arr[2] = (uint16_t)(buf[4] | (buf[4] << 8));  // 对应原data3（注意：此处原逻辑可能有误，暂保留）
+    data_arr[3] = (uint16_t)(buf[5] | (buf[6] << 8));  // 对应原data4
+    data_arr[4] = (uint16_t)(buf[9] | (buf[8] << 8));  // 对应原data5
+    data_arr[5] = (uint16_t)(buf[11] | (buf[10] << 8));// 对应原data6
+}
 
 
-
-void flash_iic()
-{
-	uint32_t spiStartAddr = 0x78000;
-	uint32_t spiStartAddr1 = 0x0F8000;
-
-	uint32_t spiStartAddr2 = 0x178000;
-
-	uint8_t buf[12];
-	uint16_t data1 = 0;
-	uint16_t data2 = 0;
-	uint16_t data3 = 0;
-
-	uint16_t data4 = 0;
-	uint16_t data5 = 0;
-	uint16_t data6 = 0;
-//两侧R
-	//CS_L
-	Read12BytesFromSPI(spiStartAddr,buf);
-#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
-
-    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
-    JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-    JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
-
-	//CS_R
-	Read12BytesFromSPI_CS_R(spiStartAddr,buf);
-	#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
-
-	SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
-	 JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
+static void WriteJbdConfig(uint8_t jbd_side, uint32_t jbd_color, const uint16_t data_arr[6]) {
+    SetCurJBD(jbd_side, jbd_color);  // 切换到目标JBD设备
+    JBD13_WriteReg_16(0x200a24, data_arr[0]);  // offset（原data1）
+    JBD13_WriteReg_16(0x200c22, data_arr[1]);  // rotation（原data2）
+    JBD13_WriteReg_16(0x20020e, data_arr[2]);  // flip（原data3）
+    JBD13_WriteReg_16(0x200A14, data_arr[4]);  // l_reg（原data5）
+    JBD13_WriteReg_16(0x200100, data_arr[5]);  // c_reg（原data6）
+}
 
 
-//两侧G
-	//CS_L
-	Read12BytesFromSPI(spiStartAddr1,buf);
-#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
+void flash_iic() {
 
-	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
-	 JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
+    const uint32_t spi_addr[3] = {
+        0x78000,    // R通道SPI地址
+        0x0F8000,   // G通道SPI地址
+        0x178000    // B通道SPI地址
+    };
 
-	//CS_R
-	Read12BytesFromSPI_CS_R(spiStartAddr1,buf);
-	#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
-	SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
-	 JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
+    const uint32_t jbd_color[3] = {
+        JBD13_R_ADDR,
+        JBD13_G_ADDR,
+        JBD13_B_ADDR
+    };
+
+    uint16_t data_buf[6];  // 复用缓冲区，存储单次读取的6个u16数据
 
 
-//两侧B
-	//CS_L
-	Read12BytesFromSPI(spiStartAddr2,buf);
-#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
+    for (uint8_t color_idx = 0; color_idx < 3; color_idx++) {
+        //处理CS_L（左侧SPI）
+        ReadSpiDataToU16(spi_addr[color_idx], 0, data_buf);  // 0=CS_L
+        WriteJbdConfig(JBD_RIGHT, jbd_color[color_idx], data_buf);  // 右侧JBD
 
-	SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
-	 JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
+        //处理CS_R（右侧SPI）
+        ReadSpiDataToU16(spi_addr[color_idx], 1, data_buf);  // 1=CS_R
+        WriteJbdConfig(JBD_LEFT, jbd_color[color_idx], data_buf);   // 左侧JBD
+    }
 
-	//CS_R
-	Read12BytesFromSPI_CS_R(spiStartAddr2,buf);
-#if 0
-	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
-	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
-	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
-	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
-	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
-#else
-	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
-	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
-	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
-	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
-	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
-	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
-#endif
-	SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
-	 JBD13_WriteReg_16(0x200a24,data1);//offset
-	JBD13_WriteReg_16(0x200c22,data2);//rotation
-	JBD13_WriteReg_16(0x20020e,data3);//flip
-	JBD13_WriteReg_16(0x200A14,data5);//l_reg
-	JBD13_WriteReg_16(0x200100,data6);//c_reg
-
-
-    //调镜像
     SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
 	JBD13_WriteReg_16(0x20020e,0x0001);
 
 	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
 	JBD13_WriteReg_16(0x20020e,0x0001);
+
 }
+
+
+//void flash_iic()
+//{
+//	uint32_t spiStartAddr = 0x78000;
+//	uint32_t spiStartAddr1 = 0x0F8000;
+//
+//	uint32_t spiStartAddr2 = 0x178000;
+//
+//	uint8_t buf[12];
+//	uint16_t data1 = 0;
+//	uint16_t data2 = 0;
+//	uint16_t data3 = 0;
+//
+//	uint16_t data4 = 0;
+//	uint16_t data5 = 0;
+//	uint16_t data6 = 0;
+////两侧R
+//	//CS_L
+//	Read12BytesFromSPI(spiStartAddr,buf);
+//#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//
+//    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
+//    JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//    JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//	//CS_R
+//	Read12BytesFromSPI_CS_R(spiStartAddr,buf);
+//	#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//
+//	SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
+//	 JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//
+////两侧G
+//	//CS_L
+//	Read12BytesFromSPI(spiStartAddr1,buf);
+//#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//
+//	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
+//	 JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//	//CS_R
+//	Read12BytesFromSPI_CS_R(spiStartAddr1,buf);
+//	#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//	SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
+//	 JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//
+////两侧B
+//	//CS_L
+//	Read12BytesFromSPI(spiStartAddr2,buf);
+//#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//
+//	SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
+//	 JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//	//CS_R
+//	Read12BytesFromSPI_CS_R(spiStartAddr2,buf);
+//#if 0
+//	data1 =  (uint16_t)(buf[0] |  (buf[1] << 8));
+//	data2 =  (uint16_t)(buf[2] |  (buf[3] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[5] << 8));
+//	data4 =  (uint16_t)(buf[6] |  (buf[7] << 8));
+//	data5 =  (uint16_t)(buf[8] |  (buf[9] << 8));
+//	data6 =  (uint16_t)(buf[10] |  (buf[11] << 8));
+//#else
+//	data1 =  (uint16_t)(buf[1] |  (buf[0] << 8));
+//	data2 =  (uint16_t)(buf[3] |  (buf[2] << 8));
+//	data3 =  (uint16_t)(buf[4] |  (buf[4] << 8));
+//	data4 =  (uint16_t)(buf[5] |  (buf[6] << 8));
+//	data5 =  (uint16_t)(buf[9] |  (buf[8] << 8));
+//	data6 =  (uint16_t)(buf[11] |  (buf[10] << 8));
+//#endif
+//	SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
+//	 JBD13_WriteReg_16(0x200a24,data1);//offset
+//	JBD13_WriteReg_16(0x200c22,data2);//rotation
+//	JBD13_WriteReg_16(0x20020e,data3);//flip
+//	JBD13_WriteReg_16(0x200A14,data5);//l_reg
+//	JBD13_WriteReg_16(0x200100,data6);//c_reg
+//
+//
+//    //调镜像
+//    SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
+//	JBD13_WriteReg_16(0x20020e,0x0001);
+//
+//	SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
+//	JBD13_WriteReg_16(0x20020e,0x0001);
+//}
 
 //GetDemura len:0x1000 start
 //Gamma len:0x32000

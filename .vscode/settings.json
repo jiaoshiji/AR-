@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "iic_adapt.h": "c",
+        "vcp_uart.h": "c",
+        "sys_timer.h": "c",
+        "ecctrl.h": "c",
+        "usb_app.h": "c",
+        "ev_hc32f460_lqfp100_v2_w25qxx.h": "c",
+        "hc32_ll_utility.h": "c",
+        "userdefine.h": "c",
+        "isl97900.h": "c",
+        "vcnl4030.h": "c",
+        "eeprom.h": "c"
+    }
+}
