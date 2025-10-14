@@ -396,7 +396,7 @@ int main(void)
 //            RDC200A_Task();
 //            vcp_send_temp(); //发送温度数据
 //            JBD13_Task();
-            JBD13_jiao_read();
+//            JBD13_jiao_read();
         }
 //        GPIO_ResetPins(GPIO_PORT_A,GPIO_PIN_00);
 //		SysTimer_DelayMs(1);

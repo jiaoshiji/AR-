@@ -10,6 +10,9 @@
         "userdefine.h": "c",
         "isl97900.h": "c",
         "vcnl4030.h": "c",
-        "eeprom.h": "c"
+        "eeprom.h": "c",
+        "spi_shijij.h": "c",
+        "hc32_ll_def.h": "c",
+        "opt3001.h": "c"
     }
 }

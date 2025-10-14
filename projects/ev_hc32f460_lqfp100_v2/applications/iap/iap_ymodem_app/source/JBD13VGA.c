@@ -584,7 +584,7 @@ static void JBD13_InitSingle(void)
 
     // panel initialization
     JBD13_WriteReg_16(0x200100,0x0032);                  // pixel current
-    JBD13_WriteReg_16(0x200a00,0x000c);  //0a(120HZ)   0c(240HZ)            // sf bit 10 with refresh frequency 240Hz
+    JBD13_WriteReg_16(0x200a00,0x000a);  //0a(120HZ)   0c(240HZ)            // sf bit 10 with refresh frequency 240Hz
     JBD13_WriteReg_16(0x200a02,0x0001);                 // enable panel display
     JBD13_WriteReg_16(0x200a04,0x0002);                 // enable panel data load
     JBD13_WriteReg_16(0x200a14,0x00c8);                 // luminance 亮度1388（500）1F4（50）3E8（100）FF（255）
@@ -598,7 +598,7 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200a20,0x0000);                 // Y-axis start coordinate
     JBD13_WriteReg_16(0x200a22,0x01f3);                 // Y-axis end coordinate
     JBD13_WriteReg_16(0x200a24,0x0a06);                 // bit[4:0] X-axis offset, bit[12:8] Y-axis offset
-    JBD13_WriteReg_16(0x200b06,0x0000);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
+    JBD13_WriteReg_16(0x200b06,0x0001);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
 
     JBD13_WriteReg_16(0x200d34,0x80a1); 	// enable dsi启用 DSI（显示串行接口）
     JBD13_WriteReg_16(0x200204,0x03ff); 	// enable dsi启用 DSI（显示串行接口）
@@ -716,6 +716,7 @@ uint16_t Ramvalue[6] = {0};
 uint32_t TestRamAddr = 0x250000;
 void Test_GetRam()
 {
+	//读出指定地址内写进去的值，与flash读出的比较，查看两者是否一致
 	static uint8_t flag = 0;
 
 
@@ -924,83 +925,52 @@ static void JBD13_WhiteOffsetMirrorFlipLoadingSOP(void)
 //读取温度
 S16 JBD13_ReadTemperatureSensor(U8 LR, U8 addr)
 {
-//    U32 rdData = 0;
-//    U32 rdData2 = 0;
-//
-//    S16 s16Ret = 0;
-//
-//    SetCurJBD(LR, addr); //设置当前Addr
-//
-//
-//    //jiao add
-//    rdData2 = JBD13_ReadReg(0x200906); //读取温度值 0x200402(原0x0200300C)0x200a14
-//
-//    if(rdData2==0)
-//    {
-//        JBD13_WriteReg_16(0x200402,0x1);
-//        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200404(原0x0200300C)
-//        JBD13_WriteReg_16(0x200404,0x0);
-//    }
-//    else{
-//        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200402(原0x0200300C)
-//
-//    }
-//
-//    // 定义Temp = f(Code)公式的系数
-//	   double a4 = -1.08168E-13;
-//	   double a3 = 1.73665E-09;
-//	   double a2 = -1.48650E-05;
-//	   double a1 = 9.32829E-02;
-//	   double a0 = -5.45788E+01;
-//
-//   // 计算Code的4次方、3次方、2次方
-//	   double code = rdData & 0xFFF;
-//	   double code_pow4 = pow(code, 4);
-//	   double code_pow3 = pow(code, 3);
-//	   double code_pow2 = pow(code, 2);
-//
-////    float fTemp = (rdData & 0x3FF) * 1.0f;//提取低10位有效数据
-////	   double fTemp = (rdData & 0xFFF) * 1.0f;//提取低12位有效数据
-//
-//// 根据Temp = f(Code) = a4*code^4 + a3*code^3 + a2*code^2 + a1*code + a0 计算温度
-//	   double fTemp = a4 * code_pow4 + a3 * code_pow3 + a2 * code_pow2 + a1 * code + a0;
-//
-////    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
-//    s16Ret = (S16)fTemp; //转换为实际温度值
-//
-//    return s16Ret;
+    U32 rdData = 0;
+    U32 rdData2 = 0;
+
+    S16 s16Ret = 0;
+
+    SetCurJBD(LR, addr); //设置当前Addr
 
 
-	U32 rdData = 0;
-	    S16 s16Ret = 0;
+    //jiao add
+    rdData2 = JBD13_ReadReg(0x200906); //读取温度值 0x200402(原0x0200300C)0x200a14
 
-	    SetCurJBD(LR, addr); //设置当前Addr
+    if(rdData2==0)
+    {
+        JBD13_WriteReg_16(0x200402,0x1);
+        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200404(原0x0200300C)
+        JBD13_WriteReg_16(0x200404,0x0);
+    }
+    else{
+        rdData = JBD13_ReadReg(0x200404); //读取温度值 0x200402(原0x0200300C)
 
-	    rdData = (U32)JBD13_ReadReg(0x0200300C); //读取温度值 0x200404
+    }
 
-	    // 定义Temp = f(Code)公式的系数
-		   double a4 = -1.08168E-13;
-		   double a3 = 1.73665E-09;
-		   double a2 = -1.48650E-05;
-		   double a1 = 9.32829E-02;
-		   double a0 = -5.45788E+01;
+    // 定义Temp = f(Code)公式的系数
+	   double a4 = -1.08168E-13;
+	   double a3 = 1.73665E-09;
+	   double a2 = -1.48650E-05;
+	   double a1 = 9.32829E-02;
+	   double a0 = -5.45788E+01;
 
-	   // 计算Code的4次方、3次方、2次方
-		   double code = rdData;
-		   double code_pow4 = pow(code, 4);
-		   double code_pow3 = pow(code, 3);
-		   double code_pow2 = pow(code, 2);
+   // 计算Code的4次方、3次方、2次方
+	   double code = rdData & 0xFFF;
+	   double code_pow4 = pow(code, 4);
+	   double code_pow3 = pow(code, 3);
+	   double code_pow2 = pow(code, 2);
 
-	//    float fTemp = (rdData & 0x3FF) * 1.0f;//提取低10位有效数据
-		   double fTemp = (rdData & 0xFFF) * 1.0f;//提取低12位有效数据
+//    float fTemp = (rdData & 0x3FF) * 1.0f;//提取低10位有效数据
+//	   double fTemp = (rdData & 0xFFF) * 1.0f;//提取低12位有效数据
 
-	// 根据Temp = f(Code) = a4*code^4 + a3*code^3 + a2*code^2 + a1*code + a0 计算温度
-		 fTemp = a4 * code_pow4 + a3 * code_pow3 + a2 * code_pow2 + a1 * code + a0;
+// 根据Temp = f(Code) = a4*code^4 + a3*code^3 + a2*code^2 + a1*code + a0 计算温度
+	   double fTemp = a4 * code_pow4 + a3 * code_pow3 + a2 * code_pow2 + a1 * code + a0;
 
-	//    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
-	    s16Ret = (S16)fTemp; //转换为实际温度值
+//    fTemp = (fTemp - 118) / 815 * 165 - 40; //转换为实际温度值
+    s16Ret = (S16)fTemp; //转换为实际温度值
 
-	    return s16Ret;
+    return s16Ret;
+
 }
 
 void JBD13_Task(void)

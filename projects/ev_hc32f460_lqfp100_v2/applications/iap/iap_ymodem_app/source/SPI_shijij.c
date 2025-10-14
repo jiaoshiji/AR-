@@ -482,7 +482,7 @@ void InitCfgCommn(uint8_t panel,uint32_t cs_pin)
 	uint32_t i,j,k = 0;
 	uint16_t value2,value3;
 	uint32_t errcnt = 0;
-	U32 u32SigleLen = 64;
+	U32 u32SigleLen = 32;
 
 	for (k = 0; k < 2; k++)
 	{
