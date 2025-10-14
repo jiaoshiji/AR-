@@ -598,7 +598,7 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200a20,0x0000);                 // Y-axis start coordinate
     JBD13_WriteReg_16(0x200a22,0x01f3);                 // Y-axis end coordinate
     JBD13_WriteReg_16(0x200a24,0x0a06);                 // bit[4:0] X-axis offset, bit[12:8] Y-axis offset
-    JBD13_WriteReg_16(0x200b06,0x0001);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
+    JBD13_WriteReg_16(0x200b06,0x0000);                 // 1'b0：命令模式，1'b1：视频模式1'b0: cmd mode, 1'b1: video mode
 
     JBD13_WriteReg_16(0x200d34,0x80a1); 	// enable dsi启用 DSI（显示串行接口）
     JBD13_WriteReg_16(0x200204,0x03ff); 	// enable dsi启用 DSI（显示串行接口）

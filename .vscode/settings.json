@@ -13,6 +13,10 @@
         "eeprom.h": "c",
         "spi_shijij.h": "c",
         "hc32_ll_def.h": "c",
-        "opt3001.h": "c"
+        "opt3001.h": "c",
+        "hc32_ll_spi.h": "c",
+        "main.h": "c",
+        "jbd13vga.h": "c",
+        "w25qxx.h": "c"
     }
 }

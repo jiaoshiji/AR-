@@ -459,7 +459,7 @@ void ReadGamData2(uint8_t* pBuf,uint32_t addr, uint32_t len)
 
 	 GPIO_ResetPins(GPIO_PORT_A,GPIO_PIN_00);
 	 ret = SPI_Trans(SPI_UNIT,tx_packets1,4,0xFF);
-	 ret = SPI_Receive(SPI_UNIT,pBuf,len,0xFF);
+	 ret = SPI_Receive(SPI_UNIT,pBuf,len,0xFF);//注意超时时间与len的关系，可改为BSP_SPI_TIMEOUT
 	 GPIO_SetPins(GPIO_PORT_A,GPIO_PIN_00);
 
 }
