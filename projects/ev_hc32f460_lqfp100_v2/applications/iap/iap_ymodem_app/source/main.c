@@ -99,7 +99,7 @@ typedef struct {
 //#define _PIN      (GPIO_PIN_0)
 
 
-#define EXTINT_NUM  (2U)
+#define EXTINT_NUM  (3U)
 #define GPIO_NUM    (9U)
 
 
@@ -133,7 +133,7 @@ static const BSP_Port_Pin BSP_GPIO_PORT_PIN[GPIO_NUM] =
 };
 
 static const BSP_ExtInt_Config ExtIntCfg[EXTINT_NUM] = {
-//    {R_ERR_FLAG_PORT, R_ERR_FLAG_PIN, EXTINT_TRIG_BOTH, EXTINT_CH00, INT_SRC_PORT_EIRQ0, INT000_IRQn, EXTINT_KEY_IrqCallback},
+    {R_ERR_FLAG_PORT, R_ERR_FLAG_PIN, EXTINT_TRIG_BOTH, EXTINT_CH00, INT_SRC_PORT_EIRQ0, INT000_IRQn, EXTINT_KEY_IrqCallback},
     //{L_ERR_FLAG_PORT, L_ERR_FLAG_PIN, EXTINT_TRIG_FALLING, EXTINT_CH00, INT_SRC_PORT_EIRQ0, INT002_IRQn, EXTINT_KEY_IrqCallback},
     //{KEY3_PORT, KEY3_PIN, EXTINT_TRIG_FALLING, EXTINT_CH01, INT_SRC_PORT_EIRQ1, INT003_IRQn, EXTINT_KEY_IrqCallback},
     {KEY2_PORT, KEY2_PIN, EXTINT_TRIG_FALLING, EXTINT_CH02, INT_SRC_PORT_EIRQ2, INT004_IRQn, EXTINT_KEY_IrqCallback},
@@ -396,7 +396,7 @@ int main(void)
 //            RDC200A_Task();
 //            vcp_send_temp(); //发送温度数据
 //            JBD13_Task();
-//            JBD13_jiao_read();
+            JBD13_jiao_read();
         }
 //        GPIO_ResetPins(GPIO_PORT_A,GPIO_PIN_00);
 //		SysTimer_DelayMs(1);
