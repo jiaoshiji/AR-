@@ -292,7 +292,7 @@ void JBD13_jiao_read(void)
 	U32 DPHY_TURN_CTRL = 0;
 
 
-	SetCurJBD(JBD_LEFT, JBD13_R_ADDR);
+	SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
 
    // THS-Settle（高速信号建立时间）THS-Settle, 150~300MHz: 0x6; 300~400 MHz: 0x8; 400~500 MHz: 0xb; 500~600 MHz: 0xe; 600~700 MHz: 0x10; 700~800 MHz: 0x12; 800~1000 MHz: 0x16;
 
@@ -403,6 +403,8 @@ void JBD13_Init(void)
     GPIO_SetPins(EN_AVDD_PORT, EN_AVDD_PIN);
 
     SysTimer_DelayMs(100);
+    SysTimer_DelayMs(500);
+
     //GPIO_ResetPins(EN_AVEE_PORT, EN_AVEE_PIN);
     u32Tick = SysTimer_GetCurMs();
 //    SysTimer_DelayMs(150U);
@@ -448,6 +450,20 @@ void JBD13_Init(void)
 //	GPIO_SetPins(GPIO_PORT_B,GPIO_PIN_00);
 //	GPIO_SetPins(GPIO_PORT_B,GPIO_PIN_01);
 
+
+    SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
+   	JBD13_SRAM_Init();
+   	JBD13_InitSingle();
+
+
+   SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
+   JBD13_SRAM_Init();
+   JBD13_InitSingle();
+//
+   SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
+   JBD13_SRAM_Init();
+   JBD13_InitSingle();
+
     SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
     JBD13_SRAM_Init();
     JBD13_InitSingle();
@@ -459,19 +475,10 @@ void JBD13_Init(void)
     SetCurJBD(JBD_LEFT, JBD13_B_ADDR);
     JBD13_SRAM_Init();
     JBD13_InitSingle();
-//
-    SetCurJBD(JBD_RIGHT, JBD13_G_ADDR);
-	JBD13_SRAM_Init();
-	JBD13_InitSingle();
 
 
-    SetCurJBD(JBD_RIGHT, JBD13_R_ADDR);
-    JBD13_SRAM_Init();
-    JBD13_InitSingle();
-//
-    SetCurJBD(JBD_RIGHT, JBD13_B_ADDR);
-    JBD13_SRAM_Init();
-    JBD13_InitSingle();
+
+
 
     //调镜像
     SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
@@ -563,8 +570,6 @@ static void JBD13_InitSingle(void)
     JBD13_WriteReg_16(0x200d40,0x0007); 	// enable dsi启用 DSI（显示串行接口）
     JBD13_WriteReg_16(0x200d42,0x0008); 	// enable dsi启用 DSI（显示串行接口）
 
-
-
     JBD13_WriteReg(0x201004,0x00000001); 	// enable dsi启用 DSI（显示串行接口）
 
   	JBD13_WriteReg(0x20100c,0x00000007);    // 启用 EOTP（电子一次性可编程）功能enable eotp feature. skip this reg if the feature is not enabled in host.
@@ -584,7 +589,12 @@ static void JBD13_InitSingle(void)
 
     // panel initialization
     JBD13_WriteReg_16(0x200100,0x0032);                  // pixel current
-    JBD13_WriteReg_16(0x200a00,0x000a);  //0a(120HZ)   0c(240HZ)            // sf bit 10 with refresh frequency 240Hz
+
+    //0x8(60HZ,0x9(90,0xa(120,0xb(180,0xc(240,0xd(360,0xe(420,0xf(480
+    JBD13_WriteReg_16(0x200a00,0x000a);  //0a(120HZ)   0c(240HZ)  0x0(60HZ),0x1(90HZ),0x2(120),0x3(180),0x4(240),0x5(360),0x6(420),0x7(480)
+    // sf bit 10 with refresh frequency 240Hz
+
+
     JBD13_WriteReg_16(0x200a02,0x0001);                 // enable panel display
     JBD13_WriteReg_16(0x200a04,0x0002);                 // enable panel data load
     JBD13_WriteReg_16(0x200a14,0x00c8);                 // luminance 亮度1388（500）1F4（50）3E8（100）FF（255）

@@ -309,6 +309,7 @@ int main(void)
 
     GPIO_Out_Init();
 
+//    GPIO_ResetPins(EN_AVEE_PORT, EN_AVEE_PIN);
 
 //    Spi_Config();
     BSP_W25QXX_Init();
@@ -359,7 +360,7 @@ int main(void)
 //    SysTick_Delay(1000U);
 //    RDC200A_Init();
 
-//    GPIO_SetPins(EN_AVEE_PORT, EN_AVEE_PIN);
+    GPIO_SetPins(EN_AVEE_PORT, EN_AVEE_PIN);
 
     JBD13_Init();
 
@@ -394,10 +395,9 @@ int main(void)
 
 //            Test_GetFLash();
 //            Test_GetRam();
-
 //            ISL97900_Task();
 //            RDC200A_Task();
-//            vcp_send_temp(); //发送温度数据
+            vcp_send_temp(); //发送温度数据
 //            JBD13_Task();
 //            JBD13_jiao_read();
         }

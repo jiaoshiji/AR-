@@ -457,6 +457,7 @@ void vcp_uart_task(void)
 }
 
 static S16 s16MaxTemp = 0;
+static uint8_t bufjiao[] = {0x12,0x34,0x56,0x78};
 //发送温度数据
 void vcp_send_temp(void)
 {
@@ -484,6 +485,8 @@ void vcp_send_temp(void)
 
     //填充USB发送buf
     vcp_uart_tx(sTempValue.u8Data, sizeof(sTempValue));
+
+    vcp_uart_tx(bufjiao, sizeof(bufjiao));
 
     if(sTempValue.stTempValue.s16L_R > temp)
     {
@@ -516,6 +519,7 @@ void vcp_send_temp(void)
     }
 
     s16MaxTemp = temp;
+
 
     if(s16MaxTemp > 75)
     {
