@@ -287,6 +287,7 @@ void GPIO_Out_Init(void)
     GPIO_SetPins(GPIO_PORT_B,GPIO_PIN_08);
 
 	GPIO_SetPins(GPIO_PORT_B,GPIO_PIN_09);
+//	GPIO_SetPins(EN_AVDD_PORT, EN_AVDD_PIN);
 
 }
 
@@ -311,6 +312,7 @@ int main(void)
 
 //    Spi_Config();
     BSP_W25QXX_Init();
+//    GPIO_SetPins(EN_AVEE_PORT, EN_AVEE_PIN);
 
   	GPIO_SetPins(GPIO_PORT_A,GPIO_PIN_07);
   	GPIO_SetPins(GPIO_PORT_A,GPIO_PIN_00);
@@ -358,6 +360,7 @@ int main(void)
 //    RDC200A_Init();
 
 //    GPIO_SetPins(EN_AVEE_PORT, EN_AVEE_PIN);
+
     JBD13_Init();
 
 //    uint8_t buffer[]="12345";
