@@ -385,7 +385,7 @@ int main(void)
 //            (void)w25qxx_read_id();
 //            jedec_id = w25qxx_read_jedec_id();
 //            spi_single_transaction();
-//            Test_GetRam();
+            Test_GetRam();
 //             temp = (uint32_t)JBD13_ReadReg_32(0x200c24);
         }
 

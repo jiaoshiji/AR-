@@ -83,30 +83,19 @@ void JBD13_WriteReg(U32 RegAddr, U32 data)
     IIC_Master_Send(chnl, su8CurAddr, tx_buf, 7); // 发送寄存器地址与数据
 }
 
-void JBD13_WriteRegBuf(U32 RegAddr, U8* data, U32 len)
+// 优化JBD13_WriteRegBuf函数：直接使用外部缓冲区（已包含地址+数据）
+void JBD13_WriteRegBuf(U8* addrAndData, U32 dataLen)
 {
-//    static uint8_t tx_buf[7];
-    static uint8_t tx_buf[67]={0};
     tIIC_Chnl chnl = eIIC_IMU;
 
-	   tx_buf[0] = (RegAddr >> 16) & 0xFF; // 地址高8位
-	   tx_buf[1] = (RegAddr >> 8) & 0xFF;  // 地址中8位
-	   tx_buf[2] = RegAddr & 0xFF;         // 地址低8位
-
-//	   tx_buf[3] = data & 0xFF;          // 数据最低8位（LSB）
-//	   tx_buf[4] = (data >> 8) & 0xFF;   // 数据次低8位
-//	   tx_buf[5] = (data >> 16) & 0xFF;  // 数据次高8位
-//	   tx_buf[6] = (data >> 24) & 0xFF;  // 数据最高8位（MSB）
-
-//	   memcpy(&tx_buf[4], data, len);
-	   memcpy(&tx_buf[3], data, len);
-
+    // 根据左右通道选择IIC通道
     if (su8CurLR == JBD_LEFT)
     {
-        chnl= eIIC_RDC;
+        chnl = eIIC_RDC;
     }
 
-    IIC_Master_Send(chnl, su8CurAddr, tx_buf, len+3); // 发送寄存器地址与数据
+    // 发送：addrAndData包含3字节地址 + dataLen字节数据，总长度=3+dataLen
+    IIC_Master_Send(chnl, su8CurAddr, addrAndData, 3 + dataLen);
 }
 
 void JBD13_WriteRegBuf2(U32 RegAddr, U8* data, U32 len)
@@ -464,6 +453,9 @@ void JBD13_Init(void)
    JBD13_SRAM_Init();
    JBD13_InitSingle();
 
+//   JBD13_WriteReg_16(0x200a24,0x0a0c);//测试蓝色偏移
+
+
     SetCurJBD(JBD_LEFT, JBD13_G_ADDR);
     JBD13_SRAM_Init();
     JBD13_InitSingle();
@@ -477,7 +469,7 @@ void JBD13_Init(void)
     JBD13_InitSingle();
 
 
-
+//    JBD13_WriteReg_16(0x200a24,0x0a0c);//测试蓝色偏移
 
 
     //调镜像
@@ -723,7 +715,7 @@ static void JBD13_SetBrightnessPercent(U16 BrightnessPercent)
 }
 
 uint16_t Ramvalue[6] = {0};
-uint32_t TestRamAddr = 0x250000;
+uint32_t TestRamAddr = 0x250010;
 void Test_GetRam()
 {
 	//读出指定地址内写进去的值，与flash读出的比较，查看两者是否一致

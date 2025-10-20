@@ -63,7 +63,7 @@ void iic2_gpio_init(void)
 }
 
 //当Us_Nums0 120/10时，频率145KHz左右，读取IMU16个字节耗时1.3ms
-#define Us_Nums0 60 / 10
+#define Us_Nums0 10 / 10
 
 // 延时一定的us，最多延时1000us，中间不可中断,只为了模拟IIC使用，并不少真正的us
 static void IIC_DelayUS(uint16_t delayUs)

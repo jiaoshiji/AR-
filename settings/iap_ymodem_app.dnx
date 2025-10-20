@@ -80,17 +80,19 @@
         <Fmt16>{W}42:SF_SHIFT	4	0</Fmt16>
         <Fmt17>{W}42:TestRamAddr	4	0</Fmt17>
         <Fmt18>{W}42:VID_DLY_LINES	4	0</Fmt18>
-        <Fmt19>{W}42:id	4	0</Fmt19>
-        <Fmt20>{W}42:numm	4	0</Fmt20>
-        <Fmt21>{W}42:numm1	4	0</Fmt21>
-        <Fmt22>{W}42:numm2	4	0</Fmt22>
-        <Fmt23>{W}42:numm3	4	0</Fmt23>
-        <Fmt24>{W}42:numm4	4	0</Fmt24>
-        <Fmt25>{W}42:numm5	4	0</Fmt25>
-        <Fmt26>{W}42:rdData	4	0</Fmt26>
-        <Fmt27>{W}42:rdData2	4	0</Fmt27>
-        <Fmt28>{W}42:ret	4	0</Fmt28>
-        <Fmt29>{W}42:sfAvgLux	4	0</Fmt29>
+        <Fmt19>{W}42:flag	4	0</Fmt19>
+        <Fmt20>{W}42:id	4	0</Fmt20>
+        <Fmt21>{W}42:numm	4	0</Fmt21>
+        <Fmt22>{W}42:numm1	4	0</Fmt22>
+        <Fmt23>{W}42:numm2	4	0</Fmt23>
+        <Fmt24>{W}42:numm3	4	0</Fmt24>
+        <Fmt25>{W}42:numm4	4	0</Fmt25>
+        <Fmt26>{W}42:numm5	4	0</Fmt26>
+        <Fmt27>{W}42:rdData	4	0</Fmt27>
+        <Fmt28>{W}42:rdData2	4	0</Fmt28>
+        <Fmt29>{W}42:ret	4	0</Fmt29>
+        <Fmt30>{W}42:sfAvgLux	4	0</Fmt30>
+        <Fmt31>{W}42:value5	4	0</Fmt31>
     </watch_formats>
     <Trace2>
         <Enabled>0</Enabled>

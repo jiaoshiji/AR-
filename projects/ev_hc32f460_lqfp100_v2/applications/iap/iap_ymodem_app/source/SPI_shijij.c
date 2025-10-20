@@ -438,8 +438,8 @@ void ReadGamData(uint8_t* pBuf,uint32_t addr, uint32_t len)
 	 tx_packets1[3] = (uint8_t)(addr & 0xFF);
 
 	 GPIO_ResetPins(GPIO_PORT_A,GPIO_PIN_07);
-	 ret = SPI_Trans(SPI_UNIT,tx_packets1,4,0xFF);
-	 ret = SPI_Receive(SPI_UNIT,pBuf,len,0xFF);
+	 ret = SPI_Trans(SPI_UNIT,tx_packets1,4,BSP_SPI_TIMEOUT);//
+	 ret = SPI_Receive(SPI_UNIT,pBuf,len,BSP_SPI_TIMEOUT);
 	 GPIO_SetPins(GPIO_PORT_A,GPIO_PIN_07);
 
 //	 BSP_W25QXX_Read
@@ -458,8 +458,8 @@ void ReadGamData2(uint8_t* pBuf,uint32_t addr, uint32_t len)
 	 tx_packets1[3] = (uint8_t)(addr & 0xFF);
 
 	 GPIO_ResetPins(GPIO_PORT_A,GPIO_PIN_00);
-	 ret = SPI_Trans(SPI_UNIT,tx_packets1,4,0xFF);
-	 ret = SPI_Receive(SPI_UNIT,pBuf,len,0xFF);
+	 ret = SPI_Trans(SPI_UNIT,tx_packets1,4,BSP_SPI_TIMEOUT);
+	 ret = SPI_Receive(SPI_UNIT,pBuf,len,BSP_SPI_TIMEOUT);
 	 GPIO_SetPins(GPIO_PORT_A,GPIO_PIN_00);
 
 }
@@ -469,50 +469,50 @@ void ReadGamData2(uint8_t* pBuf,uint32_t addr, uint32_t len)
 
 
 
-void InitCfgCommn(uint8_t panel,uint32_t cs_pin)
-{
-	uint8_t u8CfgData[64] ={0};
-	uint32_t otheraddr;
-	uint32_t addr;
-	uint32_t detaddr;
-	uint32_t Gama_addr[3] = {0x00000,0x080000,0x100000};
-	uint32_t Demura_addr[3] = {0x08000,0x88000,0x108000};
-	uint32_t datasize[2] = {0x1000,0x32000};
-	uint32_t value;
-	uint32_t i,j,k = 0;
-	uint16_t value2,value3;
-	uint32_t errcnt = 0;
-	U32 u32SigleLen = 32;
-
-	for (k = 0; k < 2; k++)
-	{
-		if (k == 0)
-		{
-			addr = Gama_addr[panel];
-			detaddr = 0x250000;
-		}
-		else
-		{
-			addr = Demura_addr[panel];
-			detaddr = 0x210000;
-		}
-
-
-		for (i = 0; i < datasize[k]/u32SigleLen; i++)
-		{
-			ReadGamDataCommon(u8CfgData,addr,u32SigleLen,cs_pin);
-			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
-			addr += u32SigleLen;
-			detaddr += u32SigleLen;
-
-		}
-	}
-}
+//void InitCfgCommn(uint8_t panel,uint32_t cs_pin)
+//{
+//	uint8_t u8CfgData[64] ={0};
+//	uint32_t otheraddr;
+//	uint32_t addr;
+//	uint32_t detaddr;
+//	uint32_t Gama_addr[3] = {0x00000,0x080000,0x100000};
+//	uint32_t Demura_addr[3] = {0x08000,0x88000,0x108000};
+//	uint32_t datasize[2] = {0x1000,0x32000};
+//	uint32_t value;
+//	uint32_t i,j,k = 0;
+//	uint16_t value2,value3;
+//	uint32_t errcnt = 0;
+//	U32 u32SigleLen = 32;
+//
+//	for (k = 0; k < 2; k++)
+//	{
+//		if (k == 0)
+//		{
+//			addr = Gama_addr[panel];
+//			detaddr = 0x250000;
+//		}
+//		else
+//		{
+//			addr = Demura_addr[panel];
+//			detaddr = 0x210000;
+//		}
+//
+//
+//		for (i = 0; i < datasize[k]/u32SigleLen; i++)
+//		{
+//			ReadGamDataCommon(u8CfgData,addr,u32SigleLen,cs_pin);
+//			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
+//			addr += u32SigleLen;
+//			detaddr += u32SigleLen;
+//
+//		}
+//	}
+//}
 
 extern void JBD13_WriteReg(uint32_t RegAddr, uint32_t data);
 void InitCfg(uint8_t panel)
 {
-	uint8_t u8CfgData[256] ={0};
+	uint8_t u8CfgData[256+3] ={0};//加地址
 	uint32_t otheraddr;
 	uint32_t addr;
 	uint32_t detaddr;
@@ -523,7 +523,12 @@ void InitCfg(uint8_t panel)
 	uint32_t i,j,k = 0;
 	uint16_t value2,value3;
 	uint32_t errcnt = 0;
-	U32 u32SigleLen = 32;
+	U32 u32SigleLen = 256;
+
+
+	uint32_t u32Tick = 0;
+	uint32_t u32Tick1 = 0;
+	uint32_t u32Tick2 = 0;
 
 	for (k = 0; k < 2; k++)
 	{
@@ -543,10 +548,16 @@ void InitCfg(uint8_t panel)
 		{
 			//每次读256字节
 			//value = ReadFlash(addr);
-			ReadGamData(u8CfgData,addr,u32SigleLen);
-//			ReadGamDataCommon(u8CfgData,addr,u32SigleLen,cs_pin);
-			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
+			u8CfgData[0] = (detaddr >> 16) & 0xFF;  // 地址高8位
+			u8CfgData[1] = (detaddr >> 8) & 0xFF;   // 地址中8位
+			u8CfgData[2] = detaddr & 0xFF;          // 地址低8位
 
+			u32Tick =   SysTimer_GetCurMs();
+			ReadGamData(&u8CfgData[3],addr,u32SigleLen);
+			u32Tick1 =  SysTimer_GetCurMs();
+//			ReadGamDataCommon(u8CfgData,addr,u32SigleLen,cs_pin);
+			JBD13_WriteRegBuf(u8CfgData, u32SigleLen);
+			u32Tick2 =  SysTimer_GetCurMs();
 //			value2 = JBD13_ReadReg(detaddr);
 //			value3 = JBD13_ReadReg(detaddr+2);
 
@@ -597,7 +608,7 @@ void Test_GetFLash()//获取flash某个地址的值
 extern void JBD13_WriteReg_16(U32 RegAddr, U16 data);
 void InitCfg_CS_R(uint8_t panel)
 {
-	uint8_t u8CfgData[256];
+	uint8_t u8CfgData[256+3];
 	uint32_t otheraddr;
 	uint32_t addr;
 	uint32_t detaddr;
@@ -610,7 +621,7 @@ void InitCfg_CS_R(uint8_t panel)
 	uint32_t value4,value5;
 	uint32_t errcnt = 0;
 	uint32_t errcnt1 = 0;
-	U32 u32SigleLen = 32;
+	U32 u32SigleLen = 256;
 
 //	JBD13_WriteReg_16(0x200200,0x0102);
 	for (k = 0; k < 2; k++)
@@ -628,16 +639,20 @@ void InitCfg_CS_R(uint8_t panel)
 
 		for (i = 0; i < datasize[k]/u32SigleLen; i++)
 		{
-			if(detaddr == 0x241690)
-			{
-				errcnt1++;
-			}
-			ReadGamData2(u8CfgData,addr,u32SigleLen);
-			value5 = u8CfgData[0];
-			value5 |= u8CfgData[1] << 8;
-			value5 |= u8CfgData[2] << 16;
-			value5 |= u8CfgData[3] << 24;
-			JBD13_WriteRegBuf(detaddr,u8CfgData,u32SigleLen);
+//			if(detaddr == 0x241690)
+//			{
+//				errcnt1++;
+//			}
+			u8CfgData[0] = (detaddr >> 16) & 0xFF;  // 地址高8位
+			u8CfgData[1] = (detaddr >> 8) & 0xFF;   // 地址中8位
+			u8CfgData[2] = detaddr & 0xFF;          // 地址低8位
+
+			ReadGamData2(&u8CfgData[3],addr,u32SigleLen);
+//			value5 = u8CfgData[0];
+//			value5 |= u8CfgData[1] << 8;
+//			value5 |= u8CfgData[2] << 16;
+//			value5 |= u8CfgData[3] << 24;
+			JBD13_WriteRegBuf(u8CfgData, u32SigleLen);
 //			JBD13_WriteRegBuf2(detaddr,u8CfgData,u32SigleLen);
 
 //			value2 = JBD13_ReadReg(detaddr);
